@@ -5,6 +5,32 @@ All notable changes to the Nord Recharged theme plugin will be documented in thi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.0] - 2026-11-04
+
+### Added
+- **Nordic Recharged Light**: new light variant of the Nordic theme, mirroring the full Nordic Dark structure (328 attributes, all base attributes, same UI keys) with soft Polar Night surfaces, darkened Aurora syntax colors, and visible indent guides
+- **Nordic light registration**: `com.nordrecharged.nordic.light` is exposed through the plugin descriptor
+- **Six-theme set**: Nord, Nordic, and OneNord now each include dark and light variants
+- **Six-theme documentation**: plugin description, README, and contributing guide updated for the complete set
+
+### Changed
+- **Light Nordic palette**: syntax and UI colors tuned for contrast on `#ECEFF4`, `#E5E9F0`, and `#D8DEE9` surfaces
+- **Indent guides**: regular, visual, and selected-scope guides use visible light-theme colors
+- **File colors**: project file colors use muted light shades matching the Nordic surface hierarchy
+
+### Technical
+- Version bumped to 1.7.0 for JetBrains Marketplace publication
+- Compatible with IntelliJ IDEA 2023.3 - 2026.3 (build 233 - 263.*)
+- Built with Gradle 8.5 and Java 17
+- Nordic Light mirrors Nordic Dark: 328 attributes, 0 missing `baseAttributes`, identical UI key set
+
+### Planned
+- Additional language support enhancements
+- Community feedback integration
+- Potential new theme variants based on user requests
+
+---
+
 ## [1.6.0] - 2026-10-30
 
 ### Added
@@ -170,15 +196,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - OneNord color palette: Ryan Mehri (@rmehri01)
 - Inspired by Nord JetBrains and OneNord JetBrains themes
 
-## [Unreleased]
-
-### Planned
-- Additional language support enhancements
-- Community feedback integration
-- Potential new theme variants based on user requests
-
----
-
+[1.7.0]: https://github.com/angelf015/NordRecharged/releases/tag/v1.7.0
 [1.6.0]: https://github.com/angelf015/NordRecharged/releases/tag/v1.6.0
 [1.5.1]: https://github.com/angelf015/NordRecharged/releases/tag/v1.5.1
 [1.4.0]: https://github.com/angelf015/NordRecharged/releases/tag/v1.4.0

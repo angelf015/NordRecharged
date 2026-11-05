@@ -54,7 +54,7 @@ Before creating bug reports, please check existing issues. When you create a bug
 
 **Environment:**
 - IntelliJ IDEA 2024.1
-- Nord Recharged 1.6.0
+- Nord Recharged 1.7.0
 - Windows 11
 ```
 
@@ -70,7 +70,7 @@ Enhancement suggestions are welcome! Include:
 
 Want to add a new theme variant? Great! Please ensure:
 
-1. It uses the Nord or OneNord color palette
+1. It uses the Nord, Nordic, or OneNord color palette
 2. It has both `.theme.json` (UI) and `.xml` (Editor Scheme)
 3. Java syntax is fully configured (Nord themes: JAVA_* attributes; OneNord themes: DEFAULT_* attributes)
 4. Documentation is included
@@ -106,7 +106,7 @@ cd NordRecharged
 ./gradlew buildPlugin
 
 # 3. The plugin will be in:
-ls build/distributions/NordRecharged-1.6.0.zip
+ls build/distributions/NordRecharged-1.7.0.zip
 
 # 4. Install in IntelliJ for testing
 # Settings → Plugins → Install from Disk → Select ZIP
@@ -250,7 +250,7 @@ git commit -m "WIP"
 1. **Test thoroughly**
    - Build the plugin
    - Install in IntelliJ
-   - Test all 5 themes
+   - Test all 6 themes
    - Verify colors in Java files
 
 2. **Update documentation**
@@ -277,7 +277,7 @@ Brief description of what this PR does
 
 ## Testing
 - [ ] Tested in IntelliJ IDEA 2023.3+
-- [ ] Verified all 5 themes still work
+- [ ] Verified all 6 themes still work
 - [ ] Checked Java syntax highlighting
 - [ ] Screenshots attached (if visual change)
 

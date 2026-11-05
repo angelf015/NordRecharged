@@ -4,13 +4,13 @@
 
 ### Beautiful Arctic-inspired color themes for IntelliJ IDEA
 
-[![Version](https://img.shields.io/badge/version-1.6.0-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
+[![Version](https://img.shields.io/badge/version-1.7.0-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
 [![Marketplace Downloads](https://img.shields.io/jetbrains/plugin/d/33028-88C0D0.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![Rating](https://img.shields.io/jetbrains/plugin/r/rating/33028-81A1C1.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![IntelliJ](https://img.shields.io/badge/IntelliJ-2023.3+-81A1C1.svg?style=flat-square)](https://www.jetbrains.com/idea/)
 [![License](https://img.shields.io/badge/license-MIT-A3BE8C.svg?style=flat-square)](LICENSE)
 
-_Five carefully crafted themes combining the elegance of Nord with the familiarity of One Dark and the warmth of Nordic._
+_Six carefully crafted themes combining the elegance of Nord with the familiarity of One Dark and the warmth of Nordic._
 
 [Features](#features) • [Themes](#themes) • [Screenshots](#screenshots) • [Installation](#-installation) • [Usage](#-usage) • [Theme Comparison](#theme-comparison) • [Color Palette](#color-palette) • [Compatibility](#compatibility) • [Contributing](#contributing) • [Troubleshooting](#troubleshooting) • [Project Structure](#project-structure) • [Credits & Resources](#credits--resources)
 
@@ -20,9 +20,9 @@ _Five carefully crafted themes combining the elegance of Nord with the familiari
 
 ## Features
 
-Nord Recharged brings you five complete themes covering both sides of the spectrum:
+Nord Recharged brings you six complete themes covering both sides of the spectrum:
 
-- **5 complete themes** - Dark and light variants for Nord and OneNord, plus the Nordic dark variant.
+- **6 complete themes** - Dark and light variants for Nord, Nordic, and OneNord.
 - **100% official palettes** - Built with the genuine Nord colors, the official OneNord palette, and the Nordic Neovim palette.
 - **Islands UI compatible** - Fully tuned for JetBrains' modern New UI.
 - **Java optimized** - Dedicated Java syntax attributes configured out of the box.
@@ -62,6 +62,16 @@ Nord Recharged brings you five complete themes covering both sides of the spectr
 
 - Darker Polar Night backgrounds (`#242933`, `#191D24`).
 - Orange keywords, yellow types, and blue functions.
+- Comments, parameters, and delimiters in italic.
+
+### Nordic Recharged Light
+
+> Inverted Nordic (Neovim) palette for bright environments.
+
+**Perfect for:** users who want the Nordic look during the day.
+
+- Soft Polar Night surfaces (`#ECEFF4`, `#E5E9F0`, `#D8DEE9`).
+- Orange keywords, dark yellow types, and deep teal functions.
 - Comments, parameters, and delimiters in italic.
 
 ### OneNord Dark Recharged
@@ -164,7 +174,7 @@ cd NordRecharged
 ./gradlew buildPlugin
 
 # The plugin will be in:
-# build/distributions/NordRecharged-1.6.0.zip
+# build/distributions/NordRecharged-1.7.0.zip
 ```
 
 Then follow steps 2-6 from Method 1.
@@ -181,7 +191,7 @@ Each theme is made of two parts, and both should be active for the full experien
 ### Activating the UI Theme
 
 1. Go to **Settings** (`Ctrl+Alt+S` / `Cmd+,`) → **Appearance & Behavior** → **Appearance**.
-2. Under **Theme**, select one of: *Nord Recharged Dark*, *Nordic Recharged Dark*, *Nord Recharged Light*, *OneNord Dark Recharged*, or *OneNord Light Recharged*.
+2. Under **Theme**, select one of: *Nord Recharged Dark*, *Nordic Recharged Dark*, *Nordic Recharged Light*, *Nord Recharged Light*, *OneNord Dark Recharged*, or *OneNord Light Recharged*.
 3. The UI usually updates right away; restart if any panel looks off.
 
 > **Tip:** If you use JetBrains' Islands (New UI), these themes are fully optimized for it - enable it in *Settings → Appearance → New UI*.
@@ -304,12 +314,14 @@ NordRecharged/
 │   │   ├── nord-recharged-dark.theme.json
 │   │   ├── nord-recharged-light.theme.json
 │   │   ├── nordic-recharged-dark.theme.json
+│   │   ├── nordic-recharged-light.theme.json
 │   │   ├── onenord-dark-recharged.theme.json
 │   │   └── onenord-light-recharged.theme.json
 │   └── colors/                 # Editor schemes (.xml)
 │       ├── nord-recharged-dark.xml
 │       ├── nord-recharged-light.xml
 │       ├── nordic-recharged-dark.xml
+│       ├── nordic-recharged-light.xml
 │       ├── onenord-dark-recharged.xml
 │       └── onenord-light-recharged.xml
 ├── build.gradle.kts            # Build configuration
@@ -349,7 +361,7 @@ If Nord Recharged is useful to you, there are a few ways to help:
 
 ## Project Stats
 
-![Themes](https://img.shields.io/badge/themes-4-81A1C1.svg?style=flat-square)
+![Themes](https://img.shields.io/badge/themes-6-81A1C1.svg?style=flat-square)
 ![Java Support](https://img.shields.io/badge/Java-syntax%20optimized-A3BE8C.svg?style=flat-square)
 ![IntelliJ](https://img.shields.io/badge/IntelliJ-2023.3%2B-B48EAD.svg?style=flat-square)
 ![Last Commit](https://img.shields.io/github/last-commit/angelf015/NordRecharged.svg?style=flat-square&color=88C0D0)
