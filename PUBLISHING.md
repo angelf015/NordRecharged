@@ -1,0 +1,56 @@
+# Publishing Nord Recharged
+
+## 1. Build and verify
+
+```bash
+./gradlew clean buildPlugin verifyPlugin
+```
+
+The plugin distribution is generated at `build/distributions/NordRecharged-1.7.0.zip`.
+
+## 2. Sign the plugin
+
+Generate a signing key pair and keep it outside version control:
+
+```bash
+mkdir -p certificate
+openssl req -x509 -newkey rsa:4096 \
+  -keyout certificate/private.pem \
+  -out certificate/chain.crt \
+  -days 3650 -nodes \
+  -subj "/CN=Nord Recharged/O=NeoPlus/C=ES"
+```
+
+Export the secrets and run the signing task:
+
+```bash
+export CERTIFICATE_CHAIN="$(cat certificate/chain.crt)"
+export PRIVATE_KEY="$(cat certificate/private.pem)"
+export PRIVATE_KEY_PASSWORD="change-me"
+
+./gradlew signPlugin
+```
+
+The signed ZIP replaces the unsigned distribution in `build/distributions/`.
+
+If you already have a certificate from your publisher account, use that
+chain/key instead of generating a new one.
+
+## 3. Publish
+
+The first publication must be uploaded manually from your JetBrains Account
+at <https://plugins.jetbrains.com/>. After the plugin page exists, later
+versions can be published with Gradle:
+
+```bash
+export PUBLISH_TOKEN="perm:..."
+./gradlew publishPlugin
+```
+
+`publishPlugin` runs `signPlugin` automatically.
+
+## Notes
+
+- Never commit certificates, private keys, or tokens.
+- `certificate/`, `*.pem`, `*.jks`, `*.keystore`, and `.env` are ignored.
+- Plugins distributed outside JetBrains Marketplace should also be signed.

@@ -59,3 +59,10 @@ gradle.properties.local
 
 # Test outputs
 test-output/
+
+# Signing / publishing secrets
+certificate/
+*.pem
+*.jks
+*.keystore
+.env
