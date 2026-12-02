@@ -23,10 +23,10 @@ _Six carefully crafted themes combining the elegance of Nord with the familiarit
 Nord Recharged brings you six complete themes covering both sides of the spectrum:
 
 - **6 complete themes** - Dark and light variants for Nord, Nordic, and OneNord.
-- **100% official palettes** - Built with the genuine Nord colors, the official OneNord palette, and the Nordic Neovim palette.
+- **Nord-first palettes** - Built on the genuine Nord colors, the official OneNord palette, and the Nordic Neovim palette, with tuned contrast shades for each variant.
 - **Islands UI compatible** - Fully tuned for JetBrains' modern New UI.
 - **Java optimized** - Dedicated Java syntax attributes configured out of the box.
-- **Beyond Java** - Kotlin, Python, JavaScript, TypeScript, XML/HTML, and more.
+- **Beyond Java** - Kotlin, Python, JavaScript, TypeScript, XML/HTML, Markdown, SQL, JSON, YAML, and more.
 - **Eye-friendly** - Designed for long coding sessions with comfortable contrast.
 - **Actively maintained** - Regular updates so themes keep working across IDE releases.
 
@@ -36,12 +36,16 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 
 ### Nord Recharged Dark
 
-> Pure Nord palette with enhanced readability.
+> Pure Nord palette with a stronger semantic hierarchy.
 
-**Perfect for:** fans of the original Nord theme and minimalist aesthetics.
+**Perfect for:** fans of the original Nord theme who want more color separation without leaving the Nord palette.
 
-- Keywords in bold blue for better visibility.
-- Comments in italic gray for clear distinction.
+- Keywords in bold blue; operators and delimiters in neutral gray.
+- Types in teal, functions in cyan, annotations in orange.
+- Fields and parameters in italic; locals in regular text.
+- Distinct search, selection, matched-brace, and occurrence backgrounds.
+- Brighter comments, line numbers, and inlay hints.
+- Added coverage for Markdown, SQL, JSON, and YAML.
 - Based on the official Nord JetBrains theme.
 
 ### Nord Recharged Light
@@ -50,9 +54,11 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 
 **Perfect for:** well-lit rooms and daytime coding.
 
-- Same color philosophy as the dark variant.
-- Optimized contrast for light backgrounds.
-- Easy on the eyes in bright conditions.
+- Same semantic hierarchy as the dark variant.
+- Neutral operators, orange annotations, amber escapes, and readable hints.
+- Fields and parameters in italic; function and class declarations in bold.
+- Distinct search, selection, matched-brace, and occurrence backgrounds.
+- Added coverage for Markdown, SQL, JSON, and YAML.
 
 ### Nordic Recharged Dark
 
@@ -223,15 +229,29 @@ Each theme is made of two parts, and both should be active for the full experien
 
 ### Nord Dark Theme
 
-| Element     | Color          | Hex       | Preview                                               |
-| ----------- | -------------- | --------- | ----------------------------------------------------- |
-| Keywords    | Blue           | `#81A1C1` | ![](https://placehold.co/20x20/81A1C1/81A1C1/png) |
-| Strings     | Green          | `#A3BE8C` | ![](https://placehold.co/20x20/A3BE8C/A3BE8C/png) |
-| Numbers     | Purple         | `#B48EAD` | ![](https://placehold.co/20x20/B48EAD/B48EAD/png) |
-| Classes     | Cyan/Turquoise | `#8FBCBB` | ![](https://placehold.co/20x20/8FBCBB/8FBCBB/png) |
-| Methods     | Cyan           | `#88C0D0` | ![](https://placehold.co/20x20/88C0D0/88C0D0/png) |
-| Comments    | Gray           | `#616E88` | ![](https://placehold.co/20x20/616E88/616E88/png) |
-| Annotations | Orange         | `#D08770` | ![](https://placehold.co/20x20/D08770/D08770/png) |
+| Element     | Color           | Hex       | Preview                                               |
+| ----------- | --------------- | --------- | ----------------------------------------------------- |
+| Keywords    | Blue            | `#81A1C1` | ![](https://placehold.co/20x20/81A1C1/81A1C1/png) |
+| Types       | Teal            | `#8FBCBB` | ![](https://placehold.co/20x20/8FBCBB/8FBCBB/png) |
+| Functions   | Cyan            | `#88C0D0` | ![](https://placehold.co/20x20/88C0D0/88C0D0/png) |
+| Strings     | Green           | `#A3BE8C` | ![](https://placehold.co/20x20/A3BE8C/A3BE8C/png) |
+| Numbers     | Light purple    | `#C0A0BA` | ![](https://placehold.co/20x20/C0A0BA/C0A0BA/png) |
+| Annotations | Orange          | `#D79784` | ![](https://placehold.co/20x20/D79784/D79784/png) |
+| Comments    | Muted gray      | `#8592A6` | ![](https://placehold.co/20x20/8592A6/8592A6/png) |
+| Operators   | Neutral gray    | `#7A8799` | ![](https://placehold.co/20x20/7A8799/7A8799/png) |
+
+### Nord Light Theme
+
+| Element     | Color           | Hex       | Preview                                               |
+| ----------- | --------------- | --------- | ----------------------------------------------------- |
+| Keywords    | Deep blue       | `#2F5F93` | ![](https://placehold.co/20x20/2F5F93/2F5F93/png) |
+| Types       | Teal            | `#2F7675` | ![](https://placehold.co/20x20/2F7675/2F7675/png) |
+| Functions   | Blue            | `#446EA2` | ![](https://placehold.co/20x20/446EA2/446EA2/png) |
+| Strings     | Green           | `#4C7736` | ![](https://placehold.co/20x20/4C7736/4C7736/png) |
+| Numbers     | Purple          | `#905890` | ![](https://placehold.co/20x20/905890/905890/png) |
+| Annotations | Orange          | `#AE5036` | ![](https://placehold.co/20x20/AE5036/AE5036/png) |
+| Comments    | Muted gray      | `#5E626C` | ![](https://placehold.co/20x20/5E626C/5E626C/png) |
+| Operators   | Neutral gray    | `#7A8799` | ![](https://placehold.co/20x20/7A8799/7A8799/png) |
 
 ### OneNord Dark Theme
 

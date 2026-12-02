@@ -26,14 +26,14 @@
             <li><strong>Nord Recharged Dark</strong> - Pure Nord dark theme with Polar Night backgrounds</li>
             <li><strong>Nordic Recharged Dark</strong> - Nordic (Neovim) palette with darker backgrounds and Aurora accents</li>
             <li><strong>Nordic Recharged Light</strong> - Nordic (Neovim) palette with soft Polar Night surfaces for bright environments</li>
-            <li><strong>Nord Recharged Light</strong> - Clean light variant perfect for bright environments</li>
+            <li><strong>Nord Recharged Light</strong> - Clean light variant with the same semantic hierarchy and language coverage as the dark theme</li>
             <li><strong>OneNord Dark Recharged</strong> - One Dark style with Nord colors (purple keywords, yellow classes)</li>
             <li><strong>OneNord Light Recharged</strong> - One Light style with vibrant Nord palette</li>
         </ul>
 
         <h3>Key Features:</h3>
         <ul>
-            <li><strong>100% Official Palettes:</strong> Authentic Nord colors, the OneNord palette by @rmehri01, and the Nordic (Neovim) palette</li>
+            <li><strong>Nord-first palettes:</strong> Authentic Nord base colors, the OneNord palette by @rmehri01, and the Nordic (Neovim) palette, with tuned contrast shades</li>
             <li><strong>Islands UI Support:</strong> Fully optimized for JetBrains' modern UI</li>
             <li><strong>Enhanced Readability:</strong> Theme-specific typography and italic comments</li>
             <li><strong>Comprehensive Java Syntax:</strong> Optimized highlighting attributes</li>
@@ -76,20 +76,21 @@
     <!-- Short summary of new features and bugfixes in the latest plugin version.
          Displayed on the Plugin Page and IDE Plugin Manager. Simple HTML elements can be included between <![CDATA[  ]]> tags. -->
     <change-notes><![CDATA[
-        <h3>Version 1.7.0 (2026-11-04)</h3>
+        <h3>Version 1.7.0 (2026-12-01)</h3>
 
         <h4>Added</h4>
         <ul>
             <li><strong>Nordic Recharged Light</strong> - new light theme based on the Nordic Neovim palette, with soft Polar Night surfaces, darkened Aurora accents, and the same 328 editor attributes as Nordic Dark.</li>
+            <li><strong>Nord Dark/Light language coverage</strong> - dedicated Markdown, SQL, JSON, and YAML attributes so these files no longer fall back to the parent theme.</li>
             <li><strong>Six-theme set</strong> - Nord, Nordic, and OneNord now each include dark and light variants.</li>
-            <li><strong>Nordic light registration</strong> - the new theme is available as <em>Nordic Recharged Light</em> in the IDE theme selector.</li>
-            <li><strong>Visible indent guides</strong> - regular, visual, and selected-scope guides are configured for the new light scheme.</li>
         </ul>
 
         <h4>Changed</h4>
         <ul>
-            <li><strong>Documentation</strong> - plugin description, README, and contributing guide updated for six themes.</li>
-            <li><strong>Contrast</strong> - light Nordic syntax and UI palette tuned for readability on light Polar Night surfaces.</li>
+            <li><strong>Nord Recharged Dark refreshed</strong> - stronger semantic hierarchy with neutral operators, bold declarations, italic fields/parameters, orange annotations, and distinct search/selection states.</li>
+            <li><strong>Nord Recharged Light refreshed</strong> - mirrors the Dark hierarchy, state separation, language coverage, and accent changes.</li>
+            <li><strong>Contrast and readability</strong> - brighter comments, line numbers, whitespace, inlay hints, parameter hints, and numbers.</li>
+            <li><strong>Documentation</strong> - plugin description, README, contributing guide, and changelog updated for six themes and the refreshed Nord schemes.</li>
         </ul>
 
         <p><a href="https://github.com/angelf015/NordRecharged/blob/main/CHANGELOG.md">Full Changelog on GitHub</a></p>

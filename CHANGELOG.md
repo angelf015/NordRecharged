@@ -5,24 +5,32 @@ All notable changes to the Nord Recharged theme plugin will be documented in thi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [1.7.0] - 2026-11-04
+## [1.7.0] - 2026-12-01
 
 ### Added
 - **Nordic Recharged Light**: new light variant of the Nordic theme, mirroring the full Nordic Dark structure (328 attributes, all base attributes, same UI keys) with soft Polar Night surfaces, darkened Aurora syntax colors, and visible indent guides
 - **Nordic light registration**: `com.nordrecharged.nordic.light` is exposed through the plugin descriptor
+- **Nord Dark/Light language coverage**: dedicated Markdown, SQL, JSON, and YAML attributes so these files no longer fall back to the parent theme
 - **Six-theme set**: Nord, Nordic, and OneNord now each include dark and light variants
-- **Six-theme documentation**: plugin description, README, and contributing guide updated for the complete set
 
 ### Changed
-- **Light Nordic palette**: syntax and UI colors tuned for contrast on `#ECEFF4`, `#E5E9F0`, and `#D8DEE9` surfaces
-- **Indent guides**: regular, visual, and selected-scope guides use visible light-theme colors
+- **Nord Recharged Dark refreshed**: enhanced with a stronger semantic hierarchy while keeping the official Nord palette
+- **Nord Recharged Light refreshed**: mirrored the refreshed Dark hierarchy, state separation, language coverage, and accent changes
+- **Editor hierarchy**: neutral operators/delimiters, bold class and function declarations, italic fields/parameters, and regular locals
+- **Aurora accents**: orange annotations, yellow TODOs and warnings, amber string escapes, and light-purple numbers
+- **State separation**: distinct backgrounds for search results, selection, matched braces, occurrences, folded text, and inlay hints
+- **Contrast improvements**: brighter comments, line numbers, whitespace, inlay hints, parameter hints, and numbers
+- **Nordic Light palette**: syntax and UI colors tuned for contrast on `#ECEFF4`, `#E5E9F0`, and `#D8DEE9` surfaces
+- **Nordic indent guides**: regular, visual, and selected-scope guides use visible light-theme colors
 - **File colors**: project file colors use muted light shades matching the Nordic surface hierarchy
+- **Documentation**: plugin description, README, contributing guide, and changelog updated for six themes and the refreshed Nord schemes
 
 ### Technical
 - Version bumped to 1.7.0 for JetBrains Marketplace publication
 - Compatible with IntelliJ IDEA 2023.3 - 2026.3 (build 233 - 263.*)
 - Built with Gradle 8.5 and Java 17
 - Nordic Light mirrors Nordic Dark: 328 attributes, 0 missing `baseAttributes`, identical UI key set
+- Nord Dark and Nord Light share 425 attributes, 0 missing `baseAttributes`, identical typography and effect signature
 
 ### Planned
 - Additional language support enhancements
