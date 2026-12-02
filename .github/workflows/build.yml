@@ -23,6 +23,9 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
+      - name: Validate themes
+        run: python3 scripts/validate_themes.py
+
       - name: Build plugin
         run: ./gradlew build --no-daemon
 

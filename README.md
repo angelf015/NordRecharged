@@ -4,7 +4,7 @@
 
 ### Beautiful Arctic-inspired color themes for IntelliJ IDEA
 
-[![Version](https://img.shields.io/badge/version-1.7.0-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
+[![Version](https://img.shields.io/badge/version-1.8.0-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
 [![Marketplace Downloads](https://img.shields.io/jetbrains/plugin/d/33028-88C0D0.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![Rating](https://img.shields.io/jetbrains/plugin/r/rating/33028-81A1C1.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![IntelliJ](https://img.shields.io/badge/IntelliJ-2023.3+-81A1C1.svg?style=flat-square)](https://www.jetbrains.com/idea/)
@@ -27,8 +27,19 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 - **Islands UI compatible** - Fully tuned for JetBrains' modern New UI.
 - **Java optimized** - Dedicated Java syntax attributes configured out of the box.
 - **Beyond Java** - Kotlin, Python, JavaScript, TypeScript, XML/HTML, Markdown, SQL, JSON, YAML, and more.
+- **Extended language coverage** - Dedicated Markdown, SQL, JSON, and YAML attributes in all six themes.
 - **Eye-friendly** - Designed for long coding sessions with comfortable contrast.
 - **Actively maintained** - Regular updates so themes keep working across IDE releases.
+
+---
+
+## What's new in 1.8.0
+
+- **Contrast fixes** for Nordic Dark/Light and OneNord Dark/Light: comments, inlay hints, parameter hints, line numbers, and disabled text.
+- **Markdown, SQL, JSON, and YAML coverage** across all six themes.
+- **OneNord UI parity**: tooltips, menus, search match, diff view, checkboxes, radio buttons, code lens, live templates, and notification states.
+- **Unified editor scheme names** so the Color Scheme dropdown matches the theme names in the documentation.
+- **Automated theme validation** in CI for structure, color references, contrast, and release metadata.
 
 ---
 
@@ -115,8 +126,10 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 - `UserService`, `String`, `List` → **Cyan/Turquoise** `#8FBCBB`
 - `findById`, `ArrayList` → **Cyan** `#88C0D0`
 - `"Nord Theme"` → **Green** `#A3BE8C`
-- `100`, `42` → **Purple** `#B48EAD`
-- `// comments` → **Gray** `#616E88` (Italic)
+- `100`, `42` → **Light purple** `#C0A0BA`
+- `@Override` → **Orange** `#D79784`
+- Operators → **Neutral gray** `#7A8799`
+- `// comments` → **Muted gray** `#8592A6` (Italic)
 
 ### Nord Recharged Light
 
@@ -128,7 +141,37 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 - `findById`, `ArrayList` → **Blue** `#446EA2`
 - `"Nord Theme"` → **Green** `#4C7736`
 - `100`, `42` → **Purple** `#905890`
-- `// comments` → **Gray** `#4A5A6D` (Italic)
+- `@Override` → **Orange** `#AE5036`
+- Operators → **Neutral gray** `#7A8799`
+- `// comments` → **Muted gray** `#5E626C` (Italic)
+
+### Nordic Recharged Dark
+
+![Nordic Recharged Dark](docs/nordic-recharged-dark.png)
+
+**Color highlights:**
+
+- `public`, `class`, `void` → **Orange** `#D08770`
+- `UserService`, `String`, `List` → **Yellow** `#EBCB8B`
+- `findById`, `ArrayList` → **Cyan** `#88C0D0`
+- `"Nord Theme"` → **Green** `#A3BE8C`
+- `100`, `42` → **Light purple** `#BE9DB8`
+- `@Override` → **Orange** `#D08770`
+- `// comments` → **Muted gray** `#8592A6` (Italic)
+
+### Nordic Recharged Light
+
+![Nordic Recharged Light](docs/nordic-recharged-light.png)
+
+**Color highlights:**
+
+- `public`, `class`, `void` → **Orange** `#AE5036`
+- `UserService`, `String`, `List` → **Dark yellow** `#8C6523`
+- `findById`, `ArrayList` → **Deep teal** `#29748D`
+- `"Nord Theme"` → **Green** `#4C7736`
+- `100`, `42` → **Purple** `#905890`
+- `@Override` → **Orange** `#AE5036`
+- `// comments` → **Muted gray** `#5E626C` (Italic)
 
 ### OneNord Dark Recharged
 
@@ -136,11 +179,12 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 
 **Color highlights:**
 
-- `public`, `class` → **Purple** `#B589D3` (Bold)
+- `public`, `class` → **Purple** `#C09AB8` (Bold)
 - `UserService`, `String` → **Yellow** `#EBCB8B`
 - `process` → **Blue** `#81A1C1`
 - `name`, instance fields → **Red** `#D57780`
 - `value`, parameters → **Orange** `#D08F70`
+- `// comments` → **Muted gray** `#97A3B8`
 
 ### OneNord Light Recharged
 
@@ -153,6 +197,7 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 - `process` → **Blue** `#446EA2`
 - `name`, instance fields → **Red** `#BF3A47`
 - `value`, parameters → **Orange** `#AE5036`
+- `// comments` → **Muted gray** `#4A5A6D`
 
 ---
 
@@ -180,7 +225,7 @@ cd NordRecharged
 ./gradlew buildPlugin
 
 # The plugin will be in:
-# build/distributions/NordRecharged-1.7.0.zip
+# build/distributions/NordRecharged-1.8.0.zip
 ```
 
 Then follow steps 2-6 from Method 1.
@@ -209,6 +254,8 @@ Each theme is made of two parts, and both should be active for the full experien
 3. Click **Apply** → **OK**.
 
 > **Important:** The plugin registers its editor schemes automatically, but if you reload the plugin or switch schemes, re-select the matching one from the dropdown above.
+>
+> **Note for 1.8.0:** Editor scheme names now match the theme names (for example, *Nord Recharged Dark*). If your scheme resets after upgrading, select it again.
 
 ---
 
@@ -257,13 +304,25 @@ Each theme is made of two parts, and both should be active for the full experien
 
 | Element   | Color  | Hex       | Preview                                               |
 | --------- | ------ | --------- | ----------------------------------------------------- |
-| Keywords  | Purple | `#B589D3` | ![](https://placehold.co/20x20/B589D3/B589D3/png) |
+| Keywords  | Purple | `#C09AB8` | ![](https://placehold.co/20x20/C09AB8/C09AB8/png) |
 | Strings   | Green  | `#91C187` | ![](https://placehold.co/20x20/91C187/91C187/png) |
 | Numbers   | Orange | `#D08F70` | ![](https://placehold.co/20x20/D08F70/D08F70/png) |
 | Classes   | Yellow | `#EBCB8B` | ![](https://placehold.co/20x20/EBCB8B/EBCB8B/png) |
 | Methods   | Blue   | `#81A1C1` | ![](https://placehold.co/20x20/81A1C1/81A1C1/png) |
 | Variables | Red    | `#D57780` | ![](https://placehold.co/20x20/D57780/D57780/png) |
-| Comments  | Gray   | `#6C7A96` | ![](https://placehold.co/20x20/6C7A96/6C7A96/png) |
+| Comments  | Muted gray | `#97A3B8` | ![](https://placehold.co/20x20/97A3B8/97A3B8/png) |
+
+### OneNord Light Theme
+
+| Element   | Color      | Hex       | Preview                                               |
+| --------- | ---------- | --------- | ----------------------------------------------------- |
+| Keywords  | Purple     | `#8559A6` | ![](https://placehold.co/20x20/8559A6/8559A6/png) |
+| Strings   | Green      | `#4C7736` | ![](https://placehold.co/20x20/4C7736/4C7736/png) |
+| Numbers   | Orange     | `#AE5036` | ![](https://placehold.co/20x20/AE5036/AE5036/png) |
+| Classes   | Yellow     | `#8C6523` | ![](https://placehold.co/20x20/8C6523/8C6523/png) |
+| Methods   | Blue       | `#446EA2` | ![](https://placehold.co/20x20/446EA2/446EA2/png) |
+| Variables | Red        | `#BF3A47` | ![](https://placehold.co/20x20/BF3A47/BF3A47/png) |
+| Comments  | Muted gray | `#4A5A6D` | ![](https://placehold.co/20x20/4A5A6D/4A5A6D/png) |
 
 ---
 
@@ -344,6 +403,9 @@ NordRecharged/
 │       ├── nordic-recharged-light.xml
 │       ├── onenord-dark-recharged.xml
 │       └── onenord-light-recharged.xml
+├── scripts/
+│   └── validate_themes.py     # Theme structure/contrast validation
+├── PUBLISHING.md              # Signing and Marketplace publishing guide
 ├── build.gradle.kts            # Build configuration
 └── [Documentation files]
 ```

@@ -6,7 +6,6 @@
         <property name="modified">2026-10-29T00:00:00</property>
         <property name="originalScheme">OneNord Light Recharged</property>
     </metaInfo>
-    <!-- One Dark Vivid layout and attributes, rendered with the OneNord Light palette. -->
     <colors>
         <option name="ADDED_LINES_COLOR" value="6ba84d" />
         <option name="ANNOTATIONS_COLOR" value="3b4252" />
@@ -33,7 +32,7 @@
         <option name="DOCUMENTATION_COLOR" value="e5e9f0" />
         <option name="ERROR_HINT" value="f7e0e0" />
         <option name="FILESTATUS_IDEA_FILESTATUS_IGNORED" value="5e626c" />
-        <option name="FOLDED_TEXT_BORDER_COLOR" value="" />
+        <option name="FOLDED_TEXT_BORDER_COLOR" value="c3cedd" />
         <option name="GUTTER_BACKGROUND" value="eceff4" />
         <option name="HTML_TAG_TREE_LEVEL0" value="b23a47" />
         <option name="HTML_TAG_TREE_LEVEL1" value="8c6523" />
@@ -59,7 +58,7 @@
         <option name="SELECTED_INDENT_GUIDE" value="8d5fb0" />
         <option name="SELECTED_TEARLINE_COLOR" value="4a5a6d" />
         <option name="SELECTION_BACKGROUND" value="d1d9e8" />
-        <option name="SEPARATOR_BELOW_COLOR" value="" />
+        <option name="SEPARATOR_BELOW_COLOR" value="c3cedd" />
         <option name="TEARLINE_COLOR" value="a3acbe" />
         <option name="VCS_ANNOTATIONS_COLOR_1" value="c9d4ea" />
         <option name="VCS_ANNOTATIONS_COLOR_2" value="cfd7e8" />
@@ -603,7 +602,9 @@
             </value>
         </option>
         <option name="DEFAULT_COMMA">
-            <value />
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
         </option>
         <option name="DEFAULT_CONSTANT">
             <value>
@@ -704,7 +705,9 @@
             </value>
         </option>
         <option name="DEFAULT_SEMICOLON">
-            <value />
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
         </option>
         <option name="DEFAULT_STATIC_FIELD">
             <value>
@@ -723,7 +726,7 @@
         </option>
         <option name="DEFAULT_TEMPLATE_LANGUAGE_COLOR">
             <value>
-                <option name="FOREGROUND" value="3b4252" />
+                <option name="FOREGROUND" value="8c6523" />
             </value>
         </option>
         <option name="DEFAULT_VALID_STRING_ESCAPE">
@@ -857,7 +860,7 @@
         <option name="FOLDED_TEXT_ATTRIBUTES">
             <value>
                 <option name="BACKGROUND" value="d1d9e8" />
-                <option name="FOREGROUND" value="5e626c" />
+                <option name="FOREGROUND" value="4a5a6d" />
                 <option name="EFFECT_TYPE" value="2" />
             </value>
         </option>
@@ -1065,7 +1068,7 @@
         </option>
         <option name="IDENTIFIER_UNDER_CARET_ATTRIBUTES">
             <value>
-                <option name="BACKGROUND" value="d1d9e8" />
+                <option name="BACKGROUND" value="d8e1f0" />
                 <option name="ERROR_STRIPE_COLOR" value="4f6faa" />
                 <option name="EFFECT_TYPE" value="1" />
             </value>
@@ -1099,13 +1102,13 @@
         <option name="INLAY_DEFAULT">
             <value>
                 <option name="BACKGROUND" value="d1d9e8" />
-                <option name="FOREGROUND" value="5e626c" />
+                <option name="FOREGROUND" value="4a5a6d" />
             </value>
         </option>
         <option name="INLINE_PARAMETER_HINT">
             <value>
                 <option name="BACKGROUND" value="d1d9e8" />
-                <option name="FOREGROUND" value="5e626c" />
+                <option name="FOREGROUND" value="4a5a6d" />
             </value>
         </option>
         <option name="INLINE_PARAMETER_HINT_CURRENT">
@@ -1191,12 +1194,13 @@
         </option>
         <option name="JSON.KEYWORD">
             <value>
-                <option name="FOREGROUND" value="ae5036" />
+                <option name="FOREGROUND" value="8559a6" />
+                <option name="FONT_TYPE" value="1" />
             </value>
         </option>
         <option name="JSON.PROPERTY_KEY">
             <value>
-                <option name="FOREGROUND" value="bf3a47" />
+                <option name="FOREGROUND" value="8c6523" />
             </value>
         </option>
         <option name="JSP_DIRECTIVE_NAME">
@@ -1424,7 +1428,7 @@
                 <option name="FOREGROUND" value="8c6523" />
             </value>
         </option>
-        <option name="MARKDOWN_BOLD">
+        <option name="MARKDOWN_BOLD" baseAttributes="MARKDOWN_TEXT">
             <value>
                 <option name="FONT_TYPE" value="1" />
             </value>
@@ -1432,44 +1436,51 @@
         <option name="MARKDOWN_CODE_SPAN">
             <value>
                 <option name="FOREGROUND" value="4c7736" />
+                <option name="BACKGROUND" value="e5e9f0" />
             </value>
         </option>
         <option name="MARKDOWN_CODE_SPAN_MARKER">
             <value>
-                <option name="FOREGROUND" value="4c7736" />
+                <option name="FOREGROUND" value="6e7a8f" />
             </value>
         </option>
         <option name="MARKDOWN_HEADER_LEVEL_1">
             <value>
-                <option name="FOREGROUND" value="29748d" />
+                <option name="FOREGROUND" value="446ea2" />
+                <option name="FONT_TYPE" value="1" />
             </value>
         </option>
         <option name="MARKDOWN_HEADER_LEVEL_2">
             <value>
-                <option name="FOREGROUND" value="29748d" />
+                <option name="FOREGROUND" value="8c6523" />
+                <option name="FONT_TYPE" value="1" />
             </value>
         </option>
         <option name="MARKDOWN_HEADER_LEVEL_3">
             <value>
-                <option name="FOREGROUND" value="29748d" />
+                <option name="FOREGROUND" value="8559a6" />
+                <option name="FONT_TYPE" value="1" />
             </value>
         </option>
         <option name="MARKDOWN_HEADER_LEVEL_4">
             <value>
-                <option name="FOREGROUND" value="29748d" />
+                <option name="FOREGROUND" value="3b4252" />
+                <option name="FONT_TYPE" value="1" />
             </value>
         </option>
         <option name="MARKDOWN_HEADER_LEVEL_5">
             <value>
-                <option name="FOREGROUND" value="29748d" />
+                <option name="FOREGROUND" value="3b4252" />
+                <option name="FONT_TYPE" value="1" />
             </value>
         </option>
         <option name="MARKDOWN_HEADER_LEVEL_6">
             <value>
-                <option name="FOREGROUND" value="29748d" />
+                <option name="FOREGROUND" value="3b4252" />
+                <option name="FONT_TYPE" value="1" />
             </value>
         </option>
-        <option name="MARKDOWN_ITALIC">
+        <option name="MARKDOWN_ITALIC" baseAttributes="MARKDOWN_TEXT">
             <value>
                 <option name="FONT_TYPE" value="2" />
             </value>
@@ -1481,7 +1492,7 @@
         </option>
         <option name="MARKDOWN_TABLE_SEPARATOR">
             <value>
-                <option name="FOREGROUND" value="4a5a6d" />
+                <option name="FOREGROUND" value="6e7a8f" />
             </value>
         </option>
         <option name="MARKED_FOR_REMOVAL_ATTRIBUTES">
@@ -2039,8 +2050,9 @@
         <option name="SASS_VARIABLE" baseAttributes="DEFAULT_INSTANCE_FIELD" />
         <option name="SEARCH_RESULT_ATTRIBUTES">
             <value>
-                <option name="BACKGROUND" value="c3cedd" />
-                <option name="EFFECT_COLOR" value="446ea2" />
+                <option name="BACKGROUND" value="f4e8d0" />
+                <option name="EFFECT_COLOR" value="8c6523" />
+                <option name="ERROR_STRIPE_COLOR" value="8c6523" />
             </value>
         </option>
         <option name="SLIM_BAD_CHARACTER">
@@ -2101,8 +2113,18 @@
                 <option name="FOREGROUND" value="ae5036" />
             </value>
         </option>
-        <option baseAttributes="SQL_COLUMN" name="SQL_OUTER_QUERY_COLUMN" />
-        <option baseAttributes="DEFAULT_PREDEFINED_SYMBOL" name="SQL_SYNTHETIC_ENTITY" />
+        <option baseAttributes="SQL_COLUMN" name="SQL_OUTER_QUERY_COLUMN">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
+        <option baseAttributes="DEFAULT_PREDEFINED_SYMBOL" name="SQL_SYNTHETIC_ENTITY">
+            <value>
+                <option name="FOREGROUND" value="4a5a6d" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
         <option name="STATIC_FINAL_FIELD_ATTRIBUTES">
             <value>
                 <option name="FOREGROUND" value="ae5036" />
@@ -2164,9 +2186,9 @@
         </option>
         <option name="TEXT_SEARCH_RESULT_ATTRIBUTES">
             <value>
-                <option name="BACKGROUND" value="c3cedd" />
-                <option name="EFFECT_COLOR" value="446ea2" />
-                <option name="ERROR_STRIPE_COLOR" value="446ea2" />
+                <option name="BACKGROUND" value="f4e8d0" />
+                <option name="EFFECT_COLOR" value="8c6523" />
+                <option name="ERROR_STRIPE_COLOR" value="8c6523" />
             </value>
         </option>
         <option name="TODO_DEFAULT_ATTRIBUTES">
@@ -2246,15 +2268,16 @@
         </option>
         <option name="WRITE_IDENTIFIER_UNDER_CARET_ATTRIBUTES">
             <value>
-                <option name="BACKGROUND" value="d1d9e8" />
+                <option name="BACKGROUND" value="d8e1f0" />
                 <option name="ERROR_STRIPE_COLOR" value="4f6faa" />
                 <option name="EFFECT_TYPE" value="1" />
             </value>
         </option>
         <option name="WRITE_SEARCH_RESULT_ATTRIBUTES">
             <value>
-                <option name="BACKGROUND" value="c3cedd" />
-                <option name="EFFECT_COLOR" value="446ea2" />
+                <option name="BACKGROUND" value="f4e8d0" />
+                <option name="EFFECT_COLOR" value="8c6523" />
+                <option name="ERROR_STRIPE_COLOR" value="8c6523" />
             </value>
         </option>
         <option name="WRONG_REFERENCES_ATTRIBUTES">
@@ -2304,12 +2327,12 @@
         <option baseAttributes="DEFAULT_LOCAL_VARIABLE" name="XPATH.XPATH_VARIABLE" />
         <option name="YAML_ANCHOR">
             <value>
-                <option name="FOREGROUND" value="8c6523" />
+                <option name="FOREGROUND" value="8559a6" />
             </value>
         </option>
         <option name="YAML_SCALAR_KEY">
             <value>
-                <option name="FOREGROUND" value="bf3a47" />
+                <option name="FOREGROUND" value="8c6523" />
             </value>
         </option>
         <option name="YAML_SCALAR_LIST">
@@ -2324,7 +2347,7 @@
         </option>
         <option name="YAML_TEXT">
             <value>
-                <option name="FOREGROUND" value="4c7736" />
+                <option name="FOREGROUND" value="3b4252" />
             </value>
         </option>
         <option name="com.plan9.IDENTIFIER">
@@ -2426,11 +2449,6 @@
                 <option name="FOREGROUND" value="bf3a47" />
             </value>
         </option>
-        <option name="DEFAULT_TEMPLATE_LANGUAGE_COLOR">
-            <value>
-                <option name="FOREGROUND" value="8c6523" />
-            </value>
-        </option>
         <option name="CLASS_NAME_ATTRIBUTES">
             <value>
                 <option name="FOREGROUND" value="8c6523" />
@@ -2484,6 +2502,466 @@
         <option name="SQL_COLUMN">
             <value>
                 <option name="FOREGROUND" value="3b4252" />
+            </value>
+        </option>
+        <option name="MARKDOWN_TEXT">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+            </value>
+        </option>
+        <option name="MARKDOWN_BOLD_MARKER">
+            <value>
+                <option name="FOREGROUND" value="6e7a8f" />
+            </value>
+        </option>
+        <option name="MARKDOWN_ITALIC_MARKER">
+            <value>
+                <option name="FOREGROUND" value="6e7a8f" />
+            </value>
+        </option>
+        <option name="MARKDOWN_BLOCK_QUOTE">
+            <value>
+                <option name="BACKGROUND" value="e5e9f0" />
+            </value>
+        </option>
+        <option name="MARKDOWN_BLOCK_QUOTE_MARKER">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="MARKDOWN_LIST_MARKER">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="MARKDOWN_HEADER_MARKER">
+            <value>
+                <option name="FOREGROUND" value="6e7a8f" />
+            </value>
+        </option>
+        <option name="MARKDOWN_UNORDERED_LIST" baseAttributes="MARKDOWN_TEXT" />
+        <option name="MARKDOWN_ORDERED_LIST" baseAttributes="MARKDOWN_TEXT" />
+        <option name="MARKDOWN_LIST_ITEM" baseAttributes="MARKDOWN_TEXT" />
+        <option name="MARKDOWN_HTML_BLOCK">
+            <value>
+                <option name="FOREGROUND" value="8c6523" />
+            </value>
+        </option>
+        <option name="MARKDOWN_INLINE_HTML">
+            <value>
+                <option name="FOREGROUND" value="8c6523" />
+            </value>
+        </option>
+        <option name="MARKDOWN_HRULE">
+            <value>
+                <option name="FOREGROUND" value="6e7a8f" />
+            </value>
+        </option>
+        <option name="MARKDOWN_CODE_BLOCK">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+                <option name="BACKGROUND" value="e5e9f0" />
+            </value>
+        </option>
+        <option name="MARKDOWN_CODE_FENCE">
+            <value>
+                <option name="FOREGROUND" value="6e7a8f" />
+                <option name="BACKGROUND" value="e5e9f0" />
+            </value>
+        </option>
+        <option name="MARKDOWN_CODE_FENCE_BACKGROUND">
+            <value>
+                <option name="BACKGROUND" value="e5e9f0" />
+            </value>
+        </option>
+        <option name="MARKDOWN_CODE_FENCE_MARKER">
+            <value>
+                <option name="FOREGROUND" value="6e7a8f" />
+            </value>
+        </option>
+        <option name="MARKDOWN_CODE_FENCE_LANGUAGE">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="MARKDOWN_STRIKE_THROUGH" baseAttributes="MARKDOWN_TEXT">
+            <value>
+                <option name="EFFECT_COLOR" value="3b4252" />
+                <option name="EFFECT_TYPE" value="3" />
+            </value>
+        </option>
+        <option name="MARKDOWN_LINK_DEFINITION">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="MARKDOWN_REFERENCE_LINK">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+                <option name="FONT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="MARKDOWN_IMAGE">
+            <value>
+                <option name="FOREGROUND" value="8559a6" />
+            </value>
+        </option>
+        <option name="MARKDOWN_EXPLICIT_LINK">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+                <option name="EFFECT_COLOR" value="446ea2" />
+                <option name="EFFECT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="MARKDOWN_LINK_TEXT">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="MARKDOWN_LINK_DESTINATION">
+            <value>
+                <option name="FOREGROUND" value="4c7736" />
+            </value>
+        </option>
+        <option name="MARKDOWN_LINK_LABEL">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="MARKDOWN_CITATION">
+            <value>
+                <option name="FOREGROUND" value="8c6523" />
+            </value>
+        </option>
+        <option name="MARKDOWN_AUTO_LINK">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+                <option name="EFFECT_COLOR" value="446ea2" />
+                <option name="EFFECT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="MARKDOWN_COMMENT">
+            <value>
+                <option name="FOREGROUND" value="4a5a6d" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="MARKDOWN_DEFINITION_LIST" baseAttributes="MARKDOWN_TEXT" />
+        <option name="MARKDOWN_TERM">
+            <value>
+                <option name="FOREGROUND" value="8c6523" />
+                <option name="FONT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="MARKDOWN_DEFINITION" baseAttributes="MARKDOWN_TEXT" />
+        <option name="MARKDOWN_DEFINITION_LIST_MARKER">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="MARKDOWN_FRONT_MATTER_HEADER_DELIMITER">
+            <value>
+                <option name="FOREGROUND" value="6e7a8f" />
+            </value>
+        </option>
+        <option name="MARKDOWN_FOOTNOTE_DEFINITION">
+            <value>
+                <option name="FOREGROUND" value="8559a6" />
+            </value>
+        </option>
+        <option name="MARKDOWN_INLINE_FOOTNOTE">
+            <value>
+                <option name="FOREGROUND" value="8559a6" />
+            </value>
+        </option>
+        <option name="MARKDOWN_ALERT_TITLE_NOTE">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+                <option name="FONT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="MARKDOWN_ALERT_TITLE_TIP">
+            <value>
+                <option name="FOREGROUND" value="4c7736" />
+                <option name="FONT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="MARKDOWN_ALERT_TITLE_IMPORTANT">
+            <value>
+                <option name="FOREGROUND" value="8559a6" />
+                <option name="FONT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="MARKDOWN_ALERT_TITLE_WARNING">
+            <value>
+                <option name="FOREGROUND" value="c75b3e" />
+                <option name="FONT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="MARKDOWN_ALERT_TITLE_CAUTION">
+            <value>
+                <option name="FOREGROUND" value="b23a47" />
+                <option name="FONT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="SQL_BAD_CHARACTER">
+            <value>
+                <option name="FOREGROUND" value="b23a47" />
+                <option name="EFFECT_COLOR" value="b23a47" />
+                <option name="EFFECT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="SQL_COMMENT">
+            <value>
+                <option name="FOREGROUND" value="4a5a6d" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="SQL_IDENT_DELIMITED">
+            <value>
+                <option name="FOREGROUND" value="8c6523" />
+            </value>
+        </option>
+        <option name="SQL_IDENT">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+            </value>
+        </option>
+        <option name="SQL_SEMICOLON">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="SQL_COMMA">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="SQL_DOT">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="SQL_PARENS">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="SQL_BRACKETS">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="SQL_BRACES">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="SQL_STRING">
+            <value>
+                <option name="FOREGROUND" value="4c7736" />
+            </value>
+        </option>
+        <option name="SQL_NUMBER">
+            <value>
+                <option name="FOREGROUND" value="ae5036" />
+            </value>
+        </option>
+        <option name="SQL_KEYWORD">
+            <value>
+                <option name="FOREGROUND" value="8559a6" />
+                <option name="FONT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="SQL_TYPE">
+            <value>
+                <option name="FOREGROUND" value="8c6523" />
+            </value>
+        </option>
+        <option name="SQL_PROCEDURE">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="SQL_PARAMETER">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="SQL_VARIABLE">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+            </value>
+        </option>
+        <option name="SQL_LABEL">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="SQL_LOCAL_ALIAS">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="SQL_TABLE">
+            <value>
+                <option name="FOREGROUND" value="8c6523" />
+            </value>
+        </option>
+        <option name="SQL_SCHEMA">
+            <value>
+                <option name="FOREGROUND" value="8c6523" />
+            </value>
+        </option>
+        <option name="SQL_DATABASE_OBJECT">
+            <value>
+                <option name="FOREGROUND" value="8c6523" />
+            </value>
+        </option>
+        <option name="SQL_EXTERNAL_TOOL">
+            <value>
+                <option name="FOREGROUND" value="8559a6" />
+            </value>
+        </option>
+        <option name="JSON.STRING">
+            <value>
+                <option name="FOREGROUND" value="4c7736" />
+            </value>
+        </option>
+        <option name="JSON.NUMBER">
+            <value>
+                <option name="FOREGROUND" value="ae5036" />
+            </value>
+        </option>
+        <option name="JSON.BRACES">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="JSON.BRACKETS">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="JSON.COMMA">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="JSON.COLON">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="JSON.VALID_ESCAPE">
+            <value>
+                <option name="FOREGROUND" value="29748d" />
+            </value>
+        </option>
+        <option name="JSON.INVALID_ESCAPE">
+            <value>
+                <option name="FOREGROUND" value="b23a47" />
+                <option name="EFFECT_COLOR" value="b23a47" />
+                <option name="EFFECT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="JSON.LINE_COMMENT">
+            <value>
+                <option name="FOREGROUND" value="4a5a6d" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="JSON.BLOCK_COMMENT">
+            <value>
+                <option name="FOREGROUND" value="4a5a6d" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="JSON.IDENTIFIER">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+            </value>
+        </option>
+        <option name="JSON.PARAMETER">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="YAML_COMMENT">
+            <value>
+                <option name="FOREGROUND" value="4a5a6d" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="YAML_SCALAR_DSTRING">
+            <value>
+                <option name="FOREGROUND" value="4c7736" />
+            </value>
+        </option>
+        <option name="YAML_SCALAR_STRING">
+            <value>
+                <option name="FOREGROUND" value="4c7736" />
+            </value>
+        </option>
+        <option name="YAML_SIGN">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="DEFAULT_BRACES">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="DEFAULT_BRACKETS">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="DEFAULT_DOT">
+            <value>
+                <option name="FOREGROUND" value="446ea2" />
+            </value>
+        </option>
+        <option name="EXCLUDED_FROM_COMPILE">
+            <value>
+                <option name="BACKGROUND" value="e5e9f0" />
+                <option name="FOREGROUND" value="6e7a8f" />
+            </value>
+        </option>
+        <option name="LOG_EXPIRED_ENTRY">
+            <value>
+                <option name="FOREGROUND" value="6e7a8f" />
+            </value>
+        </option>
+        <option name="CODE_LENS_BORDER_COLOR">
+            <value>
+                <option name="EFFECT_COLOR" value="6e7a8f" />
+            </value>
+        </option>
+        <option name="org.rust.CFG_DISABLED_CODE">
+            <value>
+                <option name="FOREGROUND" value="6e7a8f" />
+            </value>
+        </option>
+        <option name="BASH.LINE_COMMENT">
+            <value>
+                <option name="FOREGROUND" value="4a5a6d" />
+            </value>
+        </option>
+        <option name="TEXT_STYLE_ERROR">
+            <value>
+                <option name="EFFECT_COLOR" value="b23a47" />
+                <option name="EFFECT_TYPE" value="5" />
+            </value>
+        </option>
+        <option name="TEXT_STYLE_WARNING">
+            <value>
+                <option name="EFFECT_COLOR" value="c75b3e" />
+                <option name="EFFECT_TYPE" value="5" />
             </value>
         </option>
     </attributes>

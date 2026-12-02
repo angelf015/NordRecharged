@@ -5,6 +5,37 @@ All notable changes to the Nord Recharged theme plugin will be documented in thi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.8.0] - 2026-12-01
+
+### Added
+- **Language coverage across all six themes**: Markdown, SQL, JSON, and YAML attributes are now available in Nord, Nordic, and OneNord dark/light schemes
+- **OneNord UI parity**: tooltips, menus, text fields, scrollbars, search match, diff view, checkboxes, radio buttons, code lens, live templates, notification states, and complete file colors
+- **Automated theme validation**: `scripts/validate_themes.py` checks structure, color references, contrast, base attributes, dark/light parity, and release metadata in CI
+- **Unified editor scheme names**: schemes are now displayed as *Nord Recharged Dark*, *Nord Recharged Light*, *Nordic Recharged Dark*, and *Nordic Recharged Light*
+
+### Changed
+- **Nordic Dark contrast**: comments `1.98:1 → 4.62:1`, inlay hints `1.36:1 → 4.41:1`, parameter hints `1.75:1 → 5.13:1`, plus brighter line numbers, whitespace, disabled text, search, and occurrence states
+- **Nordic Light contrast**: current parameter hint `4.01:1 → 5.02:1`, plus distinct search and occurrence states
+- **OneNord Dark contrast**: comments `2.89:1 → 4.90:1`, inlay/parameter hints `2.48:1 → 4.88:1`, brighter line numbers and purple accents, and distinct search/occurrence states
+- **OneNord Light contrast**: inlay/parameter hints `4.30:1 → 4.98:1`, plus distinct search and occurrence states
+- **Nordic and OneNord language coverage**: Nordic gained 97 new attributes (`328 → 425`); OneNord gained Markdown/SQL and missing JSON/YAML keys (`507 → 597`)
+- **OneNord UI**: aligned editor chrome and notification/file-color behavior with the other themes
+- **Documentation**: README updated with 1.8.0 highlights, OneNord Light palette, language coverage, and scheme-name upgrade notes
+
+### Fixed
+- **OneNord cleanup**: removed a duplicate `DEFAULT_TEMPLATE_LANGUAGE_COLOR` definition and filled empty `FOLDED_TEXT_BORDER_COLOR` / `SEPARATOR_BELOW_COLOR` values
+- **Dark/light parity**: all three theme families now have matching attribute order, base attributes, and typography signatures
+- **CI validation**: theme regressions now fail the build before packaging
+
+### Technical
+- Version bumped to 1.8.0 for JetBrains Marketplace publication
+- Nord and Nordic schemes: 425 attributes each, 0 missing `baseAttributes`
+- OneNord schemes: 597 attributes each, 0 missing `baseAttributes`
+- Compatible with IntelliJ IDEA 2023.3 - 2026.3 (build 233 - 263.*)
+- Built with Gradle 8.5 and Java 17
+
+---
+
 ## [1.7.0] - 2026-12-01
 
 ### Added
@@ -204,6 +235,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - OneNord color palette: Ryan Mehri (@rmehri01)
 - Inspired by Nord JetBrains and OneNord JetBrains themes
 
+[1.8.0]: https://github.com/angelf015/NordRecharged/releases/tag/v1.8.0
 [1.7.0]: https://github.com/angelf015/NordRecharged/releases/tag/v1.7.0
 [1.6.0]: https://github.com/angelf015/NordRecharged/releases/tag/v1.6.0
 [1.5.1]: https://github.com/angelf015/NordRecharged/releases/tag/v1.5.1

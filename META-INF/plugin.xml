@@ -2,7 +2,7 @@
 <idea-plugin>
     <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
     <id>com.nordrecharged.themes</id>
-    <version>1.7.0</version>
+    <version>1.8.0</version>
 
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
@@ -76,21 +76,25 @@
     <!-- Short summary of new features and bugfixes in the latest plugin version.
          Displayed on the Plugin Page and IDE Plugin Manager. Simple HTML elements can be included between <![CDATA[  ]]> tags. -->
     <change-notes><![CDATA[
-        <h3>Version 1.7.0 (2026-12-01)</h3>
+        <h3>Version 1.8.0 (2026-12-01)</h3>
 
         <h4>Added</h4>
         <ul>
-            <li><strong>Nordic Recharged Light</strong> - new light theme based on the Nordic Neovim palette, with soft Polar Night surfaces, darkened Aurora accents, and the same 328 editor attributes as Nordic Dark.</li>
-            <li><strong>Nord Dark/Light language coverage</strong> - dedicated Markdown, SQL, JSON, and YAML attributes so these files no longer fall back to the parent theme.</li>
-            <li><strong>Six-theme set</strong> - Nord, Nordic, and OneNord now each include dark and light variants.</li>
+            <li><strong>Language coverage</strong> - Markdown, SQL, JSON, and YAML attributes are now available in all six themes.</li>
+            <li><strong>OneNord UI parity</strong> - added tooltips, menus, text fields, scrollbars, search match, diff view, checkboxes, radio buttons, code lens, live templates, notification states, and complete file colors.</li>
+            <li><strong>Automated theme validation</strong> - CI now checks theme structure, color references, contrast, and release metadata.</li>
         </ul>
 
         <h4>Changed</h4>
         <ul>
-            <li><strong>Nord Recharged Dark refreshed</strong> - stronger semantic hierarchy with neutral operators, bold declarations, italic fields/parameters, orange annotations, and distinct search/selection states.</li>
-            <li><strong>Nord Recharged Light refreshed</strong> - mirrors the Dark hierarchy, state separation, language coverage, and accent changes.</li>
-            <li><strong>Contrast and readability</strong> - brighter comments, line numbers, whitespace, inlay hints, parameter hints, and numbers.</li>
-            <li><strong>Documentation</strong> - plugin description, README, contributing guide, and changelog updated for six themes and the refreshed Nord schemes.</li>
+            <li><strong>Nordic and OneNord contrast</strong> - comments, inlay hints, parameter hints, line numbers, disabled text, and editor states are now readable across dark and light variants.</li>
+            <li><strong>Editor scheme names</strong> - scheme names now match the theme names in the IDE selector. Reselect the scheme if it resets after upgrading.</li>
+            <li><strong>Documentation</strong> - README updated with 1.8.0 highlights, palette tables, language coverage, and scheme-name notes.</li>
+        </ul>
+
+        <h4>Fixed</h4>
+        <ul>
+            <li><strong>OneNord cleanup</strong> - removed a duplicate template-language attribute and filled empty editor color values.</li>
         </ul>
 
         <p><a href="https://github.com/angelf015/NordRecharged/blob/main/CHANGELOG.md">Full Changelog on GitHub</a></p>

@@ -6,7 +6,7 @@
 ./gradlew clean buildPlugin verifyPlugin
 ```
 
-The plugin distribution is generated at `build/distributions/NordRecharged-1.7.0.zip`.
+The plugin distribution is generated at `build/distributions/NordRecharged-1.8.0.zip`.
 
 ## 2. Sign the plugin
 
