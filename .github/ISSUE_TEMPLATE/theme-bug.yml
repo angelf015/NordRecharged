@@ -1,0 +1,89 @@
+name: Theme bug or contrast issue
+description: Report a color, contrast, or syntax highlighting problem in a Nord Recharged theme.
+title: "[Theme] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Nord Recharged. Please include a screenshot whenever possible.
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options:
+        - Nord Recharged Dark
+        - Nord Recharged Light
+        - Nordic Recharged Dark
+        - Nordic Recharged Light
+        - OneNord Dark Recharged
+        - OneNord Light Recharged
+    validations:
+      required: true
+  - type: dropdown
+    id: variant
+    attributes:
+      label: Variant
+      options: [Dark, Light]
+    validations:
+      required: true
+  - type: input
+    id: ide-version
+    attributes:
+      label: IntelliJ IDEA version
+      placeholder: "2023.3, 2024.3, 2025.3, 2026.3..."
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language / file type
+      placeholder: "Java, Kotlin, Markdown, SQL, JSON, YAML..."
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What looks wrong and where?
+      placeholder: "Comments are hard to read in the diff view..."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Look at ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag and drop images here if possible.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have checked the latest version of the plugin.
+          required: true
+        - label: I have included the theme, IDE version, and language.
+          required: true

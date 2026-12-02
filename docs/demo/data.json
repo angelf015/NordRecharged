@@ -1,0 +1,17 @@
+{
+  "theme": "Nord Recharged",
+  "version": "1.8.0",
+  "dark": true,
+  "languages": ["java", "kotlin", "markdown", "sql", "json", "yaml"],
+  "contrast": {
+    "primary": 10.84,
+    "comments": 3.96,
+    "hints": 5.13
+  },
+  "features": {
+    "searchHighlight": true,
+    "inlayHints": true,
+    "terminal": true
+  },
+  "notes": null
+}

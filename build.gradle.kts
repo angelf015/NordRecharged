@@ -4,7 +4,9 @@ plugins {
 }
 
 group = "com.nordrecharged"
-version = "1.8.0"
+version = "1.8.1"
+
+val platformVersion = providers.gradleProperty("platformVersion").orElse("2023.3")
 
 repositories {
     mavenCentral()
@@ -19,7 +21,7 @@ sourceSets {
 }
 
 intellij {
-    version.set("2023.3")
+    version.set(platformVersion)
     type.set("IC")
     plugins.set(listOf())
 }

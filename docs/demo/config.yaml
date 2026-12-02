@@ -1,0 +1,22 @@
+# Nord Recharged theme preview
+theme: Nord Recharged
+version: 1.8.0
+dark: true
+editor:
+  font: JetBrains Mono
+  size: 18
+  lineSpacing: 1.2
+  features:
+    - inlay-hints
+    - parameter-hints
+    - indent-guides
+anchors:
+  defaults: &defaults
+    enabled: true
+    contrast: high
+  search:
+    <<: *defaults
+    background: "#4A4636"
+  occurrence:
+    <<: *defaults
+    background: "#3A4A60"

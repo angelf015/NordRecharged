@@ -7,8 +7,12 @@ on:
 
 jobs:
   build:
-    name: Build and verify
+    name: Build and verify (${{ matrix.platform }})
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: ["2023.3", "2026.3"]
 
     steps:
       - name: Checkout
@@ -27,12 +31,20 @@ jobs:
         run: python3 scripts/validate_themes.py
 
       - name: Build plugin
-        run: ./gradlew build --no-daemon
+        run: ./gradlew build --no-daemon -PplatformVersion=${{ matrix.platform }}
 
       - name: Verify plugin
-        run: ./gradlew verifyPlugin --no-daemon
+        run: ./gradlew verifyPlugin --no-daemon -PplatformVersion=${{ matrix.platform }}
+
+      - name: Upload contrast report
+        uses: actions/upload-artifact@v4
+        with:
+          name: theme-contrast-${{ matrix.platform }}
+          path: build/reports/theme-contrast.md
+          if-no-files-found: error
 
       - name: Upload plugin artifact
+        if: matrix.platform == '2023.3'
         uses: actions/upload-artifact@v4
         with:
           name: NordRecharged

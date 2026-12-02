@@ -2,7 +2,7 @@
 <idea-plugin>
     <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
     <id>com.nordrecharged.themes</id>
-    <version>1.8.0</version>
+    <version>1.8.1</version>
 
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
@@ -76,25 +76,22 @@
     <!-- Short summary of new features and bugfixes in the latest plugin version.
          Displayed on the Plugin Page and IDE Plugin Manager. Simple HTML elements can be included between <![CDATA[  ]]> tags. -->
     <change-notes><![CDATA[
-        <h3>Version 1.8.0 (2026-12-01)</h3>
+        <h3>Version 1.8.1 (2026-12-02)</h3>
 
         <h4>Added</h4>
         <ul>
-            <li><strong>Language coverage</strong> - Markdown, SQL, JSON, and YAML attributes are now available in all six themes.</li>
-            <li><strong>OneNord UI parity</strong> - added tooltips, menus, text fields, scrollbars, search match, diff view, checkboxes, radio buttons, code lens, live templates, notification states, and complete file colors.</li>
-            <li><strong>Automated theme validation</strong> - CI now checks theme structure, color references, contrast, and release metadata.</li>
+            <li><strong>Complete OneNord coverage</strong> - added the remaining 34 debugger, Jupyter, Kotlin, CSS/SASS, Go, JSP/HTML, XML/XPath, ANTLR, OC, PHP, TOML, and CMake attributes.</li>
+            <li><strong>Unified UI contract</strong> - all six themes now share the same 59 top-level UI keys and a common semantic color layer.</li>
+            <li><strong>Compatibility matrix</strong> - CI builds and verifies against IntelliJ 2023.3 and 2026.3.</li>
+            <li><strong>Contrast report</strong> - CI generates and uploads a theme contrast report.</li>
+            <li><strong>Feature gallery and demo</strong> - Markdown, JSON, YAML, terminal, Search Everywhere, and diff screenshots, plus a demo project and capture script.</li>
+            <li><strong>Contributor tooling</strong> - QA checklist, architecture guide, issue forms, PR template, and release script.</li>
         </ul>
 
         <h4>Changed</h4>
         <ul>
-            <li><strong>Nordic and OneNord contrast</strong> - comments, inlay hints, parameter hints, line numbers, disabled text, and editor states are now readable across dark and light variants.</li>
-            <li><strong>Editor scheme names</strong> - scheme names now match the theme names in the IDE selector. Reselect the scheme if it resets after upgrading.</li>
-            <li><strong>Documentation</strong> - README updated with 1.8.0 highlights, palette tables, language coverage, and scheme-name notes.</li>
-        </ul>
-
-        <h4>Fixed</h4>
-        <ul>
-            <li><strong>OneNord cleanup</strong> - removed a duplicate template-language attribute and filled empty editor color values.</li>
+            <li><strong>OneNord</strong> - completed missing attributes and aligned UI keys with the rest of the themes.</li>
+            <li><strong>Documentation</strong> - README updated with 1.8.1 highlights, gallery, and coverage details.</li>
         </ul>
 
         <p><a href="https://github.com/angelf015/NordRecharged/blob/main/CHANGELOG.md">Full Changelog on GitHub</a></p>

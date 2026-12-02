@@ -2964,5 +2964,151 @@
                 <option name="EFFECT_TYPE" value="5" />
             </value>
         </option>
+        <option name="ANTLRv4_RULENAME" baseAttributes="DEFAULT_PARAMETER" />
+        <option name="ANTLRv4_TOKENNAME" baseAttributes="DEFAULT_INSTANCE_FIELD" />
+        <option name="Closure braces" baseAttributes="Braces" />
+        <option name="GO_SHADOWING_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE" />
+        <option name="HTML_CUSTOM_TAG_NAME" baseAttributes="HTML_TAG_NAME" />
+        <option name="XML_CUSTOM_TAG_NAME" baseAttributes="XML_TAG_NAME" />
+        <option name="XPATH.FUNCTION" baseAttributes="DEFAULT_FUNCTION_CALL" />
+        <option name="Braces">
+            <value>
+                <option name="FOREGROUND" value="81a1c1" />
+            </value>
+        </option>
+        <option name="CSS.CLASS_NAME">
+            <value>
+                <option name="FOREGROUND" value="ebcb8b" />
+            </value>
+        </option>
+        <option name="CSS.COLON">
+            <value>
+                <option name="FOREGROUND" value="81a1c1" />
+            </value>
+        </option>
+        <option name="DEBUGGER_SMART_STEP_INTO_SELECTION">
+            <value>
+                <option name="BACKGROUND" value="3f4758" />
+                <option name="EFFECT_COLOR" value="81a1c1" />
+            </value>
+        </option>
+        <option name="DEBUGGER_SMART_STEP_INTO_TARGET">
+            <value>
+                <option name="BACKGROUND" value="3f4758" />
+            </value>
+        </option>
+        <option name="DEFAULT_DOC_MARKUP">
+            <value>
+                <option name="FOREGROUND" value="91c187" />
+            </value>
+        </option>
+        <option name="DEFAULT_HIGHLIGHTED_REFERENCE">
+            <value>
+                <option name="EFFECT_COLOR" value="81a1c1" />
+                <option name="EFFECT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="GO_COMMENT_REFERENCE">
+            <value>
+                <option name="FOREGROUND" value="81a1c1" />
+            </value>
+        </option>
+        <option name="JSP_ATTRIBUTE_NAME">
+            <value>
+                <option name="FOREGROUND" value="ebcb8b" />
+            </value>
+        </option>
+        <option name="JSP_SCRIPTING_BACKGROUND">
+            <value>
+                <option name="BACKGROUND" value="2e3440" />
+            </value>
+        </option>
+        <option name="JUPYTER_INLINE_VALUES">
+            <value>
+                <option name="FOREGROUND" value="97a3b8" />
+                <option name="FONT_TYPE" value="2" />
+            </value>
+        </option>
+        <option name="KOTLIN_COLON">
+            <value>
+                <option name="FOREGROUND" value="81a1c1" />
+            </value>
+        </option>
+        <option name="KOTLIN_DOUBLE_COLON">
+            <value>
+                <option name="FOREGROUND" value="81a1c1" />
+            </value>
+        </option>
+        <option name="KOTLIN_EXCLEXCL">
+            <value>
+                <option name="FOREGROUND" value="81a1c1" />
+            </value>
+        </option>
+        <option name="KOTLIN_QUEST">
+            <value>
+                <option name="FOREGROUND" value="81a1c1" />
+            </value>
+        </option>
+        <option name="LIVE_TEMPLATE_INACTIVE_SEGMENT">
+            <value>
+                <option name="EFFECT_COLOR" value="97a3b8" />
+            </value>
+        </option>
+        <option name="LiveLiteralsHighlightAttribute">
+            <value>
+                <option name="EFFECT_COLOR" value="97a3b8" />
+            </value>
+        </option>
+        <option name="NOT_TOP_FRAME_ATTRIBUTES">
+            <value>
+                <option name="BACKGROUND" value="3f4758" />
+            </value>
+        </option>
+        <option name="OC.NAMESPACE_LIKE">
+            <value>
+                <option name="FOREGROUND" value="ebcb8b" />
+            </value>
+        </option>
+        <option name="OC.STD_INITIALIZER_LIST">
+            <value>
+                <option name="FOREGROUND" value="81a1c1" />
+                <option name="FONT_TYPE" value="1" />
+            </value>
+        </option>
+        <option name="PHP_CLASS">
+            <value>
+                <option name="FOREGROUND" value="ebcb8b" />
+            </value>
+        </option>
+        <option name="PHP_NAMED_ARGUMENT">
+            <value>
+                <option name="FOREGROUND" value="d08f70" />
+            </value>
+        </option>
+        <option name="SASS_INTERPOLATION">
+            <value>
+                <option name="FOREGROUND" value="81a1c1" />
+            </value>
+        </option>
+        <option name="XML_ATTRIBUTE_VALUE">
+            <value>
+                <option name="FOREGROUND" value="91c187" />
+            </value>
+        </option>
+        <option name="XML_TAG_DATA">
+            <value>
+                <option name="FOREGROUND" value="c8d0e0" />
+            </value>
+        </option>
+        <option name="com.jetbrains.cmake.COMMAND">
+            <value>
+                <option name="FOREGROUND" value="ebcb8b" />
+            </value>
+        </option>
+        <option name="org.toml.BOOLEAN">
+            <value>
+                <option name="FOREGROUND" value="d08f70" />
+            </value>
+        </option>
     </attributes>
 </scheme>

@@ -15,7 +15,30 @@
     "selectionBackground": "#3b4252",
     "selectionForeground": "#e5e9f0",
     "borderTransparent": "#00000000",
-    "hoverBackground": "#3f4758"
+    "hoverBackground": "#3f4758",
+    "bgPrimary": "panelColor",
+    "bgSecondary": "backgroundColor",
+    "bgTertiary": "notificationBackground",
+    "bgPopup": "notificationBackground",
+    "bgDark": "backgroundColor",
+    "bgHover": "hoverBackground",
+    "bgSelected": "selectionBackground",
+    "headerBlue": "panelColor",
+    "fgPrimary": "foregroundColor",
+    "fgSecondary": "foregroundColor",
+    "fgBright": "selectionForeground",
+    "fgDisabled": "infoForeground",
+    "accentPrimary": "accentColor",
+    "accentSecondary": "accentColor",
+    "borderPrimary": "borderColor",
+    "borderSecondary": "borderColor",
+    "error": "#B84F59",
+    "warning": "#D08F70",
+    "info": "accentColor",
+    "success": "#91C187",
+    "modified": "accentColor",
+    "transparent": "#00000000",
+    "inputBackground": "notificationBackground"
   },
   "ui": {
     "*": {
@@ -396,6 +419,35 @@
     },
     "LiveTemplate": {
       "shortcutForeground": "#EBCB8B"
+    },
+    "Debugger": {
+      "Variables": {
+        "valueForeground": "#81A1C1",
+        "modifyingValueForeground": "#D08F70",
+        "changedValueForeground": "#D08F70",
+        "errorMessageForeground": "#B84F59",
+        "exceptionForeground": "#B84F59"
+      }
+    },
+    "EditorGutter": {
+      "background": "panelColor"
+    },
+    "EditorGutterBackground": "panelColor",
+    "EditorPane": {
+      "background": "panelColor"
+    },
+    "Link": {
+      "activeForeground": "#81A1C1",
+      "hoverForeground": "#88C0D0",
+      "pressedForeground": "#5E81AC",
+      "visitedForeground": "#C09AB8"
+    },
+    "MainWindow": {
+      "background": "backgroundColor",
+      "inactiveBackground": "backgroundColor"
+    },
+    "Panel": {
+      "background": "panelColor"
     }
   },
   "icons": {

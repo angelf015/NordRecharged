@@ -4,7 +4,7 @@
 
 ### Beautiful Arctic-inspired color themes for IntelliJ IDEA
 
-[![Version](https://img.shields.io/badge/version-1.8.0-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
+[![Version](https://img.shields.io/badge/version-1.8.1-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
 [![Marketplace Downloads](https://img.shields.io/jetbrains/plugin/d/33028-88C0D0.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![Rating](https://img.shields.io/jetbrains/plugin/r/rating/33028-81A1C1.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![IntelliJ](https://img.shields.io/badge/IntelliJ-2023.3+-81A1C1.svg?style=flat-square)](https://www.jetbrains.com/idea/)
@@ -12,7 +12,7 @@
 
 _Six carefully crafted themes combining the elegance of Nord with the familiarity of One Dark and the warmth of Nordic._
 
-[Features](#features) • [Themes](#themes) • [Screenshots](#screenshots) • [Installation](#-installation) • [Usage](#-usage) • [Theme Comparison](#theme-comparison) • [Color Palette](#color-palette) • [Compatibility](#compatibility) • [Contributing](#contributing) • [Troubleshooting](#troubleshooting) • [Project Structure](#project-structure) • [Credits & Resources](#credits--resources)
+[Features](#features) • [Themes](#themes) • [Screenshots](#screenshots) • [Feature Gallery](#feature-gallery) • [Installation](#-installation) • [Usage](#-usage) • [Theme Comparison](#theme-comparison) • [Color Palette](#color-palette) • [Compatibility](#compatibility) • [Contributing](#contributing) • [Troubleshooting](#troubleshooting) • [Project Structure](#project-structure) • [Credits & Resources](#credits--resources)
 
 </div>
 
@@ -33,13 +33,17 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 
 ---
 
-## What's new in 1.8.0
+## What's new in 1.8.1
 
-- **Contrast fixes** for Nordic Dark/Light and OneNord Dark/Light: comments, inlay hints, parameter hints, line numbers, and disabled text.
-- **Markdown, SQL, JSON, and YAML coverage** across all six themes.
-- **OneNord UI parity**: tooltips, menus, search match, diff view, checkboxes, radio buttons, code lens, live templates, and notification states.
-- **Unified editor scheme names** so the Color Scheme dropdown matches the theme names in the documentation.
-- **Automated theme validation** in CI for structure, color references, contrast, and release metadata.
+> 1.8.0 introduced the contrast refresh, Markdown/SQL/JSON/YAML coverage, OneNord UI parity, and unified editor scheme names.
+
+- **Complete OneNord language coverage**: added the remaining debugger, Jupyter, Kotlin, CSS/SASS, Go, JSP/HTML, XML/XPath, ANTLR, OC, PHP, TOML, and CMake attributes.
+- **Unified UI contract**: all six themes share the same 59 top-level UI keys.
+- **Common semantic color layer**: consistent `bg*`, `fg*`, `accent*`, `border*`, `error`, `warning`, and `success` aliases.
+- **Compatibility matrix**: CI builds and verifies against IntelliJ 2023.3 and 2026.3.
+- **Contrast report** generated at `build/reports/theme-contrast.md`.
+- **Feature gallery and demo project**: Markdown, JSON, YAML, terminal, Search Everywhere, and diff screenshots.
+- **Contributor tooling**: QA checklist, architecture guide, issue forms, PR template, and release script.
 
 ---
 
@@ -201,6 +205,24 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 
 ---
 
+## Feature gallery
+
+| Markdown | JSON |
+|---|---|
+| ![Markdown](docs/gallery/nord-dark-markdown.png) | ![JSON](docs/gallery/nord-dark-json.png) |
+
+| YAML | Terminal |
+|---|---|
+| ![YAML](docs/gallery/nord-dark-yaml.png) | ![Terminal](docs/gallery/nord-dark-terminal.png) |
+
+| Search Everywhere | Diff view |
+|---|---|
+| ![Search](docs/gallery/nord-dark-search.png) | ![Diff](docs/gallery/nord-dark-diff.png) |
+
+More details and limitations: [`docs/gallery/README.md`](docs/gallery/README.md).
+
+---
+
 ## 🚀 Installation
 
 ### Method 1: From the JetBrains Marketplace (recommended)
@@ -225,7 +247,7 @@ cd NordRecharged
 ./gradlew buildPlugin
 
 # The plugin will be in:
-# build/distributions/NordRecharged-1.8.0.zip
+# build/distributions/NordRecharged-1.8.1.zip
 ```
 
 Then follow steps 2-6 from Method 1.
@@ -404,7 +426,17 @@ NordRecharged/
 │       ├── onenord-dark-recharged.xml
 │       └── onenord-light-recharged.xml
 ├── scripts/
-│   └── validate_themes.py     # Theme structure/contrast validation
+│   ├── validate_themes.py     # Theme structure/contrast validation
+│   ├── capture-screenshots.sh # macOS screenshot capture
+│   └── release.py             # Version/commit/tag helper
+├── docs/
+│   ├── demo/                  # Demo project for screenshots and QA
+│   ├── gallery/               # Markdown, JSON, YAML, terminal, search, diff
+│   ├── THEME_QA.md            # Visual QA checklist
+│   └── THEME_ARCHITECTURE.md  # Theme and palette architecture
+├── .github/
+│   ├── ISSUE_TEMPLATE/        # Theme bug and feature request forms
+│   └── PULL_REQUEST_TEMPLATE.md
 ├── PUBLISHING.md              # Signing and Marketplace publishing guide
 ├── build.gradle.kts            # Build configuration
 └── [Documentation files]

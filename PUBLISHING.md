@@ -1,12 +1,24 @@
 # Publishing Nord Recharged
 
+## 0. Bump the version (optional)
+
+After writing the CHANGELOG section and plugin change notes:
+
+```bash
+python3 scripts/release.py 1.9.0 --commit --tag
+```
+
+This updates the version references, validates the themes, creates the release
+commit, and creates the annotated tag. Omit `--commit`/`--tag` to only update
+files.
+
 ## 1. Build and verify
 
 ```bash
 ./gradlew clean buildPlugin verifyPlugin
 ```
 
-The plugin distribution is generated at `build/distributions/NordRecharged-1.8.0.zip`.
+The plugin distribution is generated at `build/distributions/NordRecharged-1.8.1.zip`.
 
 ## 2. Sign the plugin
 
