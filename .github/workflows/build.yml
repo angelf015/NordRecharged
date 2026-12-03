@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        platform: ["2023.3", "2026.3"]
+        platform: ["2023.3", "2024.3", "2025.3", "2026.3"]
 
     steps:
       - name: Checkout

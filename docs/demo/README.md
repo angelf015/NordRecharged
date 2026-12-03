@@ -1,7 +1,9 @@
 # Nord Recharged demo
 
 This project is used to capture theme screenshots and to manually verify syntax
-highlighting, Markdown, SQL, JSON, YAML, diffs, debugger, and terminal colors.
+highlighting, Markdown, SQL, JSON, YAML, Kotlin, diffs, debugger, and terminal
+colors. Python, TypeScript, Go, Rust, and SQL screenshots require their
+corresponding IDE or plugin.
 
 ## Markdown preview
 

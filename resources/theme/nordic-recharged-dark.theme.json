@@ -103,7 +103,8 @@
       "disabledBorderColor": "bgPrimary",
       "focusColor": "accentPrimary",
       "focusedBorderColor": "accentPrimary",
-      "separatorColor": "borderSecondary"
+      "separatorColor": "borderSecondary",
+      "hoverBackground": "bgHover"
     },
     "MainWindow": {
       "background": "bgPrimary",
@@ -113,11 +114,22 @@
       "background": "bgPrimary",
       "borderColor": "borderPrimary",
       "hoverBackground": "bgHover",
-      "selectedBackground": "bgSelected"
+      "selectedBackground": "bgSelected",
+      "arc": 20,
+      "arc.compact": 16,
+      "borderWidth": 5,
+      "borderWidth.compact": 4,
+      "inactiveAlpha": 0,
+      "inactiveAlphaInStatusBar": {
+        "os.mac": 0.2,
+        "os.windows": 0,
+        "os.linux": 0.15
+      }
     },
     "Editor": {
       "background": "bgPrimary",
-      "foreground": "fgPrimary"
+      "foreground": "fgPrimary",
+      "shortcutForeground": "accentPrimary"
     },
     "EditorPane": {
       "background": "bgPrimary"
@@ -127,7 +139,17 @@
       "borderColor": "borderSecondary",
       "underlineColor": "accentPrimary",
       "selectedBackground": "bgPrimary",
-      "inactiveUnderlineColor": "borderPrimary"
+      "inactiveUnderlineColor": "borderPrimary",
+      "underlinedBorderColor": "borderPrimary",
+      "underlinedTabBackground": "bgPrimary",
+      "underlinedTabForeground": "fgPrimary",
+      "inactiveUnderlinedTabBorderColor": "borderPrimary",
+      "inactiveUnderlinedTabBackground": "bgPrimary",
+      "hoverBackground": "bgSecondary",
+      "tabInsets": "-7,8,-7,8",
+      "tabInsets.compact": "-2,6,-2,4",
+      "verticalTabInsets": "-2,10,-2,10",
+      "verticalTabInsets.compact": "0,10,0,10"
     },
     "FileColor": {
       "Blue": "#2D3B4C",
@@ -158,11 +180,17 @@
         "selectedInactiveBackground": "bgPrimary",
         "hoverBackground": "bgHover",
         "inactiveUnderlineColor": "borderPrimary",
-        "underlineColor": "accentPrimary"
+        "underlineColor": "accentPrimary",
+        "hoverInactiveBackground": "bgTertiary"
       },
       "Stripe": {
         "background": "bgPrimary",
-        "borderColor": "#00000000"
+        "borderColor": "#00000000",
+        "Button": {
+          "hoverBackground": "bgSecondary",
+          "selectedBackground": "bgTertiary",
+          "selectedForeground": "fgPrimary"
+        }
       },
       "borderColor": "bgPrimary"
     },
@@ -172,7 +200,12 @@
         "foreground": "black0",
         "borderColor": "blue2",
         "focusedBorderColor": "fgPrimary",
-        "shadowColor": "#00000000"
+        "shadowColor": "#00000000",
+        "startBackground": "accentPrimary",
+        "endBackground": "accentPrimary",
+        "startBorderColor": "accentPrimary",
+        "endBorderColor": "accentPrimary",
+        "focusColor": "#5e81ac"
       },
       "background": "bgSelected",
       "foreground": "fgPrimary",
@@ -201,7 +234,9 @@
       "selectionInactiveBackground": "bgTertiary",
       "hoverBackground": "bgHover",
       "hoverInactiveBackground": "bgHover",
-      "rowHeight": 24
+      "rowHeight": 24,
+      "modifiedItemForeground": "accentPrimary",
+      "selectionInactiveForeground": "fgPrimary"
     },
     "List": {
       "background": "bgPopup",
@@ -218,7 +253,9 @@
       "selectionBackground": "bgSelected",
       "selectionForeground": "fgBright",
       "hoverBackground": "bgHover",
-      "lightSelectionBackground": "bgTertiary"
+      "lightSelectionBackground": "bgTertiary",
+      "stripeColor": "#3b4252",
+      "selectionInactiveBackground": "bgSelected"
     },
     "TextField": {
       "background": "bgTertiary",
@@ -240,13 +277,16 @@
       "ArrowButton": {
         "background": "bgSelected",
         "foreground": "fgPrimary",
-        "nonEditableBackground": "bgSelected"
+        "nonEditableBackground": "bgSelected",
+        "iconColor": "fgPrimary",
+        "disabledIconColor": "#3b4252"
       },
       "borderColor": "borderPrimary",
       "disabledBackground": "bgPrimary",
       "disabledForeground": "fgDisabled",
       "selectionBackground": "blue2",
-      "selectionForeground": "black0"
+      "selectionForeground": "black0",
+      "nonEditableBackground": "bgTertiary"
     },
     "PopupMenu": {
       "background": "bgPopup",
@@ -274,7 +314,10 @@
       "background": "bgPrimary",
       "foreground": "fgPrimary",
       "inactiveBackground": "bgPrimary",
-      "borderColor": "#00000000"
+      "borderColor": "#00000000",
+      "Dropdown": {
+        "hoverBackground": "bgTertiary"
+      }
     },
     "ScrollBar": {
       "background": "bgPrimary",
@@ -367,7 +410,8 @@
       "Tab": {
         "selectedBackground": "bgSelected",
         "selectedForeground": "fgBright"
-      }
+      },
+      "Header.background": "bgPrimary"
     },
     "SearchMatch": {
       "startBackground": "yellow",
@@ -377,7 +421,9 @@
     "StatusBar": {
       "background": "bgDark",
       "foreground": "fgSecondary",
-      "borderColor": "#00000000"
+      "borderColor": "#00000000",
+      "hoverBackground": "bgSecondary",
+      "Widget.hoverBackground": "bgTertiary"
     },
     "Debugger": {
       "Variables": {
@@ -410,6 +456,10 @@
       "RefLabel": {
         "backgroundBase": "borderPrimary",
         "foreground": "fgBright"
+      },
+      "Log.Commit": {
+        "currentBranchBackground": "bgPrimary",
+        "hoveredBackground": "#3b4252"
       }
     },
     "DiffView": {
@@ -443,7 +493,9 @@
         "selectedBackground": "bgSelected",
         "selectedForeground": "fgBright",
         "hoverBackground": "bgHover"
-      }
+      },
+      "hoverBackground": "bgSecondary",
+      "SectionHeader.background": "bgSecondary"
     },
     "WelcomeScreen": {
       "background": "bgPrimary",
@@ -454,8 +506,12 @@
         "selectionInactiveBackground": "bgTertiary",
         "actions": {
           "background": "bgPrimary"
-        }
-      }
+        },
+        "actions.background": "bgSecondary"
+      },
+      "separatorColor": "#3b4252",
+      "SidePanel.background": "bgPrimary",
+      "Details.background": "bgPrimary"
     },
     "LiveTemplate": {
       "shortcutForeground": "yellow"
@@ -477,7 +533,9 @@
       "hoverBackground": "bgHover",
       "pressedBackground": "bgSelected",
       "runningBackground": "diffAdd",
-      "stopBackground": "diffDelete"
+      "stopBackground": "diffDelete",
+      "iconColor": "accentPrimary",
+      "separatorColor": "borderPrimary"
     },
     "AlertDialog.background": "bgPrimary",
     "Component": {

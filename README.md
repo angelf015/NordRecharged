@@ -4,6 +4,10 @@
 
 ### Beautiful Arctic-inspired color themes for IntelliJ IDEA
 
+**English** | [Español](README.es.md)
+
+![Nord Recharged](docs/marketplace/banner.png)
+
 [![Version](https://img.shields.io/badge/version-1.8.1-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
 [![Marketplace Downloads](https://img.shields.io/jetbrains/plugin/d/33028-88C0D0.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![Rating](https://img.shields.io/jetbrains/plugin/r/rating/33028-81A1C1.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
@@ -37,12 +41,14 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 
 > 1.8.0 introduced the contrast refresh, Markdown/SQL/JSON/YAML coverage, OneNord UI parity, and unified editor scheme names.
 
-- **Complete OneNord language coverage**: added the remaining debugger, Jupyter, Kotlin, CSS/SASS, Go, JSP/HTML, XML/XPath, ANTLR, OC, PHP, TOML, and CMake attributes.
-- **Unified UI contract**: all six themes share the same 59 top-level UI keys.
-- **Common semantic color layer**: consistent `bg*`, `fg*`, `accent*`, `border*`, `error`, `warning`, and `success` aliases.
-- **Compatibility matrix**: CI builds and verifies against IntelliJ 2023.3 and 2026.3.
+- **Full language parity**: Nord, Nordic, and OneNord now have the same 631 editor attributes.
+- **Full UI parity**: all six themes share 59 top-level and 424 nested UI keys.
+- **Accessibility pass 2**: no non-decorative text below 3:1, including comments, reds, punctuation, and console black.
+- **Compatibility matrix**: CI builds and verifies against IntelliJ 2023.3, 2024.3, 2025.3, and 2026.3.
+- **Release workflow**: tag-driven GitHub Actions workflow for build, sign, and publish.
 - **Contrast report** generated at `build/reports/theme-contrast.md`.
-- **Feature gallery and demo project**: Markdown, JSON, YAML, terminal, Search Everywhere, and diff screenshots.
+- **Marketplace assets**: 1200×400 banner, 128×128 icon, Spanish README, and a six-theme comparison table.
+- **Feature gallery and demo**: Markdown, JSON, YAML, terminal, Search Everywhere, and diff screenshots, plus Kotlin/Java/Markdown/SQL/JSON/YAML samples.
 - **Contributor tooling**: QA checklist, architecture guide, issue forms, PR template, and release script.
 
 ---
@@ -115,6 +121,19 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 - Bright, saturated colors.
 - Excellent contrast on light backgrounds.
 - Official OneNord Light palette.
+
+---
+
+## Six themes at a glance
+
+| Theme | Variant | Background | Keywords | Best for |
+|---|---|---|---|---|
+| **Nord Recharged Dark** | Dark | `#2E3440` | Blue `#81A1C1` | Nord purists |
+| **Nord Recharged Light** | Light | `#ECEFF4` | Deep blue `#2F5F93` | Bright environments |
+| **Nordic Recharged Dark** | Dark | `#242933` | Orange `#D08770` | Nordic Neovim users |
+| **Nordic Recharged Light** | Light | `#ECEFF4` | Orange `#AE5036` | Nordic look in daylight |
+| **OneNord Dark Recharged** | Dark | `#2E3440` | Purple `#C09AB8` | One Dark users |
+| **OneNord Light Recharged** | Light | `#ECEFF4` | Purple `#8559A6` | One Light users |
 
 ---
 
@@ -348,6 +367,11 @@ Each theme is made of two parts, and both should be active for the full experien
 
 ---
 
+## Accessibility
+
+Contrast thresholds, decorative exceptions, and the generated contrast report
+are documented in [`docs/ACCESSIBILITY.md`](docs/ACCESSIBILITY.md).
+
 ## Compatibility
 
 - **IntelliJ IDEA:** 2023.3+ (Ultimate & Community).
@@ -432,8 +456,11 @@ NordRecharged/
 ├── docs/
 │   ├── demo/                  # Demo project for screenshots and QA
 │   ├── gallery/               # Markdown, JSON, YAML, terminal, search, diff
+│   ├── marketplace/           # Banner and 128px icon
 │   ├── THEME_QA.md            # Visual QA checklist
-│   └── THEME_ARCHITECTURE.md  # Theme and palette architecture
+│   ├── THEME_ARCHITECTURE.md  # Theme and palette architecture
+│   └── ACCESSIBILITY.md       # Contrast policy and exceptions
+├── README.es.md               # Spanish README
 ├── .github/
 │   ├── ISSUE_TEMPLATE/        # Theme bug and feature request forms
 │   └── PULL_REQUEST_TEMPLATE.md

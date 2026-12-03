@@ -80,18 +80,26 @@
 
         <h4>Added</h4>
         <ul>
-            <li><strong>Complete OneNord coverage</strong> - added the remaining 34 debugger, Jupyter, Kotlin, CSS/SASS, Go, JSP/HTML, XML/XPath, ANTLR, OC, PHP, TOML, and CMake attributes.</li>
-            <li><strong>Unified UI contract</strong> - all six themes now share the same 59 top-level UI keys and a common semantic color layer.</li>
-            <li><strong>Compatibility matrix</strong> - CI builds and verifies against IntelliJ 2023.3 and 2026.3.</li>
-            <li><strong>Contrast report</strong> - CI generates and uploads a theme contrast report.</li>
-            <li><strong>Feature gallery and demo</strong> - Markdown, JSON, YAML, terminal, Search Everywhere, and diff screenshots, plus a demo project and capture script.</li>
+            <li><strong>Full language parity</strong> - Nord and Nordic gained the remaining 206 language attributes from OneNord; all six schemes now expose 631 attributes.</li>
+            <li><strong>Full UI parity</strong> - all six themes now share 59 top-level and 424 nested UI keys.</li>
+            <li><strong>Accessibility pass 2</strong> - non-decorative text now stays at or above 3:1, including comments, reds, punctuation, debugger values, and console black.</li>
+            <li><strong>Compatibility matrix</strong> - CI builds and verifies against IntelliJ 2023.3, 2024.3, 2025.3, and 2026.3.</li>
+            <li><strong>Release workflow</strong> - tag-driven GitHub Actions workflow for build, sign, verify, and publish.</li>
+            <li><strong>Marketplace assets</strong> - banner, 128px icon, Spanish README, six-theme comparison table, and a feature gallery.</li>
             <li><strong>Contributor tooling</strong> - QA checklist, architecture guide, issue forms, PR template, and release script.</li>
         </ul>
 
         <h4>Changed</h4>
         <ul>
-            <li><strong>OneNord</strong> - completed missing attributes and aligned UI keys with the rest of the themes.</li>
-            <li><strong>Documentation</strong> - README updated with 1.8.1 highlights, gallery, and coverage details.</li>
+            <li><strong>OneNord and Nordic coverage</strong> - completed missing attributes and aligned UI keys across all six themes.</li>
+            <li><strong>UI contract</strong> - nested UI structures are now identical across all themes.</li>
+            <li><strong>Documentation</strong> - README and README.es updated with 1.8.1 highlights, marketplace assets, and coverage details.</li>
+        </ul>
+
+        <h4>Fixed</h4>
+        <ul>
+            <li><strong>Low-contrast text</strong> - corrected comments, reds, punctuation, debugger values, console black, and bad-character backgrounds.</li>
+            <li><strong>Validation</strong> - full attribute parity, nested UI parity, and text contrast are now enforced in CI.</li>
         </ul>
 
         <p><a href="https://github.com/angelf015/NordRecharged/blob/main/CHANGELOG.md">Full Changelog on GitHub</a></p>

@@ -48,7 +48,20 @@ The signed ZIP replaces the unsigned distribution in `build/distributions/`.
 If you already have a certificate from your publisher account, use that
 chain/key instead of generating a new one.
 
-## 3. Publish
+## 3. Automated release workflow
+
+`.github/workflows/release.yml` runs on `v*` tags and can be started manually.
+Configure these repository secrets to enable signing and publishing:
+
+- `CERTIFICATE_CHAIN`
+- `PRIVATE_KEY`
+- `PRIVATE_KEY_PASSWORD`
+- `PUBLISH_TOKEN`
+
+If the secrets are missing, the workflow still builds, verifies, and uploads
+the unsigned ZIP and contrast report for manual publishing.
+
+## 4. Publish
 
 The first publication must be uploaded manually from your JetBrains Account
 at <https://plugins.jetbrains.com/>. After the plugin page exists, later

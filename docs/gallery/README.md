@@ -17,6 +17,10 @@ the main Java screenshots.
 
 - SQL syntax highlighting requires **IntelliJ IDEA Ultimate**. The demo includes
   `queries.sql` for manual verification in Ultimate.
+- Kotlin is included in the demo as `Demo.kt`; capture it from an IDE with the
+  Kotlin plugin enabled.
+- Python, TypeScript, Go, and Rust screenshots require PyCharm, WebStorm,
+  GoLand, and RustRover respectively.
 - Debugger screenshots are captured manually because the macOS sandbox capture
   is unreliable for debug sessions.
 - Theme screenshots for all six themes are captured by

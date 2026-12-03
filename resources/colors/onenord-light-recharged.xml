@@ -1,10 +1,10 @@
 <scheme name="OneNord Light Recharged" parent_scheme="Default" version="142">
     <metaInfo>
-        <property name="created">2024-07-20T16:30:00</property>
-        <property name="ide">IntelliJ IDEA</property>
-        <property name="ideVersion">2023.3.0.0</property>
-        <property name="modified">2026-10-29T00:00:00</property>
-        <property name="originalScheme">OneNord Light Recharged</property>
+        <property name="created" value="2024-07-20T16:30:00" />
+        <property name="ide" value="IntelliJ IDEA" />
+        <property name="ideVersion" value="2023.3.0.0" />
+        <property name="modified" value="2026-10-29T00:00:00" />
+        <property name="originalScheme" value="OneNord Light Recharged" />
     </metaInfo>
     <colors>
         <option name="ADDED_LINES_COLOR" value="6ba84d" />
@@ -504,7 +504,7 @@
         </option>
         <option name="Clojure Keyword">
             <value>
-                <option name="FOREGROUND" value="da6a78" />
+                <option name="FOREGROUND" value="b23a47" />
             </value>
         </option>
         <option name="Clojure Line comment">
@@ -853,7 +853,7 @@
         </option>
         <option name="FIRST SYMBOL IN LIST">
             <value>
-                <option name="FOREGROUND" value="da6a78" />
+                <option name="FOREGROUND" value="b23a47" />
                 <option name="FONT_TYPE" value="1" />
             </value>
         </option>
@@ -1125,7 +1125,7 @@
         </option>
         <option name="IVAR">
             <value>
-                <option name="FOREGROUND" value="da6a78" />
+                <option name="FOREGROUND" value="b23a47" />
             </value>
         </option>
         <option name="JADE_FILE_PATH">

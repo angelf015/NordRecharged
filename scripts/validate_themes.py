@@ -16,6 +16,17 @@ PLUGIN_XML = ROOT / "resources" / "META-INF" / "plugin.xml"
 
 errors: list[str] = []
 
+DECORATIVE_PATTERNS = (
+    "MARKER", "COVERAGE", "FENCE", "HRULE", "TABLE_SEPARATOR",
+    "OPERATION_SIGN", "BRACES", "BRACKETS", "PARENTHS", "COMMA",
+    "SEMICOLON", "DOT", "WHITESPACE", "LINE_NUMBER", "TEARLINE",
+    "FOLDED_TEXT_BORDER", "CARET", "CONSOLE_BLACK_OUTPUT",
+    "EXCLUDED_FROM_COMPILE", "NOT_USED_ELEMENT_ATTRIBUTES",
+    "LOG_EXPIRED_ENTRY", "INACTIVE_HYPERLINK", "Unresolved reference access",
+    "OC.CONDITIONALLY_NOT_COMPILED", "org.rust.CFG_DISABLED_CODE",
+    "CONSOLE_DARKGRAY_OUTPUT", "CONSOLE_GRAY_OUTPUT",
+)
+
 COMMON_COLORS = [
     "bgPrimary", "bgSecondary", "bgTertiary", "bgPopup", "bgDark", "bgHover",
     "bgSelected", "headerBlue", "fgPrimary", "fgSecondary", "fgBright",
@@ -262,6 +273,16 @@ def check_contrast_for_theme(path: Path) -> None:
         values = attr_options(option) if option is not None else {}
         if values.get("FOREGROUND") and values.get("BACKGROUND"):
             check_contrast(label, name, values["FOREGROUND"], values["BACKGROUND"], 4.0)
+    # All non-decorative text must stay above 3:1. Key roles are checked at 4.5:1 above.
+    for option in xml_attributes(root):
+        name = option.get("name", "")
+        if any(pattern in name for pattern in DECORATIVE_PATTERNS):
+            continue
+        values = attr_options(option)
+        fg = values.get("FOREGROUND")
+        attr_bg = values.get("BACKGROUND", fg and bg)
+        if fg and attr_bg:
+            check_contrast(label, f"text:{name}", fg, attr_bg, 3.0)
     colors = color_options(root)
     if colors.get("SELECTION_FOREGROUND") and colors.get("SELECTION_BACKGROUND"):
         check_contrast(label, "selection", colors["SELECTION_FOREGROUND"], colors["SELECTION_BACKGROUND"], 4.5)
@@ -374,15 +395,23 @@ def main() -> int:
         check_family_xml(label, dark_xml, light_xml)
         check_family_json(label, dark_json, light_json, color_names)
     ui_sets = []
+    flat_ui_sets = []
     for theme_file in theme_files:
         data = json.loads(theme_file.read_text())
         ui_sets.append((theme_file.name, set(data.get("ui", {}))))
+        flat_ui_sets.append((theme_file.name, flatten_keys(data.get("ui", {}))))
     if ui_sets:
         reference_name, reference = ui_sets[0]
         for name, keys in ui_sets[1:]:
             if keys != reference:
-                fail(f"{name}: UI keys differ from {reference_name}: missing={sorted(reference - keys)}, extra={sorted(keys - reference)}")
-        print(f"  UI key set: {len(reference)} keys, identical across {len(ui_sets)} themes")
+                fail(f"{name}: top-level UI keys differ from {reference_name}: missing={sorted(reference - keys)}, extra={sorted(keys - reference)}")
+        print(f"  UI top-level keys: {len(reference)} keys, identical across {len(ui_sets)} themes")
+    if flat_ui_sets:
+        reference_name, reference = flat_ui_sets[0]
+        for name, keys in flat_ui_sets[1:]:
+            if keys != reference:
+                fail(f"{name}: nested UI keys differ from {reference_name}: missing={sorted(reference - keys)}, extra={sorted(keys - reference)}")
+        print(f"  UI nested keys: {len(reference)} keys, identical across {len(flat_ui_sets)} themes")
     report_path = generate_contrast_report()
     print(f"  Contrast report: {report_path.relative_to(ROOT)}")
     check_release_metadata(theme_files)

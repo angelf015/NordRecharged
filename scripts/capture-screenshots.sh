@@ -35,7 +35,7 @@ echo "Preparing project and sandbox..."
 ./gradlew build --console=plain >/dev/null
 rm -rf "$PROJECT"
 mkdir -p "$PROJECT/src/demo" "$PROJECT/.idea" "$OUT_DIR"
-cp docs/demo/src/demo/Demo.java "$PROJECT/src/demo/Demo.java"
+cp docs/demo/src/demo/Demo.java docs/demo/src/demo/Demo.kt "$PROJECT/src/demo/"
 cp docs/demo/README.md docs/demo/queries.sql docs/demo/data.json docs/demo/config.yaml "$PROJECT/"
 
 cat > "$PROJECT/.idea/modules.xml" <<'XML'

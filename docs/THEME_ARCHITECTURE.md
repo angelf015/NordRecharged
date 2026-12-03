@@ -25,6 +25,9 @@ resources/
 Each `.theme.json` declares the theme name, parent theme, UI colors, icons, and
 the path to its editor scheme. Each `.xml` file defines syntax attributes.
 
+All six schemes currently expose **631 attributes**. The three families share the
+same attribute names, order, base attributes, and typography signatures.
+
 ## Editor scheme contract
 
 Dark and light files in the same family must have:
@@ -51,8 +54,13 @@ keys should prefer the semantic aliases.
 
 ## UI key contract
 
-All six UI theme files share the same 59 top-level UI keys. This keeps New UI,
-tool windows, popups, notifications, search, and debugger surfaces consistent.
+All six UI theme files share the same **59 top-level** and **424 nested** UI
+keys. This keeps New UI, tool windows, popups, notifications, search, debugger,
+buttons, tabs, and disabled states consistent.
+
+Some palette entries are intentionally unreferenced. Semantic aliases are part
+of the public theme contract, and raw palette hues document the source palette
+for future keys. The validator requires the semantic aliases, not every raw hue.
 
 ## Adding a language key
 
@@ -76,6 +84,9 @@ tool windows, popups, notifications, search, and debugger surfaces consistent.
 - `scripts/capture-screenshots.sh` captures the six theme screenshots on macOS.
 - `docs/gallery/` contains feature screenshots for Markdown, JSON, YAML,
   terminal, Search Everywhere, and diff view.
+- `docs/marketplace/` contains the 1200×400 banner and 128×128 icon.
+- `docs/demo/src/demo/Demo.kt` provides a Kotlin sample; Python, TypeScript,
+  Go, Rust, and SQL screenshots require their corresponding IDE or plugin.
 - SQL highlighting requires IntelliJ IDEA Ultimate; the demo file is included
   for manual verification there.
 

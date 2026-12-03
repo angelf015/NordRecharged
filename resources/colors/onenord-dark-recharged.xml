@@ -1,10 +1,10 @@
 <scheme name="OneNord Dark Recharged" parent_scheme="Darcula" version="142">
     <metaInfo>
-        <property name="created">2024-07-20T16:30:00</property>
-        <property name="ide">IntelliJ IDEA</property>
-        <property name="ideVersion">2023.3.0.0</property>
-        <property name="modified">2026-10-29T00:00:00</property>
-        <property name="originalScheme">OneNord Dark Recharged</property>
+        <property name="created" value="2024-07-20T16:30:00" />
+        <property name="ide" value="IntelliJ IDEA" />
+        <property name="ideVersion" value="2023.3.0.0" />
+        <property name="modified" value="2026-10-29T00:00:00" />
+        <property name="originalScheme" value="OneNord Dark Recharged" />
     </metaInfo>
     <colors>
         <option name="ADDED_LINES_COLOR" value="91c187" />
@@ -127,7 +127,7 @@
         <option baseAttributes="DEFAULT_OPERATION_SIGN" name="BASH.REDIRECTION" />
         <option name="BASH.SHEBANG">
             <value>
-                <option name="FOREGROUND" value="6c7a96" />
+                <option name="FOREGROUND" value="97a3b8" />
                 <option name="FONT_TYPE" value="1" />
             </value>
         </option>
@@ -234,12 +234,12 @@
         </option>
         <option name="CONDITIONALLY_NOT_COMPILED">
             <value>
-                <option name="FOREGROUND" value="6c7a96" />
+                <option name="FOREGROUND" value="97a3b8" />
             </value>
         </option>
         <option name="CONSOLE_BLACK_OUTPUT">
             <value>
-                <option name="FOREGROUND" value="000000" />
+                <option name="FOREGROUND" value="6e7a8f" />
             </value>
         </option>
         <option name="CONSOLE_BLUE_BRIGHT_OUTPUT">
@@ -411,7 +411,7 @@
         </option>
         <option name="CSV_PLUGIN_COLUMN_COLORING_ATTRIBUTE_1">
             <value>
-                <option name="FOREGROUND" value="b84f59" />
+                <option name="FOREGROUND" value="de878f" />
             </value>
         </option>
         <option name="CSV_PLUGIN_COLUMN_COLORING_ATTRIBUTE_2">
@@ -509,7 +509,7 @@
         </option>
         <option name="Clojure Line comment">
             <value>
-                <option name="FOREGROUND" value="6c7a96" />
+                <option name="FOREGROUND" value="97a3b8" />
             </value>
         </option>
         <option name="Clojure Literal">
@@ -565,13 +565,13 @@
         </option>
         <option name="DEBUGGER_INLINED_VALUES">
             <value>
-                <option name="FOREGROUND" value="6c7a96" />
+                <option name="FOREGROUND" value="97a3b8" />
                 <option name="FONT_TYPE" value="2" />
             </value>
         </option>
         <option name="DEBUGGER_INLINED_VALUES_EXECUTION_LINE">
             <value>
-                <option name="FOREGROUND" value="6c7a96" />
+                <option name="FOREGROUND" value="97a3b8" />
                 <option name="FONT_TYPE" value="2" />
             </value>
         </option>
@@ -894,7 +894,7 @@
         </option>
         <option name="GO_BLOCK_COMMENT">
             <value>
-                <option name="FOREGROUND" value="6c7a96" />
+                <option name="FOREGROUND" value="97a3b8" />
             </value>
         </option>
         <option name="GO_BUILTIN_CONSTANT">
@@ -940,7 +940,7 @@
         </option>
         <option name="GO_LINE_COMMENT">
             <value>
-                <option name="FOREGROUND" value="6c7a96" />
+                <option name="FOREGROUND" value="97a3b8" />
             </value>
         </option>
         <option name="GO_LOCAL_FUNCTION">
@@ -975,7 +975,7 @@
         </option>
         <option name="HAML_COMMENT">
             <value>
-                <option name="FOREGROUND" value="6c7a96" />
+                <option name="FOREGROUND" value="97a3b8" />
             </value>
         </option>
         <option name="HAML_FILTER">
@@ -1883,7 +1883,7 @@
         </option>
         <option name="RUBY_COMMENT">
             <value>
-                <option name="FOREGROUND" value="6c7a96" />
+                <option name="FOREGROUND" value="97a3b8" />
             </value>
         </option>
         <option name="RUBY_CONSTANT">
@@ -2068,7 +2068,7 @@
         </option>
         <option name="SLIM_COMMENT">
             <value>
-                <option name="FOREGROUND" value="6c7a96" />
+                <option name="FOREGROUND" value="97a3b8" />
             </value>
         </option>
         <option name="SLIM_DOCTYPE_KWD">
@@ -2157,7 +2157,7 @@
         </option>
         <option name="SWIFT_SHEBANG_COMMENT">
             <value>
-                <option name="FOREGROUND" value="6c7a96" />
+                <option name="FOREGROUND" value="97a3b8" />
                 <option name="FONT_TYPE" value="1" />
             </value>
         </option>
@@ -2456,7 +2456,7 @@
         </option>
         <option name="CSS.COMMENT">
             <value>
-                <option name="FOREGROUND" value="6c7a96" />
+                <option name="FOREGROUND" value="97a3b8" />
             </value>
         </option>
         <option name="DEFAULT_INSTANCE_METHOD">
@@ -2491,7 +2491,7 @@
         </option>
         <option name="HTML_COMMENT">
             <value>
-                <option name="FOREGROUND" value="6c7a96" />
+                <option name="FOREGROUND" value="97a3b8" />
             </value>
         </option>
         <option name="METHOD_DECLARATION_ATTRIBUTES">
@@ -2700,13 +2700,13 @@
         </option>
         <option name="MARKDOWN_ALERT_TITLE_CAUTION">
             <value>
-                <option name="FOREGROUND" value="b84f59" />
+                <option name="FOREGROUND" value="de878f" />
                 <option name="FONT_TYPE" value="1" />
             </value>
         </option>
         <option name="SQL_BAD_CHARACTER">
             <value>
-                <option name="FOREGROUND" value="b84f59" />
+                <option name="FOREGROUND" value="de878f" />
                 <option name="EFFECT_COLOR" value="b84f59" />
                 <option name="EFFECT_TYPE" value="2" />
             </value>
@@ -2862,7 +2862,7 @@
         </option>
         <option name="JSON.INVALID_ESCAPE">
             <value>
-                <option name="FOREGROUND" value="b84f59" />
+                <option name="FOREGROUND" value="de878f" />
                 <option name="EFFECT_COLOR" value="b84f59" />
                 <option name="EFFECT_TYPE" value="2" />
             </value>
