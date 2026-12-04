@@ -1,6 +1,18 @@
 # Publishing Nord Recharged
 
-## 0. Bump the version (optional)
+## Release checklist
+
+1. Decide the version (`X.Y.Z`).
+2. Add the new `## [X.Y.Z]` section to `CHANGELOG.md`.
+3. Update the plugin change-notes content in `resources/META-INF/plugin.xml`.
+4. Commit or stash unrelated theme/documentation changes first.
+5. Run `python3 scripts/release.py X.Y.Z --commit --tag`.
+6. Run `./gradlew clean build verifyPlugin`.
+7. Push `main` and the version tag.
+8. Watch the **Release Plugin** GitHub Actions workflow.
+9. The first Marketplace upload is manual; later releases can publish automatically.
+
+## 0. Bump the version
 
 After writing the CHANGELOG section and plugin change notes:
 
@@ -9,8 +21,10 @@ python3 scripts/release.py 1.9.0 --commit --tag
 ```
 
 This updates the version references, validates the themes, creates the release
-commit, and creates the annotated tag. Omit `--commit`/`--tag` to only update
-files.
+commit, and creates the annotated tag. The script refuses to commit if there
+are changes outside the release files; commit theme changes first.
+
+Omit `--commit`/`--tag` to only update files. `--tag` requires `--commit`.
 
 ## 1. Build and verify
 
@@ -29,9 +43,13 @@ mkdir -p certificate
 openssl req -x509 -newkey rsa:4096 \
   -keyout certificate/private.pem \
   -out certificate/chain.crt \
-  -days 3650 -nodes \
+  -days 3650 \
   -subj "/CN=Nord Recharged/O=NeoPlus/C=ES"
 ```
+
+When prompted, enter a **PEM pass phrase**. Use that phrase as
+`PRIVATE_KEY_PASSWORD`. Do not use `-nodes`: the release workflow expects an
+encrypted private key with a non-empty password.
 
 Export the secrets and run the signing task:
 
@@ -73,6 +91,17 @@ export PUBLISH_TOKEN="perm:..."
 ```
 
 `publishPlugin` runs `signPlugin` automatically.
+
+To trigger the GitHub Actions release workflow:
+
+```bash
+git push origin main
+git push origin vX.Y.Z
+```
+
+The workflow validates, builds, verifies, signs, and publishes when the
+repository secrets are configured. If they are missing, it uploads the unsigned
+ZIP and contrast report for manual publishing.
 
 ## Notes
 

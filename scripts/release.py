@@ -23,6 +23,16 @@ PUBLISHING = ROOT / "PUBLISHING.md"
 CHANGELOG = ROOT / "CHANGELOG.md"
 BUILD = ROOT / "build.gradle.kts"
 
+RELEASE_FILES = [
+    "build.gradle.kts",
+    "resources/META-INF/plugin.xml",
+    "META-INF/plugin.xml",
+    "README.md",
+    "CONTRIBUTING.md",
+    "PUBLISHING.md",
+    "CHANGELOG.md",
+]
+
 
 def read(path: pathlib.Path) -> str:
     return path.read_text()
@@ -57,6 +67,24 @@ def main() -> int:
 
     if not re.fullmatch(r"\d+\.\d+\.\d+", args.version):
         raise SystemExit("Version must use X.Y.Z format")
+    if args.tag and not args.commit:
+        raise SystemExit("--tag requires --commit so the tag points at the release commit.")
+    if args.commit:
+        status = subprocess.check_output(["git", "status", "--porcelain"], cwd=ROOT, text=True)
+        changed = []
+        for line in status.splitlines():
+            if not line.strip():
+                continue
+            path = line[3:].strip()
+            if " -> " in path:
+                path = path.split(" -> ", 1)[1]
+            changed.append(path.strip('"'))
+        extraneous = [path for path in changed if path not in RELEASE_FILES]
+        if extraneous:
+            raise SystemExit(
+                "Uncommitted changes outside release files. Commit or stash them first:\n"
+                + "\n".join(f"  - {path}" for path in extraneous)
+            )
     old = current_version()
     if old == args.version:
         print(f"Version is already {old}; nothing to bump.")
@@ -95,7 +123,7 @@ def main() -> int:
     print("Version references updated and themes validated.")
     print("Update plugin change-notes content and CHANGELOG prose if needed.")
     if args.commit:
-        subprocess.run(["git", "add", "-A"], cwd=ROOT, check=True)
+        subprocess.run(["git", "add", *RELEASE_FILES], cwd=ROOT, check=True)
         subprocess.run(["git", "commit", "-m", f"Preparar version {args.version}"], cwd=ROOT, check=True)
         print("Release commit created.")
     if args.tag:

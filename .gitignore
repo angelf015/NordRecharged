@@ -66,3 +66,7 @@ certificate/
 *.jks
 *.keystore
 .env
+
+# Python
+__pycache__/
+*.pyc
