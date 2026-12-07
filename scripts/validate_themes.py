@@ -324,6 +324,25 @@ def check_family_json(label: str, dark_file: Path, light_file: Path, color_files
     print(f"  {label:8} JSON: {len(dark_keys)} UI/icon keys, parity OK")
 
 
+def check_solo_xml(label: str, path: Path) -> None:
+    root = check_xml(path)
+    if root is None:
+        return
+    names = [option.get("name") for option in xml_attributes(root)]
+    for name in REQUIRED_ATTRIBUTES:
+        if attr_by_name(root, name) is None:
+            fail(f"{label}: scheme is missing {name}")
+    print(f"  {label:8} XML: {len(names)} attributes, solo theme OK")
+
+
+def check_solo_json(label: str, path: Path, color_files: set[str]) -> None:
+    data = check_json(path, color_files)
+    if data is None:
+        return
+    keys = flatten_keys(data.get("ui", {})) | flatten_keys(data.get("icons", {}))
+    print(f"  {label:8} JSON: {len(keys)} UI/icon keys, solo theme OK")
+
+
 def check_global_xml_parity(color_files: list[Path]) -> None:
     sequences: list[tuple[str, list[tuple[str | None, str | None]]]] = []
     for path in color_files:
@@ -591,8 +610,8 @@ def main() -> int:
     print("Validating themes...")
     color_files = sorted(COLORS_DIR.glob("*.xml"))
     theme_files = sorted(THEMES_DIR.glob("*.theme.json"))
-    if len(color_files) != 6 or len(theme_files) != 6:
-        fail(f"expected 6 XML schemes and 6 theme JSON files, got {len(color_files)} and {len(theme_files)}")
+    if len(color_files) != 7 or len(theme_files) != 7:
+        fail(f"expected 7 XML schemes and 7 theme JSON files, got {len(color_files)} and {len(theme_files)}")
     color_names = {p.name for p in color_files}
     for path in color_files:
         check_contrast_for_theme(path)
@@ -607,6 +626,13 @@ def main() -> int:
     for label, dark_xml, light_xml, dark_json, light_json in families:
         check_family_xml(label, dark_xml, light_xml)
         check_family_json(label, dark_json, light_json, color_names)
+    solo_families = [
+        ("Nord OLED", COLORS_DIR / "nord-recharged-oled.xml",
+         THEMES_DIR / "nord-recharged-oled.theme.json"),
+    ]
+    for label, xml_path, json_path in solo_families:
+        check_solo_xml(label, xml_path)
+        check_solo_json(label, json_path, color_names)
     check_global_xml_parity(color_files)
     check_global_icon_parity(theme_files)
     ui_sets = []
