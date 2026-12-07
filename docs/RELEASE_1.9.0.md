@@ -124,7 +124,7 @@ mappings.
 **Acceptance:**
 
 - All six schemes have identical attribute names, order, and `baseAttributes`.
-- All six themes have 59 top-level UI keys, 424 nested UI keys, and 27 icon keys.
+- All six themes have identical UI keys (638 flattened after WP2) and 27 icon keys.
 - `python3 scripts/validate_themes.py` passes with the new global checks.
 - OneNord visual QA shows no unintended typography changes.
 

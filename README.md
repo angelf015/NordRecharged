@@ -8,7 +8,7 @@
 
 ![Nord Recharged](docs/marketplace/banner.png)
 
-[![Version](https://img.shields.io/badge/version-1.8.1-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
+[![Version](https://img.shields.io/badge/version-1.9.0-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
 [![Marketplace Downloads](https://img.shields.io/jetbrains/plugin/d/33028-88C0D0.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![Rating](https://img.shields.io/jetbrains/plugin/r/rating/33028-81A1C1.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![IntelliJ](https://img.shields.io/badge/IntelliJ-2023.3+-81A1C1.svg?style=flat-square)](https://www.jetbrains.com/idea/)
@@ -31,25 +31,22 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 - **Islands UI compatible** - Fully tuned for JetBrains' modern New UI.
 - **Java optimized** - Dedicated Java syntax attributes configured out of the box.
 - **Beyond Java** - Kotlin, Python, JavaScript, TypeScript, XML/HTML, Markdown, SQL, JSON, YAML, and more.
-- **Extended language coverage** - Dedicated Markdown, SQL, JSON, and YAML attributes in all six themes.
+- **Extended language coverage** - 649 editor attributes per theme, including documentation code blocks, inlay buttons, Go constants, Groovy, Qute, JSX client components, and semantic fields.
+- **Modern UI coverage** - 638 flattened UI keys covering recent projects, notifications, tooltips, badges, AI/help, VCS, editor chrome, tabs, and status bar.
 - **Eye-friendly** - Designed for long coding sessions with comfortable contrast.
 - **Actively maintained** - Regular updates so themes keep working across IDE releases.
 
 ---
 
-## What's new in 1.8.1
+## What's new in 1.9.0
 
-> 1.8.0 introduced the contrast refresh, Markdown/SQL/JSON/YAML coverage, OneNord UI parity, and unified editor scheme names.
-
-- **Full language parity**: Nord, Nordic, and OneNord now have the same 631 editor attributes.
-- **Full UI parity**: all six themes share 59 top-level and 424 nested UI keys.
-- **Accessibility pass 2**: no non-decorative text below 3:1, including comments, reds, punctuation, and console black.
+- **UI coverage 2.0**: 214 new UI color keys across recent-project cards, notifications, Got It tooltips, tooltips, badges, AI/help surfaces, VCS, editor chrome, tabs, status bar, debugger, parameter info, validation tooltips, and speed search.
+- **Full editor coverage**: all six schemes now expose 649 attributes, including the 18 attributes introduced by the 2026.3 base schemes.
+- **True global parity**: all six schemes share the same attribute order and `baseAttributes`; all six themes share the same 638 flattened UI keys and 27 icon keys.
+- **OneNord fixes**: 63 missing `baseAttributes`, 19 missing `ColorPalette` icon keys, and canonical attribute order.
+- **UI accessibility**: contrast validation now covers UI foreground/background pairs, including hover, selected, and tooltip states.
+- **Release hardening**: dry-run publishing, concurrency control, GitHub Releases, Dependabot, and the contrast-report fix.
 - **Compatibility matrix**: CI builds and verifies against IntelliJ 2023.3, 2024.3, 2025.3, and 2026.3.
-- **Release workflow**: tag-driven GitHub Actions workflow for build, sign, and publish.
-- **Contrast report** generated at `build/reports/theme-contrast.md`.
-- **Marketplace assets**: 1200×400 banner, 128×128 icon, Spanish README, and a six-theme comparison table.
-- **Feature gallery and demo**: Markdown, JSON, YAML, terminal, Search Everywhere, and diff screenshots, plus Kotlin/Java/Markdown/SQL/JSON/YAML samples.
-- **Contributor tooling**: QA checklist, architecture guide, issue forms, PR template, and release script.
 
 ---
 
@@ -266,7 +263,7 @@ cd NordRecharged
 ./gradlew buildPlugin
 
 # The plugin will be in:
-# build/distributions/NordRecharged-1.8.1.zip
+# build/distributions/NordRecharged-1.9.0.zip
 ```
 
 Then follow steps 2-6 from Method 1.

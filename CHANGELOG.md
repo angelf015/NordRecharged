@@ -5,6 +5,59 @@ All notable changes to the Nord Recharged theme plugin will be documented in thi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.9.0] - 2026-12-07
+
+### Added
+- **UI coverage 2.0**: 214 new UI color keys across recent-project cards,
+  notifications, Got It tooltips, tooltips, badges, AI/help surfaces, VCS,
+  editor chrome, tabs, status bar, debugger, parameter info, validation
+  tooltips, speed search, and completion/search advertisers.
+- **Editor attribute coverage**: 18 attributes from the 2026.3 base schemes,
+  including documentation code blocks, inlay buttons, matched tags, JSX client
+  components, Qute backgrounds, Go constants, Groovy keywords, Gherkin strings,
+  and semantic field/number attributes.
+- **UI contrast validation**: the accessibility report now checks 372
+  foreground/background pairs across the six themes, including hover, selected,
+  tooltip, parameter, validation, and badge states.
+- **Global parity validation**: the validator now enforces identical attribute
+  order, `baseAttributes`, and icon keys across all six themes, in addition to
+  the existing UI key checks.
+- **Release hardening**: manual workflow dispatch with an optional `publish`
+  flag, concurrency control, GitHub Release creation, and Dependabot updates.
+
+### Changed
+- **OneNord parity**: aligned all `baseAttributes` with Nord/Nordic (63 missing
+  plus 5 extra mappings), added the 19 missing `ColorPalette` icon keys, and
+  reordered attributes to the canonical sequence.
+- **Global attribute order**: all six editor schemes now follow the same
+  canonical attribute order.
+- **Typography contract**: documentation now states that typography is
+  family-specific while names, order, inheritance, UI keys, and icon keys are
+  global.
+- **Default buttons**: improved foreground contrast in Nord Light and OneNord
+  Dark/Light.
+- **Workflow actions**: updated checkout, Java setup, Gradle setup, artifact
+  upload, and GitHub Release actions to current major versions.
+- **Documentation**: README, README.es, accessibility guide, architecture guide,
+  QA checklist, and release scope updated for 649 attributes and 638 UI keys.
+
+### Fixed
+- **OneNord inheritance and icons**: restored the missing `baseAttributes` and
+  `ColorPalette` mappings that made OneNord diverge from the other families.
+- **Contrast report upload**: the release workflow regenerates the report after
+  `clean build`, so the upload step no longer fails.
+- **Low-contrast UI text**: corrected badge, link, advertiser, and default-button
+  pairs below the configured UI thresholds.
+
+### Technical
+- 649 editor attributes per scheme.
+- 638 flattened UI keys and 27 icon keys, identical across all six themes.
+- 372 UI contrast pairs checked by `scripts/validate_themes.py`.
+- CI matrix: IntelliJ 2023.3, 2024.3, 2025.3, and 2026.3.
+- Built with Gradle 8.5 and Java 17.
+
+---
+
 ## [1.8.1] - 2026-12-02
 
 ### Added
@@ -269,6 +322,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - OneNord color palette: Ryan Mehri (@rmehri01)
 - Inspired by Nord JetBrains and OneNord JetBrains themes
 
+[1.9.0]: https://github.com/angelf015/NordRecharged/releases/tag/v1.9.0
 [1.8.1]: https://github.com/angelf015/NordRecharged/releases/tag/v1.8.1
 [1.8.0]: https://github.com/angelf015/NordRecharged/releases/tag/v1.8.0
 [1.7.0]: https://github.com/angelf015/NordRecharged/releases/tag/v1.7.0
