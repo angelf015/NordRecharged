@@ -25,20 +25,24 @@ resources/
 Each `.theme.json` declares the theme name, parent theme, UI colors, icons, and
 the path to its editor scheme. Each `.xml` file defines syntax attributes.
 
-All six schemes currently expose **631 attributes**. The three families share the
-same attribute names, order, base attributes, and typography signatures.
+All six schemes expose **649 attributes**. The three families share the same
+attribute names, order, and base attributes. Typography is family-specific:
+Nordic console styles and OneNord's italic/bold choices are intentional.
 
 ## Editor scheme contract
 
-Dark and light files in the same family must have:
+All six schemes must have:
 
 - The same attribute names and order.
-- The same `baseAttributes` values.
-- The same `FONT_TYPE` and `EFFECT_TYPE` values.
+- The same `baseAttributes` mapping.
 - Valid color literals and resolvable base attributes.
-- The same language coverage: Markdown, SQL, JSON, and YAML.
+- The same language coverage, including the 2026.3 documentation, inlay, Go,
+  Groovy, Qute, JSX, and semantic attributes.
 
-`scripts/validate_themes.py` enforces these rules.
+Dark and light files in the same family must also have the same `FONT_TYPE` and
+`EFFECT_TYPE` values.
+
+`scripts/validate_themes.py` enforces these rules globally.
 
 ## Semantic UI colors
 
@@ -54,9 +58,12 @@ keys should prefer the semantic aliases.
 
 ## UI key contract
 
-All six UI theme files share the same **59 top-level** and **424 nested** UI
-keys. This keeps New UI, tool windows, popups, notifications, search, debugger,
-buttons, tabs, and disabled states consistent.
+All six UI theme files share the same **638 flattened UI keys** and **27 icon
+keys**. This keeps New UI, recent projects, tool windows, popups, notifications,
+tooltips, badges, AI/help, search, debugger, buttons, tabs, and status bar states
+consistent. New component paths are stored as dotted keys, so the raw top-level
+JSON entry count (273) is an implementation detail; the flattened contract is
+what the validator enforces.
 
 Some palette entries are intentionally unreferenced. Semantic aliases are part
 of the public theme contract, and raw palette hues document the source palette

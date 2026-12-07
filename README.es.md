@@ -26,13 +26,23 @@
 ## Características
 
 - Paletas Nord, Nordic y OneNord con variantes dark/light.
-- **631 atributos de editor por tema**, con cobertura completa de Markdown, SQL, JSON y YAML.
+- **649 atributos de editor por tema**, con cobertura completa de Markdown, SQL, JSON y YAML.
 - Atributos específicos para Java, Kotlin, Python, JavaScript/TypeScript, Go, Rust, PHP, Ruby, C/C++, XML/HTML y más.
-- UI consistente en los seis temas: mismas 59 claves de primer nivel y 424 claves anidadas.
-- Accesibilidad: el texto no decorativo mantiene al menos 3:1 de contraste.
+- **638 claves UI aplanadas** en los seis temas: recent projects, notificaciones, tooltips, badges, AI/help, VCS, editor, tabs y status bar.
+- **27 claves de iconos** idénticas en los seis temas.
+- Accesibilidad: el texto no decorativo mantiene al menos 3:1 de contraste y la UI también se valida.
 - Contraste validado automáticamente y reporte en `build/reports/theme-contrast.md`.
 - Compatibilidad verificada con IntelliJ IDEA 2023.3, 2024.3, 2025.3 y 2026.3.
 - Capturas de los seis temas y galería de Markdown, JSON, YAML, terminal, búsqueda y diff.
+
+## Novedades en 1.9.0
+
+- **Cobertura UI 2.0**: 214 nuevas claves de color para recent projects, notificaciones, Got It tooltips, tooltips, badges, AI/help, VCS, editor, tabs, status bar, debugger, parameter info, validation tooltips y speed search.
+- **Cobertura de editor completa**: 649 atributos por esquema, incluidos los 18 atributos nuevos de las bases de 2026.3.
+- **Paridad global real**: mismo orden de atributos, mismos `baseAttributes`, 638 claves UI y 27 iconos en los seis temas.
+- **Correcciones de OneNord**: 63 `baseAttributes`, 19 iconos `ColorPalette` y orden canónico.
+- **Accesibilidad UI**: validación de contraste en parejas foreground/background, incluidos estados hover, seleccionados y tooltips.
+- **Release más seguro**: publicación manual opcional, concurrencia, GitHub Releases, Dependabot y corrección del reporte de contraste.
 
 ## Instalación
 

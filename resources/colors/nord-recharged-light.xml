@@ -3,7 +3,7 @@
         <property name="created" value="2024-07-20T00:00:00" />
         <property name="ide" value="IntelliJ IDEA" />
         <property name="ideVersion" value="2023.3.0.0" />
-        <property name="modified" value="2026-12-01T00:00:00" />
+        <property name="modified" value="2026-12-07T00:00:00" />
         <property name="originalScheme" value="Nord Recharged Light" />
     </metaInfo>
     <colors>
@@ -527,7 +527,7 @@
                 <option name="FOREGROUND" value="7a8799" />
             </value>
         </option>
-        <option name="DEFAULT_REASSIGNED_LOCAL_VARIABLE">
+        <option name="DEFAULT_REASSIGNED_LOCAL_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE">
             <value>
                 <option name="FOREGROUND" value="3b4252" />
                 <option name="EFFECT_COLOR" value="3b4252" />
@@ -670,7 +670,7 @@
         </option>
         <option name="GO_BUILTIN_FUNCTION_CALL" baseAttributes="DEFAULT_FUNCTION_CALL" />
         <option name="GO_BUILTIN_TYPE_REFERENCE" baseAttributes="DEFAULT_CLASS_REFERENCE" />
-        <option name="GO_BUILTIN_VARIABLE">
+        <option name="GO_BUILTIN_VARIABLE" baseAttributes="DEFAULT_GLOBAL_VARIABLE">
             <value>
                 <option name="FOREGROUND" value="905890" />
             </value>
@@ -1273,7 +1273,7 @@
                 <option name="FONT_TYPE" value="1" />
             </value>
         </option>
-        <option name="XML_TAG">
+        <option name="XML_TAG" baseAttributes="DEFAULT_TAG">
             <value>
                 <option name="FOREGROUND" value="446ea2" />
             </value>
@@ -1838,7 +1838,7 @@
                 <option name="FOREGROUND" value="2f7675" />
             </value>
         </option>
-        <option name="SQL_SYNTHETIC_ENTITY">
+        <option name="SQL_SYNTHETIC_ENTITY" baseAttributes="DEFAULT_PREDEFINED_SYMBOL">
             <value>
                 <option name="FOREGROUND" value="5e626c" />
                 <option name="FONT_TYPE" value="2" />
@@ -1849,7 +1849,7 @@
                 <option name="FOREGROUND" value="905890" />
             </value>
         </option>
-        <option name="SQL_OUTER_QUERY_COLUMN">
+        <option name="SQL_OUTER_QUERY_COLUMN" baseAttributes="SQL_COLUMN">
             <value>
                 <option name="FOREGROUND" value="3b4252" />
                 <option name="FONT_TYPE" value="2" />
@@ -2920,5 +2920,88 @@
                 <option name="FOREGROUND" value="446ea2" />
             </value>
         </option>
+        <option name="DOC_CODE_BLOCK">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+                <option name="BACKGROUND" value="d8dee9" />
+                <option name="EFFECT_COLOR" value="eceff4" />
+                <option name="EFFECT_TYPE" value="0" />
+            </value>
+        </option>
+        <option name="DOC_CODE_INLINE">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+                <option name="BACKGROUND" value="d8dee9" />
+            </value>
+        </option>
+        <option name="DOC_TIPS_SHORTCUT">
+            <value>
+                <option name="FOREGROUND" value="434c5e" />
+                <option name="EFFECT_COLOR" value="eceff4" />
+                <option name="EFFECT_TYPE" value="0" />
+            </value>
+        </option>
+        <option name="INLAY_TEXT_WITHOUT_BACKGROUND">
+            <value>
+                <option name="FOREGROUND" value="434c5e" />
+            </value>
+        </option>
+        <option name="INLAY_BUTTON_DEFAULT">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+                <option name="EFFECT_COLOR" value="00000033" />
+            </value>
+        </option>
+        <option name="INLAY_BUTTON_FOCUSED">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+                <option name="EFFECT_COLOR" value="00000047" />
+            </value>
+        </option>
+        <option name="INLAY_BUTTON_HOVERED">
+            <value>
+                <option name="FOREGROUND" value="3b4252" />
+                <option name="EFFECT_COLOR" value="00000047" />
+            </value>
+        </option>
+        <option name="MATCHED_TAG_NAME">
+            <value>
+                <option name="BACKGROUND" value="d8dee9" />
+            </value>
+        </option>
+        <option name="JS.JSX_CLIENT_COMPONENT">
+            <value>
+                <option name="FOREGROUND" value="995e99" />
+            </value>
+        </option>
+        <option name="QUTE_BACKGROUND">
+            <value>
+                <option name="BACKGROUND" value="e5e9f0" />
+            </value>
+        </option>
+        <option name="GO_LOCAL_CONSTANT">
+            <value>
+                <option name="FOREGROUND" value="995e99" />
+            </value>
+        </option>
+        <option name="GO_PACKAGE_EXPORTED_CONSTANT">
+            <value>
+                <option name="FOREGROUND" value="995e99" />
+            </value>
+        </option>
+        <option name="GO_PACKAGE_LOCAL_CONSTANT">
+            <value>
+                <option name="FOREGROUND" value="995e99" />
+            </value>
+        </option>
+        <option name="GHERKIN_PYSTRING">
+            <value>
+                <option name="FOREGROUND" value="4c7736" />
+            </value>
+        </option>
+        <option name="GROOVY_KEYWORD" baseAttributes="JAVA_KEYWORD" />
+        <option name="INSTANCE_FIELD_ATTRIBUTES" baseAttributes="DEFAULT_INSTANCE_FIELD" />
+        <option name="STATIC_FIELD_ATTRIBUTES" baseAttributes="DEFAULT_STATIC_FIELD" />
+        <option name="CUSTOM_NUMBER_ATTRIBUTES" baseAttributes="DEFAULT_NUMBER" />
     </attributes>
 </scheme>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 200 200" fill="none">
+  <!-- Fondo Nord claro para el tema oscuro -->
+  <rect width="200" height="200" rx="32" fill="#ECEFF4"/>
+  <rect x="2" y="2" width="196" height="196" rx="30" stroke="#D8DEE9" stroke-width="2"/>
+  <!-- Estructura principal de la R (Estilo Nord) -->
+  <path d="M 30 170 V 30 H 88 L 130 84 L 116 95 L 79 48 H 48 V 152 H 86 L 100 170 Z" fill="#2E3440"/>
+  <path d="M 108 30 H 170 V 108 H 130 L 170 160 V 170 H 148 L 100 108 V 90 H 152 V 48 H 122 Z" fill="#2E3440"/>
+  <!-- Corte diagonal paralelo y pata de la R -->
+  <path d="M 74 72 L 138 154 L 124 166 L 74 102 Z" fill="#5E81AC"/>
+</svg>

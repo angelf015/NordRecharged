@@ -35,6 +35,85 @@ COMMON_COLORS = [
     "transparent", "inputBackground",
 ]
 
+REQUIRED_ATTRIBUTES = (
+    "MARKDOWN_TEXT", "SQL_KEYWORD", "JSON.PROPERTY_KEY", "YAML_SCALAR_KEY",
+    "DOC_CODE_BLOCK", "DOC_CODE_INLINE", "DOC_TIPS_SHORTCUT",
+    "INLAY_TEXT_WITHOUT_BACKGROUND", "INLAY_BUTTON_DEFAULT",
+    "INLAY_BUTTON_FOCUSED", "INLAY_BUTTON_HOVERED", "MATCHED_TAG_NAME",
+    "JS.JSX_CLIENT_COMPONENT", "QUTE_BACKGROUND", "GO_LOCAL_CONSTANT",
+    "GO_PACKAGE_EXPORTED_CONSTANT", "GO_PACKAGE_LOCAL_CONSTANT",
+    "GHERKIN_PYSTRING", "GROOVY_KEYWORD", "INSTANCE_FIELD_ATTRIBUTES",
+    "STATIC_FIELD_ATTRIBUTES", "CUSTOM_NUMBER_ATTRIBUTES",
+)
+
+# Foreground/background pairs that must remain readable in the UI.
+# Disabled and decorative states are intentionally excluded.
+UI_CONTRAST_PAIRS = [
+    ("*.foreground", "*.background", "base text", 4.5),
+    ("Button.foreground", "Button.background", "button", 4.5),
+    ("Button.default.foreground", "Button.default.background", "default button", 4.5),
+    ("Menu.foreground", "Menu.background", "menu", 4.5),
+    ("MenuItem.foreground", "MenuItem.background", "menu item", 4.5),
+    ("Popup.foreground", "Popup.background", "popup", 4.5),
+    ("ToolTip.foreground", "ToolTip.background", "tooltip", 4.5),
+    ("Notification.foreground", "Notification.background", "notification", 4.5),
+    ("Notification.Button.foreground", "Notification.Button.background", "notification button", 4.5),
+    ("Notification.MoreButton.foreground", "Notification.MoreButton.background", "notification more", 4.5),
+    ("Notification.linkForeground", "Notification.background", "notification link", 4.5),
+    ("StatusBar.foreground", "StatusBar.background", "status bar", 4.5),
+    ("StatusBar.Widget.foreground", "StatusBar.background", "status widget", 4.5),
+    ("StatusBar.Breadcrumbs.foreground", "StatusBar.background", "breadcrumbs", 4.5),
+    ("StatusBar.Breadcrumbs.hoverForeground", "StatusBar.Breadcrumbs.hoverBackground", "breadcrumbs hover", 4.5),
+    ("TextField.foreground", "TextField.background", "text field", 4.5),
+    ("TextArea.foreground", "TextArea.background", "text area", 4.5),
+    ("List.foreground", "List.background", "list", 4.5),
+    ("Tree.foreground", "Tree.background", "tree", 4.5),
+    ("Table.foreground", "Table.background", "table", 4.5),
+    ("CompletionPopup.foreground", "CompletionPopup.background", "completion popup", 4.5),
+    ("CompletionPopup.Advertiser.foreground", "CompletionPopup.Advertiser.background", "completion advertiser", 3.0),
+    ("SearchEverywhere.foreground", "SearchEverywhere.background", "search everywhere", 4.5),
+    ("SearchEverywhere.Advertiser.foreground", "SearchEverywhere.Advertiser.background", "search advertiser", 3.0),
+    ("SearchEverywhere.SearchField.infoForeground", "SearchEverywhere.SearchField.background", "search info", 3.0),
+    ("GotItTooltip.foreground", "GotItTooltip.background", "got it tooltip", 4.5),
+    ("GotItTooltip.Header.foreground", "GotItTooltip.background", "got it header", 4.5),
+    ("GotItTooltip.codeForeground", "GotItTooltip.codeBackground", "got it code", 4.5),
+    ("GotItTooltip.Button.foreground", "GotItTooltip.Button.contrastBackground", "got it button", 4.5),
+    ("GotItTooltip.linkForeground", "GotItTooltip.background", "got it link", 4.5),
+    ("Editor.ToolTip.foreground", "Editor.ToolTip.background", "editor tooltip", 4.5),
+    ("Editor.ToolTip.foreground", "Editor.ToolTip.errorBackground", "editor tooltip error", 4.5),
+    ("Editor.ToolTip.foreground", "Editor.ToolTip.warningBackground", "editor tooltip warning", 4.5),
+    ("Editor.ToolTip.foreground", "Editor.ToolTip.successBackground", "editor tooltip success", 4.5),
+    ("ParameterInfo.foreground", "ParameterInfo.background", "parameter info", 4.5),
+    ("ParameterInfo.currentParameterForeground", "ParameterInfo.currentOverloadBackground", "parameter current", 4.5),
+    ("ParameterInfo.infoForeground", "ParameterInfo.background", "parameter info secondary", 3.0),
+    ("MainWindow.Tab.foreground", "MainWindow.Tab.background", "main tab", 4.5),
+    ("MainWindow.Tab.selectedForeground", "MainWindow.Tab.selectedBackground", "main tab selected", 4.5),
+    ("MainWindow.Tab.hoverForeground", "MainWindow.Tab.hoverBackground", "main tab hover", 4.5),
+    ("ValidationTooltip.errorForeground", "ValidationTooltip.errorBackground", "validation error", 4.5),
+    ("ValidationTooltip.warningForeground", "ValidationTooltip.warningBackground", "validation warning", 4.5),
+    ("Tooltip.foreground", "Tooltip.background", "tooltip learning base", 4.5),
+    ("Tooltip.Learning.foreground", "Tooltip.Learning.background", "learning tooltip", 4.5),
+    ("Tooltip.Learning.spanForeground", "Tooltip.Learning.spanBackground", "learning span", 4.5),
+    ("Tooltip.Learning.linkForeground", "Tooltip.Learning.background", "learning link", 4.5),
+    ("Tooltip.Learning.stepNumberForeground", "Tooltip.Learning.background", "learning step", 3.0),
+    ("Tooltip.Learning.secondaryActionForeground", "Tooltip.Learning.background", "learning secondary", 3.0),
+    ("Badge.blueForeground", "Badge.blueBackground", "badge blue", 4.5),
+    ("Badge.greenForeground", "Badge.greenBackground", "badge green", 4.5),
+    ("Badge.graySecondaryForeground", "Badge.graySecondaryBackground", "badge gray secondary", 3.0),
+    ("Badge.blueSecondaryForeground", "Badge.blueSecondaryBackground", "badge blue secondary", 3.0),
+    ("Badge.greenSecondaryForeground", "Badge.greenSecondaryBackground", "badge green secondary", 3.0),
+    ("Badge.purpleSecondaryForeground", "Badge.purpleSecondaryBackground", "badge purple secondary", 3.0),
+    ("Badge.greenOutlineForeground", "*.background", "badge green outline", 4.5),
+    ("HelpBrowser.UserMessage.Snippet.MoreLines.foreground", "HelpBrowser.UserMessage.Snippet.MoreLines.background", "help user snippet", 3.0),
+    ("HelpBrowser.HelpBrowserMessage.Snippet.MoreLines.foreground", "HelpBrowser.HelpBrowserMessage.Snippet.MoreLines.background", "help message snippet", 3.0),
+    ("HelpBrowser.titleHighlightForeground", "*.background", "help title highlight", 4.5),
+    ("VersionControl.Log.Commit.Reference.foreground", "*.background", "vcs reference", 3.0),
+    ("Debugger.Variables.typeForeground", "*.background", "debugger type", 3.0),
+    ("Debugger.Variables.collectingDataForeground", "*.background", "debugger collecting", 3.0),
+    ("Debugger.Variables.evaluatingExpressionForeground", "*.background", "debugger evaluating", 3.0),
+    ("SpeedSearch.foreground", "SpeedSearch.background", "speed search", 4.5),
+]
+
 
 def fail(message: str) -> None:
     errors.append(message)
@@ -225,8 +304,7 @@ def check_family_xml(label: str, dark_file: Path, light_file: Path) -> None:
         fail(f"{label}: dark/light attribute order or names differ")
     if attr_signature(dark) != attr_signature(light):
         fail(f"{label}: dark/light baseAttributes or font/effect styles differ")
-    required = ("MARKDOWN_TEXT", "SQL_KEYWORD", "JSON.PROPERTY_KEY", "YAML_SCALAR_KEY")
-    for name in required:
+    for name in REQUIRED_ATTRIBUTES:
         if attr_by_name(dark, name) is None:
             fail(f"{label}: dark scheme is missing {name}")
         if attr_by_name(light, name) is None:
@@ -244,6 +322,122 @@ def check_family_json(label: str, dark_file: Path, light_file: Path, color_files
     if dark_keys != light_keys:
         fail(f"{label}: dark/light JSON UI or icon keys differ")
     print(f"  {label:8} JSON: {len(dark_keys)} UI/icon keys, parity OK")
+
+
+def check_global_xml_parity(color_files: list[Path]) -> None:
+    sequences: list[tuple[str, list[tuple[str | None, str | None]]]] = []
+    for path in color_files:
+        root = parse_xml(path)
+        if root.tag == "invalid":
+            return
+        sequences.append((
+            path.name,
+            [(option.get("name"), option.get("baseAttributes")) for option in xml_attributes(root)],
+        ))
+    if not sequences:
+        return
+    reference_name, reference = sequences[0]
+    reference_names = [name for name, _ in reference]
+    for name, sequence in sequences[1:]:
+        names = [item for item, _ in sequence]
+        if names != reference_names:
+            fail(f"{name}: attribute order differs from {reference_name}")
+            for index, (expected, actual) in enumerate(zip(reference_names, names)):
+                if expected != actual:
+                    fail(f"{name}: first attribute order difference at {index}: {expected!r} != {actual!r}")
+                    break
+        elif sequence != reference:
+            for index, (expected, actual) in enumerate(zip(reference, sequence)):
+                if expected != actual:
+                    fail(f"{name}: baseAttributes differ at {expected[0]}: {expected[1]!r} != {actual[1]!r}")
+                    break
+    print(f"  Global XML: {len(reference_names)} attributes, order and baseAttributes identical")
+
+
+def check_global_icon_parity(theme_files: list[Path]) -> None:
+    icon_sets: list[tuple[str, set[str]]] = []
+    for path in theme_files:
+        try:
+            data = json.loads(path.read_text())
+        except json.JSONDecodeError:
+            return
+        icon_sets.append((path.name, flatten_keys(data.get("icons", {}))))
+    if not icon_sets:
+        return
+    reference_name, reference = icon_sets[0]
+    for name, keys in icon_sets[1:]:
+        if keys != reference:
+            missing = sorted(reference - keys)
+            extra = sorted(keys - reference)
+            fail(f"{name}: icon keys differ from {reference_name}: missing={missing}, extra={extra}")
+    print(f"  Global icons: {len(reference)} keys, identical across {len(icon_sets)} themes")
+
+
+def flatten_values(obj, prefix: str = "") -> dict[str, object]:
+    values: dict[str, object] = {}
+    if isinstance(obj, dict):
+        for key, value in obj.items():
+            path = f"{prefix}.{key}" if prefix else key
+            values[path] = value
+            if isinstance(value, dict):
+                values.update(flatten_values(value, path))
+    elif isinstance(obj, list):
+        for index, value in enumerate(obj):
+            values[f"{prefix}[{index}]"] = value
+            if isinstance(value, dict):
+                values.update(flatten_values(value, f"{prefix}[{index}]"))
+    return values
+
+
+def resolve_ui_color(colors: dict, value: str, seen: set[str] | None = None) -> str | None:
+    seen = seen or set()
+    if value in seen:
+        return None
+    seen.add(value)
+    if value.startswith("#"):
+        return value
+    referenced = colors.get(value)
+    if not isinstance(referenced, str):
+        return None
+    return resolve_ui_color(colors, referenced, seen)
+
+
+def ui_contrast_rows(path: Path) -> list[tuple[float, str, str, str, float]]:
+    try:
+        data = json.loads(path.read_text())
+    except json.JSONDecodeError:
+        return []
+    ui = flatten_values(data.get("ui", {}))
+    colors = data.get("colors", {})
+    rows: list[tuple[float, str, str, str, float]] = []
+    for fg_key, bg_key, label, minimum in UI_CONTRAST_PAIRS:
+        fg_raw = ui.get(fg_key)
+        bg_raw = ui.get(bg_key)
+        if not isinstance(fg_raw, str) or not isinstance(bg_raw, str):
+            continue
+        fg = resolve_ui_color(colors, fg_raw)
+        bg = resolve_ui_color(colors, bg_raw)
+        if not fg or not bg:
+            continue
+        fg_hex = fg.lstrip("#").lower()
+        bg_hex = bg.lstrip("#").lower()
+        if len(fg_hex) == 8 and fg_hex[6:] != "ff":
+            continue
+        if len(bg_hex) == 8 and bg_hex[6:] != "ff":
+            continue
+        ratio = contrast(fg, bg)
+        if ratio is None:
+            continue
+        rows.append((ratio, label, fg, bg, minimum))
+    return rows
+
+
+def check_ui_contrast(path: Path) -> int:
+    rows = ui_contrast_rows(path)
+    for ratio, label, fg, bg, minimum in rows:
+        if ratio < minimum:
+            fail(f"{path.stem}: UI {label} contrast {ratio:.2f}:1 < {minimum:.2f}:1 ({fg} on {bg})")
+    return len(rows)
 
 
 def check_contrast_for_theme(path: Path) -> None:
@@ -332,6 +526,25 @@ def generate_contrast_report() -> Path:
             for ratio, name, fg, bg in below:
                 lines.append(f"| {ratio:.2f}:1 | `{name}` | `{fg}` | `{bg}` |")
             lines.append("")
+        ui_rows = ui_contrast_rows(path)
+        if ui_rows:
+            ui_failed = [row for row in ui_rows if row[0] < row[4]]
+            lines.extend([
+                "### UI text contrast",
+                "",
+                f"- Pairs checked: **{len(ui_rows)}**",
+                f"- Pass: **{len(ui_rows) - len(ui_failed)}**",
+                f"- Fail: **{len(ui_failed)}**",
+                "",
+            ])
+            if ui_failed:
+                lines.extend([
+                    "| Ratio | Minimum | Pair | Foreground | Background |",
+                    "|---:|---:|---|---|---|",
+                ])
+                for ratio, label, fg, bg, minimum in sorted(ui_failed):
+                    lines.append(f"| {ratio:.2f}:1 | {minimum:.1f}:1 | {label} | `{fg}` | `{bg}` |")
+                lines.append("")
     report.write_text("\n".join(lines) + "\n")
     return report
 
@@ -394,6 +607,8 @@ def main() -> int:
     for label, dark_xml, light_xml, dark_json, light_json in families:
         check_family_xml(label, dark_xml, light_xml)
         check_family_json(label, dark_json, light_json, color_names)
+    check_global_xml_parity(color_files)
+    check_global_icon_parity(theme_files)
     ui_sets = []
     flat_ui_sets = []
     for theme_file in theme_files:
@@ -412,6 +627,8 @@ def main() -> int:
             if keys != reference:
                 fail(f"{name}: nested UI keys differ from {reference_name}: missing={sorted(reference - keys)}, extra={sorted(keys - reference)}")
         print(f"  UI nested keys: {len(reference)} keys, identical across {len(flat_ui_sets)} themes")
+    ui_checked = sum(check_ui_contrast(path) for path in theme_files)
+    print(f"  UI contrast: {ui_checked} foreground/background pairs checked")
     report_path = generate_contrast_report()
     print(f"  Contrast report: {report_path.relative_to(ROOT)}")
     check_release_metadata(theme_files)

@@ -1,10 +1,23 @@
 # Nord Recharged 1.9.0 — Technical Scope
 
-- **Status:** Draft for implementation
+- **Status:** Implemented
 - **Release theme:** Full UI Coverage 2.0
 - **Target version:** 1.9.0 (minor)
 - **Baseline:** 1.8.1, published on JetBrains Marketplace
 - **Last updated:** 2026-12-07
+
+## Implementation result
+
+- All six schemes expose **649 attributes**, with identical order and
+  `baseAttributes`.
+- All six themes expose **638 flattened UI keys** and **27 icon keys**.
+- **214 new UI color keys** were added across the planned Tier 1 and Tier 2
+  surfaces.
+- **18 editor attributes** were added to every scheme.
+- The validator checks **372 UI foreground/background pairs** in addition to
+  editor contrast.
+- The release workflow now supports dry runs, concurrency, GitHub Releases, and
+  the contrast-report fix.
 
 ## 1. Summary
 

@@ -9,9 +9,10 @@ python3 scripts/validate_themes.py
 ./gradlew clean build verifyPlugin
 ```
 
-The validator checks XML/JSON structure, `baseAttributes`, color references,
-dark/light parity, language coverage, contrast, UI key parity, and release
-metadata. It also writes `build/reports/theme-contrast.md`.
+The validator checks XML/JSON structure, global attribute order and
+`baseAttributes`, icon parity, color references, language coverage, editor and
+UI contrast, UI key parity, and release metadata. It also writes
+`build/reports/theme-contrast.md`.
 
 ## Theme matrix
 
@@ -67,11 +68,15 @@ Test each theme in both UI and editor form:
 - [ ] Tabs and editor tabs
 - [ ] Menus, popups, and completion
 - [ ] Search Everywhere
-- [ ] Notifications and tooltips
+- [ ] Notifications, Got It tooltips, and regular tooltips
+- [ ] Badges and recent-project cards
+- [ ] AI/help panel and documentation popup
+- [ ] Parameter info and validation tooltips
 - [ ] Buttons, checkboxes, radio buttons
 - [ ] Text fields, combo boxes, tables, trees, lists
 - [ ] Status bar and run widget
 - [ ] Welcome screen and project view
+- [ ] Debugger variables and evaluate expression
 - [ ] Disabled, hovered, focused, and selected states
 
 ## Accessibility

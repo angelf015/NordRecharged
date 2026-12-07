@@ -5,6 +5,13 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     name: Build and verify (${{ matrix.platform }})
@@ -16,16 +23,16 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up JDK 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: 17
 
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v6
 
       - name: Validate themes
         run: python3 scripts/validate_themes.py
@@ -36,8 +43,11 @@ jobs:
       - name: Verify plugin
         run: ./gradlew verifyPlugin --no-daemon -PplatformVersion=${{ matrix.platform }}
 
+      - name: Generate contrast report
+        run: python3 scripts/validate_themes.py
+
       - name: Upload contrast report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: theme-contrast-${{ matrix.platform }}
           path: build/reports/theme-contrast.md
@@ -45,7 +55,7 @@ jobs:
 
       - name: Upload plugin artifact
         if: matrix.platform == '2023.3'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: NordRecharged
           path: build/distributions/*.zip
