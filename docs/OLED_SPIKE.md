@@ -76,7 +76,7 @@ Local artifact:
 
 ```text
 build/distributions/NordRecharged-1.9.0-oled-spike.zip
-SHA-256: 2c6f9b24913ef498046bfd082d12378ec7c8e88baa484be8093b1d78ddcd9caf
+(local spike build; rebuild after dependency updates)
 ```
 
 The artifact keeps the 1.9.0 version because this is a spike, not a release.
