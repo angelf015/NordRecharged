@@ -1,12 +1,12 @@
 # Nord Recharged OLED — QA report
 
-- **Date:** 2026-12-07
-- **Branch:** `spike/nord-oled`
+- **Date:** 2026-12-08
+- **Branches:** `spike/nord-oled` (2023.3), `qa/oled-2026.3` (2026.3)
 - **Theme:** Nord Recharged OLED
 - **Target:** 2.0.0
-- **IDE:** IntelliJ IDEA Community 2023.3 (IC-233.11799.241), JBR 17.0.9
+- **IDEs:** IntelliJ IDEA Community 2023.3 (IC-233.11799.241) and IntelliJ IDEA Ultimate 2026.3 (IU-263.7307.200, New UI)
 - **OS:** macOS, Apple Silicon, 4K display
-- **Plugin:** seven-theme build from this branch
+- **Plugin:** seven-theme build, Gradle 9.9.3 + IntelliJ Platform Gradle Plugin 2.20.1
 
 ## Evidence
 
@@ -19,6 +19,12 @@
 | Git log | [`git-log.png`](qa/git-log.png) | Commit list, branch label, author, and date readable |
 | Settings | [`settings.png`](qa/settings.png) | Theme selector shows **Nord Recharged OLED** |
 | Welcome screen | [`welcome.png`](qa/welcome.png) | Black background, project card, sidebar, and search field |
+| 2026.3 editor | [`editor-2026.3.png`](qa/editor-2026.3.png) | New UI editor with the OLED theme and editor scheme |
+| 2026.3 Settings | [`settings-2026.3.png`](qa/settings-2026.3.png) | Theme and Editor color scheme both show **Nord Recharged OLED** |
+| 2026.3 AI/help | [`ai-2026.3.png`](qa/ai-2026.3.png) | Junie onboarding panel on OLED surfaces |
+| 2026.3 Notifications | [`notifications-2026.3.png`](qa/notifications-2026.3.png) | Build success/error timeline and notification colors |
+| 2026.3 Home | [`welcome-2026.3.png`](qa/welcome-2026.3.png) | Home screen, project card, and recent-project list |
+| 2026.3 Debugger | [`debug-2026.3.png`](qa/debug-2026.3.png) | Debug tool window and console output |
 
 ## Checks performed
 
@@ -53,6 +59,29 @@
   the OLED surfaces.
 - The settings dialog shows the selected theme and the New UI page correctly.
 - No theme-related error or exception was observed.
+
+### IntelliJ IDEA Ultimate 2026.3
+
+- The migrated 2.x `runIde` task launches the 2026.3 New UI with the plugin.
+- **Settings → Appearance** confirms both **Theme = Nord Recharged OLED** and
+  **Editor color scheme = Nord Recharged OLED**.
+- The 2026.3 editor screenshot uses the New UI chrome, the OLED surfaces, and the
+  bundled editor scheme.
+- The Junie onboarding panel renders on OLED surfaces; AI chat itself requires
+  installing Junie and signing in.
+- The Notifications tool window shows build success/error entries with readable
+  foreground and background colors.
+- The Home screen uses the OLED background and project-card surfaces. The
+  recent-project gradient palette (`ProjectGradients`) is intentionally deferred,
+  so the card uses the parent theme fallback.
+- The Debug tool window and console render correctly; the Java demo prints its
+  output after the output path fix in the QA project.
+- File colors were observed through the output-folder highlight; dedicated file
+  color scopes were not configured in this pass.
+- The first automated capture can happen before the New UI settles; the final
+  2026.3 evidence uses the settings, editor, and tool-window captures above.
+- A local Ultimate license key was seeded into the isolated QA sandbox; no
+  license or credential is committed to the repository.
 
 ## Automated validation
 
@@ -90,28 +119,36 @@ Build and verifier:
 
 ## Findings and limitations
 
-1. **2026.3 visual QA is still pending.** The Gradle 9.9.3 + IntelliJ Platform
-   Gradle Plugin 2.20.1 migration removes the previous `runIde` blocker.
-   `verifyPlugin` passes against 2026.3; the next step is to launch the
-   IntelliJ IDEA Ultimate 2026.3 sandbox, activate its license, and capture the
-   New UI surfaces.
+1. **2026.3 surfaces are largely verified.** The migrated 2.x `runIde` task
+   launches 2026.3; Settings confirms both the theme and editor scheme, and the
+   editor, AI onboarding, Notifications, Home, and Debug console have been
+   captured. Remaining: AI chat after Junie sign-in, recent-project gradients,
+   breakpoint variables, and dedicated file-color scopes.
 2. **The QA sandbox needed a valid JDK table.** The initial sandbox showed a
    misconfigured JDK banner; `scripts/capture-screenshots.sh` now generates the
    full `jdk.table.xml` roots, and the banner is gone.
-3. **The IDE displays a macOS keymap warning** (`Shortcuts conflicts`) in some
+3. **The demo module needed a compiler output path.** The QA project’s `.iml`
+   now defines `out`; the generated sandbox does the same, so Java debugging
+   works out of the box.
+4. **The IDE displays a macOS keymap warning** (`Shortcuts conflicts`) in some
    screenshots. It is unrelated to the theme.
-4. **Not visually exercised in this pass:** debugger variables, file colors,
-   and notification popups beyond the IDE warning. Their keys are present and
-   contrast-checked automatically; add them to the 2.0.0 manual QA pass.
-5. **Screenshots are from 2023.3.** New 2026.3-only surfaces (AI/help, new
-   notifications, recent-project gradients) still need a visual pass on 2026.3.
+5. **Not visually exercised in this pass:** breakpoint variables, dedicated
+   file-color scopes, AI chat after sign-in, and notification hover/selection
+   states. Their keys are present and contrast-checked automatically.
+6. **The Kotlin sample was excluded from the Java debugger run.** The isolated
+   QA sandbox has no Kotlin standard library, so the Java debugger uses
+   `Demo.java` only. Kotlin syntax colors are still covered by the editor scheme
+   and the 2023.3 captures.
+7. **Both 2023.3 and 2026.3 screenshots are available.** Windows/Linux captures
+   remain for the 2.0.0 QA pass.
 
 ## Decision
 
 OLED will ship in **2.0.0**, not 1.10.0. Remaining 2.0.0 work:
 
-- Run visual QA on 2026.3 with the migrated Gradle 9.9.3 + plugin 2.20.1 build.
-- Complete debugger, file-color, and notification QA.
+- Decide whether to implement `ProjectGradients` for recent-project gradients.
+- Complete breakpoint/variable and dedicated file-color scope QA.
+- Capture AI chat after Junie sign-in and notification hover/selection states.
 - Capture Windows/Linux screenshots.
 - Update CHANGELOG and Marketplace assets when the 2.0.0 release is prepared.
   README, README.es, and architecture are already updated for seven themes.

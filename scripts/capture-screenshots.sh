@@ -62,7 +62,8 @@ XML
 cat > "$PROJECT/NordDemo.iml" <<'XML'
 <?xml version="1.0" encoding="UTF-8"?>
 <module type="JAVA_MODULE" version="4">
-  <component name="NewModuleRootManager" inherit-compiler-output="true">
+  <component name="NewModuleRootManager" inherit-compiler-output="false">
+    <output url="file://$MODULE_DIR$/out" />
     <exclude-output />
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
@@ -144,7 +145,7 @@ stop_ide() {
 }
 
 wait_for_window() {
-  for _ in {1..40}; do
+  for _ in {1..60}; do
     local titles
     titles="$(osascript -e 'tell application "System Events" to tell process "java" to get name of every window' 2>/dev/null || true)"
     if echo "$titles" | grep -q 'Trust and Open'; then
@@ -168,7 +169,7 @@ open_demo() {
   osascript -e 'tell application "System Events" to keystroke "Demo.java"' 2>/dev/null || true
   sleep 1
   osascript -e 'tell application "System Events" to key code 36' 2>/dev/null || true
-  sleep 8
+  sleep 12
 }
 
 capture_theme() {

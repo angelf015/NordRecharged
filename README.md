@@ -54,7 +54,7 @@ Nord Recharged brings you seven complete themes covering both sides of the spect
 
 - **Nord Recharged OLED**: dark-only, pure black editor, near-black chrome, and the Nord accent palette.
 - **Gradle 9 + IntelliJ Platform Gradle Plugin 2.x**: the build, verifier, and `runIde` workflow are migrated to the current platform tooling.
-- **QA**: editor, terminal, diff, Git log, Settings, and welcome screen are covered in [`docs/oled/QA.md`](docs/oled/QA.md). 2026.3 visual QA, debugger, file-color, and notification checks remain in the 2.0.0 QA backlog.
+- **QA**: editor, terminal, diff, Git log, Settings, and welcome screen are covered in [`docs/oled/QA.md`](docs/oled/QA.md); the 2026.3 editor, Settings, AI onboarding, Notifications, Home, and Debug console are also verified. AI chat after sign-in, recent-project gradients, breakpoint variables, dedicated file-color scopes, and Windows/Linux remain in the 2.0.0 QA backlog.
 
 ---
 
