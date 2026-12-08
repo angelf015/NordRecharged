@@ -89,15 +89,19 @@ diff viewer, Git log, Settings, and the welcome screen. See
 
 The 2.x migration resolved the previous `runIde` blocker. IntelliJ IDEA
 Ultimate 2026.3 now launches with the plugin, and Settings confirms both the
-OLED theme and editor scheme. AI/help, new notification surfaces, and
-recent-project gradients still need a focused 2026.3 pass.
+OLED theme and editor scheme. The 2026.3 pass also covers the AI onboarding
+panel, Notifications tool window, Home screen, and Debug console. AI chat after
+Junie sign-in, recent-project gradients, breakpoint variables, and dedicated
+file-color scopes remain.
 
 ## Path to 2.0.0
 
 - Gradle 9.9.3 + IntelliJ Platform Gradle Plugin 2.20.1 migration: done.
-- 2026.3 editor and Settings visual QA: done.
-- Complete 2026.3 AI/help, notifications, and recent-project gradients.
-- Complete debugger, file-color, and notification QA.
+- 2026.3 editor, Settings, AI onboarding, Notifications, Home, and Debug
+  console visual QA: done.
+- Decide whether to implement `ProjectGradients` for recent-project gradients.
+- Complete AI chat after Junie sign-in, breakpoint variables, and dedicated
+  file-color scope QA.
 - Capture Windows and Linux screenshots.
 - Review disabled states and file colors on pure black.
 - Decide whether OLED ships in the main plugin or a separate plugin.
