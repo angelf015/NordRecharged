@@ -20,10 +20,14 @@ Test each theme in both UI and editor form:
 
 - [ ] Nord Recharged Dark
 - [ ] Nord Recharged Light
+- [ ] Nord Recharged OLED
 - [ ] Nordic Recharged Dark
 - [ ] Nordic Recharged Light
 - [ ] OneNord Dark Recharged
 - [ ] OneNord Light Recharged
+
+The OLED variant is dark-only and has additional QA evidence in
+[`docs/oled/QA.md`](oled/QA.md).
 
 ## Languages
 

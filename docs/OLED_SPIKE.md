@@ -93,11 +93,11 @@ therefore part of the 2.0.0 migration work.
 
 ## Path to 2.0.0
 
-- Migrate to IntelliJ Platform Gradle Plugin 2.x and re-run the visual QA on
-  2026.3.
+- Gradle 9.9.3 + IntelliJ Platform Gradle Plugin 2.20.1 migration: done.
+- Run the visual QA on IntelliJ IDEA Ultimate 2026.3 with the migrated build.
 - Complete debugger, file-color, and notification QA.
 - Capture Windows and Linux screenshots.
 - Review disabled states and file colors on pure black.
 - Decide whether OLED ships in the main plugin or a separate plugin.
-- Update README, README.es, CHANGELOG, plugin description, and Marketplace
-  assets when the 2.0.0 release is prepared.
+- Update CHANGELOG and Marketplace assets when the 2.0.0 release is prepared;
+  README, README.es, and architecture are already updated.

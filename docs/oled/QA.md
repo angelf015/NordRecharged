@@ -90,11 +90,11 @@ Build and verifier:
 
 ## Findings and limitations
 
-1. **2026.3 visual QA is still pending.** `verifyPlugin` passes against 2026.3,
-   but `runIde` with IntelliJ Platform Gradle Plugin 1.17.3 fails with
-   `Index: 1, Size: 1`. This is a build-tooling limitation, not a theme
-   contrast failure. It is one of the reasons to include the Gradle 2.x
-   migration in 2.0.0.
+1. **2026.3 visual QA is still pending.** The Gradle 9.9.3 + IntelliJ Platform
+   Gradle Plugin 2.20.1 migration removes the previous `runIde` blocker.
+   `verifyPlugin` passes against 2026.3; the next step is to launch the
+   IntelliJ IDEA Ultimate 2026.3 sandbox, activate its license, and capture the
+   New UI surfaces.
 2. **The QA sandbox needed a valid JDK table.** The initial sandbox showed a
    misconfigured JDK banner; `scripts/capture-screenshots.sh` now generates the
    full `jdk.table.xml` roots, and the banner is gone.
@@ -110,8 +110,8 @@ Build and verifier:
 
 OLED will ship in **2.0.0**, not 1.10.0. Remaining 2.0.0 work:
 
-- Migrate to IntelliJ Platform Gradle Plugin 2.x and re-run visual QA on 2026.3.
+- Run visual QA on 2026.3 with the migrated Gradle 9.9.3 + plugin 2.20.1 build.
 - Complete debugger, file-color, and notification QA.
 - Capture Windows/Linux screenshots.
-- Update README, README.es, CHANGELOG, plugin description, and Marketplace
-  assets when the 2.0.0 release is prepared.
+- Update CHANGELOG and Marketplace assets when the 2.0.0 release is prepared.
+  README, README.es, and architecture are already updated for seven themes.
