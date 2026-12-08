@@ -1,0 +1,117 @@
+# Nord Recharged OLED — QA report
+
+- **Date:** 2026-12-07
+- **Branch:** `spike/nord-oled`
+- **Theme:** Nord Recharged OLED
+- **Target:** 2.0.0
+- **IDE:** IntelliJ IDEA Community 2023.3 (IC-233.11799.241), JBR 17.0.9
+- **OS:** macOS, Apple Silicon, 4K display
+- **Plugin:** seven-theme build from this branch
+
+## Evidence
+
+| Area | Screenshot | Result |
+|---|---|---|
+| Editor | [`editor.png`](qa/editor.png) | Pure black editor, Nord syntax colors, inlay hints, gutter |
+| Editor with VCS markers | [`editor-git.png`](qa/editor-git.png) | Blame annotations, changed-line markers, usage hints |
+| Terminal ANSI | [`terminal-ansi.png`](qa/terminal-ansi.png) | Red, green, blue, and magenta ANSI backgrounds visible |
+| Diff viewer | [`diff.png`](qa/diff.png) | Side-by-side diff, changed-line highlight, gutters readable |
+| Git log | [`git-log.png`](qa/git-log.png) | Commit list, branch label, author, and date readable |
+| Settings | [`settings.png`](qa/settings.png) | Theme selector shows **Nord Recharged OLED** |
+| Welcome screen | [`welcome.png`](qa/welcome.png) | Black background, project card, sidebar, and search field |
+
+## Checks performed
+
+### Theme and editor
+
+- The theme appears in **Settings → Appearance → Appearance** as
+  **Nord Recharged OLED**.
+- The editor background is pure black (`#000000`); panels and tabs use
+  near-black surfaces.
+- Syntax colors, strings, comments, numbers, inlay hints, blame annotations,
+  change markers, and current-line highlighting are readable.
+- The bundled editor scheme is selected and matches the UI theme.
+
+### Terminal
+
+- ANSI background colors are visible on the OLED surface: red, green, blue, and
+  magenta.
+- The terminal background and default foreground match the theme; no low
+  contrast default text was observed.
+
+### Diff and VCS
+
+- The diff viewer opens side-by-side with readable changed-line highlighting
+  and gutter markers.
+- The Git log shows the commit list, branch, author, and date with sufficient
+  contrast.
+- Changed-file markers in the editor gutter are visible.
+
+### UI chrome
+
+- Project tree, tabs, status bar, settings controls, and the welcome screen use
+  the OLED surfaces.
+- The settings dialog shows the selected theme and the New UI page correctly.
+- No theme-related error or exception was observed.
+
+## Automated validation
+
+```text
+7 themes
+649 editor attributes per scheme
+638 flattened UI keys
+27 icon keys
+434 UI contrast pairs
+Release version: 1.9.0 (spike; not bumped)
+All theme checks passed.
+```
+
+OLED editor contrast:
+
+```text
+Text attributes: 459
+Pass >= 4.5:1: 451
+Review 3.0-4.5:1: 5
+Low < 3.0:1: 3
+```
+
+The three low entries are line coverage markers, and the five review entries are
+decorative Markdown markers. They are intentional decorative exceptions.
+
+Build and verifier:
+
+```text
+./gradlew clean build                  OK
+./gradlew verifyPlugin 2023.3          OK
+./gradlew verifyPlugin 2024.3          OK
+./gradlew verifyPlugin 2025.3          OK
+./gradlew verifyPlugin 2026.3          OK
+```
+
+## Findings and limitations
+
+1. **2026.3 visual QA is still pending.** `verifyPlugin` passes against 2026.3,
+   but `runIde` with IntelliJ Platform Gradle Plugin 1.17.3 fails with
+   `Index: 1, Size: 1`. This is a build-tooling limitation, not a theme
+   contrast failure. It is one of the reasons to include the Gradle 2.x
+   migration in 2.0.0.
+2. **The QA sandbox needed a valid JDK table.** The initial sandbox showed a
+   misconfigured JDK banner; `scripts/capture-screenshots.sh` now generates the
+   full `jdk.table.xml` roots, and the banner is gone.
+3. **The IDE displays a macOS keymap warning** (`Shortcuts conflicts`) in some
+   screenshots. It is unrelated to the theme.
+4. **Not visually exercised in this pass:** debugger variables, file colors,
+   and notification popups beyond the IDE warning. Their keys are present and
+   contrast-checked automatically; add them to the 2.0.0 manual QA pass.
+5. **Screenshots are from 2023.3.** New 2026.3-only surfaces (AI/help, new
+   notifications, recent-project gradients) still need a visual pass on 2026.3.
+
+## Decision
+
+OLED will ship in **2.0.0**, not 1.10.0. Remaining 2.0.0 work:
+
+- Migrate to IntelliJ Platform Gradle Plugin 2.x and re-run visual QA on 2026.3.
+- Complete debugger, file-color, and notification QA.
+- Capture Windows/Linux screenshots.
+- Update README, README.es, CHANGELOG, plugin description, and Marketplace
+  assets when the 2.0.0 release is prepared.
