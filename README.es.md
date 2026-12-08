@@ -36,20 +36,13 @@
 - Compatibilidad verificada con IntelliJ IDEA 2023.3, 2024.3, 2025.3 y 2026.3.
 - Capturas de los siete temas y galería de Markdown, JSON, YAML, terminal, búsqueda y diff.
 
-## Novedades en 1.9.0
+## Novedades en 2.0.0
 
-- **Cobertura UI 2.0**: 214 nuevas claves de color para recent projects, notificaciones, Got It tooltips, tooltips, badges, AI/help, VCS, editor, tabs, status bar, debugger, parameter info, validation tooltips y speed search.
-- **Cobertura de editor completa**: 649 atributos por esquema, incluidos los 18 atributos nuevos de las bases de 2026.3.
-- **Paridad global real**: mismo orden de atributos, mismos `baseAttributes`, 638 claves UI y 27 iconos en los seis temas de 1.9.0.
-- **Correcciones de OneNord**: 63 `baseAttributes`, 19 iconos `ColorPalette` y orden canónico.
-- **Accesibilidad UI**: validación de contraste en parejas foreground/background, incluidos estados hover, seleccionados y tooltips.
-- **Release más seguro**: publicación manual opcional, concurrencia, GitHub Releases, Dependabot y corrección del reporte de contraste.
-
-## Vista previa 2.0.0
-
-- **Nord Recharged OLED**: variante dark-only con editor negro puro, paneles near-black y acentos Nord.
-- **Gradle 9 + IntelliJ Platform Gradle Plugin 2.x**: build, verifier y `runIde` migrados al tooling actual.
-- **QA**: editor, terminal, diff, Git log, Settings y welcome screen documentados en [`docs/oled/QA.md`](docs/oled/QA.md); en 2026.3 también están verificados editor, Settings, onboarding de AI, Notifications, Home y consola de Debug. Quedan AI chat tras iniciar sesión, gradientes de recent projects, variables de breakpoint, file-color scopes y Windows/Linux.
+- **Nord Recharged OLED**: séptimo tema, dark-only, con editor negro puro, paneles near-black y acentos Nord.
+- **Siete temas completos**: todos comparten 649 atributos de editor, 638 claves UI aplanadas y 27 iconos.
+- **QA 2026.3**: editor, Settings, onboarding de AI, Notifications, Home y consola de Debug verificados en IntelliJ IDEA Ultimate 2026.3.
+- **Build modernizado**: Gradle 9.9.3 e IntelliJ Platform Gradle Plugin 2.20.1, con Community para 2023.3/2024.3 y Ultimate para 2025.3/2026.3.
+- **Compatibilidad**: build y verificación en IntelliJ 2023.3, 2024.3, 2025.3 y 2026.3.
 
 ## Instalación
 
