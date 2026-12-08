@@ -19,11 +19,12 @@
     <description><![CDATA[
         <h2>Nord Recharged - Beautiful Arctic-inspired Themes for IntelliJ</h2>
 
-        <p>Six carefully crafted themes combining the elegance of the <strong>Nord color palette</strong> with modern UI design. Perfect for developers who love clean, minimal aesthetics with optimal readability.</p>
+        <p>Seven carefully crafted themes combining the elegance of the <strong>Nord color palette</strong> with modern UI design. Perfect for developers who love clean, minimal aesthetics with optimal readability.</p>
 
         <h3>What's Included:</h3>
         <ul>
             <li><strong>Nord Recharged Dark</strong> - Pure Nord dark theme with Polar Night backgrounds</li>
+            <li><strong>Nord Recharged OLED</strong> - Pure black OLED variant with the Nord palette</li>
             <li><strong>Nordic Recharged Dark</strong> - Nordic (Neovim) palette with darker backgrounds and Aurora accents</li>
             <li><strong>Nordic Recharged Light</strong> - Nordic (Neovim) palette with soft Polar Night surfaces for bright environments</li>
             <li><strong>Nord Recharged Light</strong> - Clean light variant with the same semantic hierarchy and language coverage as the dark theme</li>
@@ -128,6 +129,11 @@
         <themeProvider
                 id="com.nordrecharged.light"
                 path="/theme/nord-recharged-light.theme.json"/>
+
+        <!-- Nord Recharged OLED - Pure black variant -->
+        <themeProvider
+                id="com.nordrecharged.oled"
+                path="/theme/nord-recharged-oled.theme.json"/>
 
         <!-- OneNord Dark Recharged - One Dark with Nord Colors -->
         <themeProvider
