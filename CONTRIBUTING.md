@@ -92,6 +92,8 @@ Documentation improvements are always appreciated:
 ### Prerequisites
 
 - Java 17+
+- Gradle 9.9.3 (provided by the wrapper)
+- IntelliJ Platform Gradle Plugin 2.x (applied by the build)
 - IntelliJ IDEA (for testing)
 - Git
 

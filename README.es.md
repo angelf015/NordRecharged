@@ -12,12 +12,13 @@
 
 ---
 
-## Seis temas
+## Siete temas
 
 | Tema | Variante | Ideal para |
 |---|---|---|
 | **Nord Recharged Dark** | Oscuro | Amantes del Nord clásico y minimalista |
 | **Nord Recharged Light** | Claro | Entornos luminosos y trabajo diurno |
+| **Nord Recharged OLED** | Oscuro (OLED) | Pantallas OLED y salas oscuras |
 | **Nordic Recharged Dark** | Oscuro | Usuarios de Nordic Neovim |
 | **Nordic Recharged Light** | Claro | Nordic Neovim en entornos claros |
 | **OneNord Dark Recharged** | Oscuro | Usuarios de One Dark con paleta Nord |
@@ -25,24 +26,30 @@
 
 ## Características
 
-- Paletas Nord, Nordic y OneNord con variantes dark/light.
+- Paletas Nord, Nordic y OneNord con variantes dark/light, más la variante OLED dark-only.
 - **649 atributos de editor por tema**, con cobertura completa de Markdown, SQL, JSON y YAML.
 - Atributos específicos para Java, Kotlin, Python, JavaScript/TypeScript, Go, Rust, PHP, Ruby, C/C++, XML/HTML y más.
-- **638 claves UI aplanadas** en los seis temas: recent projects, notificaciones, tooltips, badges, AI/help, VCS, editor, tabs y status bar.
-- **27 claves de iconos** idénticas en los seis temas.
+- **638 claves UI aplanadas** en los siete temas: recent projects, notificaciones, tooltips, badges, AI/help, VCS, editor, tabs y status bar.
+- **27 claves de iconos** idénticas en los siete temas.
 - Accesibilidad: el texto no decorativo mantiene al menos 3:1 de contraste y la UI también se valida.
 - Contraste validado automáticamente y reporte en `build/reports/theme-contrast.md`.
 - Compatibilidad verificada con IntelliJ IDEA 2023.3, 2024.3, 2025.3 y 2026.3.
-- Capturas de los seis temas y galería de Markdown, JSON, YAML, terminal, búsqueda y diff.
+- Capturas de los siete temas y galería de Markdown, JSON, YAML, terminal, búsqueda y diff.
 
 ## Novedades en 1.9.0
 
 - **Cobertura UI 2.0**: 214 nuevas claves de color para recent projects, notificaciones, Got It tooltips, tooltips, badges, AI/help, VCS, editor, tabs, status bar, debugger, parameter info, validation tooltips y speed search.
 - **Cobertura de editor completa**: 649 atributos por esquema, incluidos los 18 atributos nuevos de las bases de 2026.3.
-- **Paridad global real**: mismo orden de atributos, mismos `baseAttributes`, 638 claves UI y 27 iconos en los seis temas.
+- **Paridad global real**: mismo orden de atributos, mismos `baseAttributes`, 638 claves UI y 27 iconos en los seis temas de 1.9.0.
 - **Correcciones de OneNord**: 63 `baseAttributes`, 19 iconos `ColorPalette` y orden canónico.
 - **Accesibilidad UI**: validación de contraste en parejas foreground/background, incluidos estados hover, seleccionados y tooltips.
 - **Release más seguro**: publicación manual opcional, concurrencia, GitHub Releases, Dependabot y corrección del reporte de contraste.
+
+## Vista previa 2.0.0
+
+- **Nord Recharged OLED**: variante dark-only con editor negro puro, paneles near-black y acentos Nord.
+- **Gradle 9 + IntelliJ Platform Gradle Plugin 2.x**: build, verifier y `runIde` migrados al tooling actual.
+- **QA**: editor, terminal, diff, Git log, Settings y welcome screen documentados en [`docs/oled/QA.md`](docs/oled/QA.md).
 
 ## Instalación
 
@@ -56,7 +63,7 @@
 
 ## Capturas
 
-Las capturas de los seis temas están en [`docs/`](docs/) y la galería de funcionalidades en [`docs/gallery/`](docs/gallery/).
+Las capturas de los siete temas están en [`docs/`](docs/) y la galería de funcionalidades en [`docs/gallery/`](docs/gallery/). La variante OLED tiene además su propia captura de QA en [`docs/oled/qa/editor.png`](docs/oled/qa/editor.png).
 
 ## Validación
 

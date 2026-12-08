@@ -1,6 +1,7 @@
 # Theme architecture
 
-Nord Recharged ships six themes: three families with dark and light variants.
+Nord Recharged ships seven themes: three families with dark and light variants,
+plus the dark-only Nord Recharged OLED variant.
 
 ## File layout
 
@@ -9,6 +10,7 @@ resources/
 ├── theme/                  # IntelliJ UI themes
 │   ├── nord-recharged-dark.theme.json
 │   ├── nord-recharged-light.theme.json
+│   ├── nord-recharged-oled.theme.json
 │   ├── nordic-recharged-dark.theme.json
 │   ├── nordic-recharged-light.theme.json
 │   ├── onenord-dark-recharged.theme.json
@@ -16,6 +18,7 @@ resources/
 └── colors/                 # Editor color schemes
     ├── nord-recharged-dark.xml
     ├── nord-recharged-light.xml
+    ├── nord-recharged-oled.xml
     ├── nordic-recharged-dark.xml
     ├── nordic-recharged-light.xml
     ├── onenord-dark-recharged.xml
@@ -25,13 +28,13 @@ resources/
 Each `.theme.json` declares the theme name, parent theme, UI colors, icons, and
 the path to its editor scheme. Each `.xml` file defines syntax attributes.
 
-All six schemes expose **649 attributes**. The three families share the same
-attribute names, order, and base attributes. Typography is family-specific:
-Nordic console styles and OneNord's italic/bold choices are intentional.
+All seven schemes expose **649 attributes**. They share the same attribute names,
+order, and base attributes. Typography is family-specific: Nordic console styles
+and OneNord's italic/bold choices are intentional; OLED mirrors Nord.
 
 ## Editor scheme contract
 
-All six schemes must have:
+All seven schemes must have:
 
 - The same attribute names and order.
 - The same `baseAttributes` mapping.
@@ -58,7 +61,7 @@ keys should prefer the semantic aliases.
 
 ## UI key contract
 
-All six UI theme files share the same **638 flattened UI keys** and **27 icon
+All seven UI theme files share the same **638 flattened UI keys** and **27 icon
 keys**. This keeps New UI, recent projects, tool windows, popups, notifications,
 tooltips, badges, AI/help, search, debugger, buttons, tabs, and status bar states
 consistent. New component paths are stored as dotted keys, so the raw top-level
@@ -71,7 +74,7 @@ for future keys. The validator requires the semantic aliases, not every raw hue.
 
 ## Adding a language key
 
-1. Add the key to the dark and light scheme of the family.
+1. Add the key to all seven schemes; OLED mirrors Nord in attribute values.
 2. Preserve naming and `baseAttributes` from the IntelliJ color settings page.
 3. Use the family's existing semantic colors.
 4. Run `python3 scripts/validate_themes.py`.
@@ -82,15 +85,18 @@ for future keys. The validator requires the semantic aliases, not every raw hue.
 1. Create the `.theme.json` and `.xml` pair.
 2. Register both in `resources/META-INF/plugin.xml` and root `META-INF/plugin.xml`.
 3. Add the theme to README, CHANGELOG, and the validator family list.
-4. Ensure dark/light parity if the theme has two variants.
+4. Ensure dark/light parity if the theme has two variants; for a solo dark
+   theme, add it to `solo_families` in `scripts/validate_themes.py`.
 5. Capture a screenshot and add it to `docs/`.
 
 ## Screenshots and demo
 
 - `docs/demo/` contains the sample Java, Markdown, SQL, JSON, and YAML files.
-- `scripts/capture-screenshots.sh` captures the six theme screenshots on macOS.
+- `scripts/capture-screenshots.sh` captures the seven theme screenshots on macOS.
 - `docs/gallery/` contains feature screenshots for Markdown, JSON, YAML,
   terminal, Search Everywhere, and diff view.
+- `docs/oled/QA.md` documents the OLED real-IDE QA with screenshots under
+  `docs/oled/qa/`.
 - `docs/marketplace/` contains the 1200×400 banner and 128×128 icon.
 - `docs/demo/src/demo/Demo.kt` provides a Kotlin sample; Python, TypeScript,
   Go, Rust, and SQL screenshots require their corresponding IDE or plugin.
@@ -106,3 +112,11 @@ for future keys. The validator requires the semantic aliases, not every raw hue.
 4. Run `./gradlew clean build verifyPlugin`.
 5. Sign with `./gradlew signPlugin` if publishing locally.
 6. Publish from JetBrains Marketplace or with `./gradlew publishPlugin`.
+
+## Build tooling
+
+The build uses **Gradle 9.9.3** and **IntelliJ Platform Gradle Plugin 2.20.1**.
+Targets 2023.3 and 2024.3 use IntelliJ IDEA Community; targets 2025.3 and
+2026.3 use IntelliJ IDEA Ultimate because Community is no longer published from
+2025.3 onward. `-PplatformVersion=X.Y` selects the target for build and
+verification.

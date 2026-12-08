@@ -31,17 +31,18 @@ fi
 export JAVA_HOME
 
 PROJECT="$ROOT/build/screenshot-project"
-SANDBOX="$ROOT/build/idea-sandbox"
-OPTIONS="$SANDBOX/config/options"
 OUT_DIR="${OUT_DIR:-$ROOT/docs}"
 PLATFORM_VERSION="${PLATFORM_VERSION:-2023.3}"
+PRODUCT_TYPE="${PRODUCT_TYPE:-$(if [[ "$PLATFORM_VERSION" == 2023.* || "$PLATFORM_VERSION" == 2024.* ]]; then echo IC; else echo IU; fi)}"
+SANDBOX="$ROOT/.intellijPlatform/sandbox/NordRecharged/${PRODUCT_TYPE}-${PLATFORM_VERSION}"
+OPTIONS="$SANDBOX/config_runIde/options"
 TARGET="${1:-all}"
 WINDOW_WIDTH=1400
 WINDOW_HEIGHT=1000
 TARGET_WIDTH=1170
 TARGET_HEIGHT=669
 
-echo "Preparing project and sandbox (IntelliJ $PLATFORM_VERSION)..."
+echo "Preparing project and sandbox (${PRODUCT_TYPE} $PLATFORM_VERSION)..."
 ./gradlew build -PplatformVersion="$PLATFORM_VERSION" --console=plain >/dev/null
 rm -rf "$PROJECT"
 mkdir -p "$PROJECT/src/demo" "$PROJECT/.idea" "$OUT_DIR"

@@ -14,7 +14,7 @@
 [![IntelliJ](https://img.shields.io/badge/IntelliJ-2023.3+-81A1C1.svg?style=flat-square)](https://www.jetbrains.com/idea/)
 [![License](https://img.shields.io/badge/license-MIT-A3BE8C.svg?style=flat-square)](LICENSE)
 
-_Six carefully crafted themes combining the elegance of Nord with the familiarity of One Dark and the warmth of Nordic._
+_Seven carefully crafted themes combining the elegance of Nord with the familiarity of One Dark and the warmth of Nordic._
 
 [Features](#features) • [Themes](#themes) • [Screenshots](#screenshots) • [Feature Gallery](#feature-gallery) • [Installation](#-installation) • [Usage](#-usage) • [Theme Comparison](#theme-comparison) • [Color Palette](#color-palette) • [Compatibility](#compatibility) • [Contributing](#contributing) • [Troubleshooting](#troubleshooting) • [Project Structure](#project-structure) • [Credits & Resources](#credits--resources)
 
@@ -24,9 +24,9 @@ _Six carefully crafted themes combining the elegance of Nord with the familiarit
 
 ## Features
 
-Nord Recharged brings you six complete themes covering both sides of the spectrum:
+Nord Recharged brings you seven complete themes covering both sides of the spectrum:
 
-- **6 complete themes** - Dark and light variants for Nord, Nordic, and OneNord.
+- **7 complete themes** - Dark and light variants for Nord, Nordic, and OneNord, plus the dark-only Nord Recharged OLED.
 - **Nord-first palettes** - Built on the genuine Nord colors, the official OneNord palette, and the Nordic Neovim palette, with tuned contrast shades for each variant.
 - **Islands UI compatible** - Fully tuned for JetBrains' modern New UI.
 - **Java optimized** - Dedicated Java syntax attributes configured out of the box.
@@ -41,12 +41,20 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 ## What's new in 1.9.0
 
 - **UI coverage 2.0**: 214 new UI color keys across recent-project cards, notifications, Got It tooltips, tooltips, badges, AI/help surfaces, VCS, editor chrome, tabs, status bar, debugger, parameter info, validation tooltips, and speed search.
-- **Full editor coverage**: all six schemes now expose 649 attributes, including the 18 attributes introduced by the 2026.3 base schemes.
-- **True global parity**: all six schemes share the same attribute order and `baseAttributes`; all six themes share the same 638 flattened UI keys and 27 icon keys.
+- **Full editor coverage**: the six themes available in 1.9.0 expose 649 attributes, including the 18 attributes introduced by the 2026.3 base schemes.
+- **True global parity**: all six 1.9.0 schemes share the same attribute order and `baseAttributes`; all six 1.9.0 themes share the same 638 flattened UI keys and 27 icon keys.
 - **OneNord fixes**: 63 missing `baseAttributes`, 19 missing `ColorPalette` icon keys, and canonical attribute order.
 - **UI accessibility**: contrast validation now covers UI foreground/background pairs, including hover, selected, and tooltip states.
 - **Release hardening**: dry-run publishing, concurrency control, GitHub Releases, Dependabot, and the contrast-report fix.
 - **Compatibility matrix**: CI builds and verifies against IntelliJ 2023.3, 2024.3, 2025.3, and 2026.3.
+
+---
+
+## Development preview: 2.0.0
+
+- **Nord Recharged OLED**: dark-only, pure black editor, near-black chrome, and the Nord accent palette.
+- **Gradle 9 + IntelliJ Platform Gradle Plugin 2.x**: the build, verifier, and `runIde` workflow are migrated to the current platform tooling.
+- **QA**: editor, terminal, diff, Git log, Settings, and welcome screen are covered in [`docs/oled/QA.md`](docs/oled/QA.md). 2026.3 visual QA, debugger, file-color, and notification checks remain in the 2.0.0 QA backlog.
 
 ---
 
@@ -119,9 +127,21 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 - Excellent contrast on light backgrounds.
 - Official OneNord Light palette.
 
+### Nord Recharged OLED
+
+> Pure black OLED variant of the Nord family.
+
+**Perfect for:** OLED displays, dark rooms, and users who want maximum contrast.
+
+- Editor background `#000000`; panels `#0A0A0A` and elevated surfaces `#141414`.
+- Borders `#2A2A2A` and selection `#1E2A38` keep the UI readable on pure black.
+- Nord syntax accents and the full 649-attribute contract.
+- Dark-only; there is no light counterpart.
+- Available from the 2.0.0 development line.
+
 ---
 
-## Six themes at a glance
+## Seven themes at a glance
 
 | Theme | Variant | Background | Keywords | Best for |
 |---|---|---|---|---|
@@ -131,6 +151,7 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 | **Nordic Recharged Light** | Light | `#ECEFF4` | Orange `#AE5036` | Nordic look in daylight |
 | **OneNord Dark Recharged** | Dark | `#2E3440` | Purple `#C09AB8` | One Dark users |
 | **OneNord Light Recharged** | Light | `#ECEFF4` | Purple `#8559A6` | One Light users |
+| **Nord Recharged OLED** | Dark (OLED) | `#000000` | Blue `#81A1C1` | OLED displays |
 
 ---
 
@@ -218,6 +239,16 @@ Nord Recharged brings you six complete themes covering both sides of the spectru
 - `name`, instance fields → **Red** `#BF3A47`
 - `value`, parameters → **Orange** `#AE5036`
 - `// comments` → **Muted gray** `#4A5A6D`
+
+### Nord Recharged OLED
+
+![Nord Recharged OLED](docs/oled/qa/editor.png)
+
+**Color highlights:**
+
+- Pure black editor with near-black panels and tabs.
+- Nord blue keywords, teal types, cyan functions, and green strings.
+- Dark-only OLED variant with a `#1E2A38` selection.
 
 ---
 
@@ -308,6 +339,9 @@ Each theme is made of two parts, and both should be active for the full experien
 | **Best For**   | Nord purists          | Nordic Neovim users          | One Dark users         |
 | **Feeling**    | Calm, focused         | Warm, modern                 | Vibrant, expressive    |
 
+**Nord Recharged OLED** uses the Nord family syntax on a pure black editor. It is
+dark-only and does not have a light counterpart.
+
 ---
 
 ## Color Palette
@@ -337,6 +371,21 @@ Each theme is made of two parts, and both should be active for the full experien
 | Annotations | Orange          | `#AE5036` | ![](https://placehold.co/20x20/AE5036/AE5036/png) |
 | Comments    | Muted gray      | `#5E626C` | ![](https://placehold.co/20x20/5E626C/5E626C/png) |
 | Operators   | Neutral gray    | `#7A8799` | ![](https://placehold.co/20x20/7A8799/7A8799/png) |
+
+### Nord OLED Theme
+
+| Element | Color | Hex |
+| --- | --- | --- |
+| Editor background | Pure black | `#000000` |
+| Panels | Near black | `#0A0A0A` |
+| Elevated surface | Dark gray | `#141414` |
+| Border | Graphite | `#2A2A2A` |
+| Selection | Deep blue | `#1E2A38` |
+| Keywords | Blue | `#81A1C1` |
+| Types | Teal | `#8FBCBB` |
+| Functions | Cyan | `#88C0D0` |
+| Strings | Green | `#A3BE8C` |
+| Comments | Muted gray | `#7A8799` |
 
 ### OneNord Dark Theme
 
@@ -371,7 +420,7 @@ are documented in [`docs/ACCESSIBILITY.md`](docs/ACCESSIBILITY.md).
 
 ## Compatibility
 
-- **IntelliJ IDEA:** 2023.3+ (Ultimate & Community).
+- **IntelliJ IDEA:** 2023.3+ (Community through 2024.3; Ultimate from 2025.3).
 - **Build range:** 233 - 263.*.
 - **Other JetBrains IDEs:** PyCharm, WebStorm, PhpStorm, and more.
 - **Java version:** 17+ (only needed for building from source).
@@ -431,10 +480,12 @@ NordRecharged/
 ├── resources/
 │   ├── META-INF/
 │   │   ├── plugin.xml          # Plugin configuration
-│   │   └── pluginIcon.svg      # Plugin icon
+│   │   ├── pluginIcon.svg      # Plugin icon
+│   │   └── pluginIcon_dark.svg # Dark UI plugin icon
 │   ├── theme/                  # UI themes (.theme.json)
 │   │   ├── nord-recharged-dark.theme.json
 │   │   ├── nord-recharged-light.theme.json
+│   │   ├── nord-recharged-oled.theme.json
 │   │   ├── nordic-recharged-dark.theme.json
 │   │   ├── nordic-recharged-light.theme.json
 │   │   ├── onenord-dark-recharged.theme.json
@@ -442,6 +493,7 @@ NordRecharged/
 │   └── colors/                 # Editor schemes (.xml)
 │       ├── nord-recharged-dark.xml
 │       ├── nord-recharged-light.xml
+│       ├── nord-recharged-oled.xml
 │       ├── nordic-recharged-dark.xml
 │       ├── nordic-recharged-light.xml
 │       ├── onenord-dark-recharged.xml
@@ -454,6 +506,7 @@ NordRecharged/
 │   ├── demo/                  # Demo project for screenshots and QA
 │   ├── gallery/               # Markdown, JSON, YAML, terminal, search, diff
 │   ├── marketplace/           # Banner and 128px icon
+│   ├── oled/                  # OLED preview, QA report, and screenshots
 │   ├── THEME_QA.md            # Visual QA checklist
 │   ├── THEME_ARCHITECTURE.md  # Theme and palette architecture
 │   └── ACCESSIBILITY.md       # Contrast policy and exceptions

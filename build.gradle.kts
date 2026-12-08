@@ -1,15 +1,24 @@
 plugins {
     id("java")
-    id("org.jetbrains.intellij") version "1.17.4"
+    id("org.jetbrains.intellij.platform") version "2.20.1"
 }
 
 group = "com.nordrecharged"
 version = "1.9.0"
 
 val platformVersion = providers.gradleProperty("platformVersion").orElse("2023.3")
+val platformType = providers.gradleProperty("platformType").orElse(
+    platformVersion.map { version ->
+        // IntelliJ IDEA Community is no longer published from 2025.3 onward.
+        if (version.startsWith("2023.") || version.startsWith("2024.")) "IC" else "IU"
+    }
+)
 
 repositories {
     mavenCentral()
+    intellijPlatform {
+        defaultRepositories()
+    }
 }
 
 sourceSets {
@@ -20,31 +29,42 @@ sourceSets {
     }
 }
 
-intellij {
-    version.set(platformVersion)
-    type.set("IC")
-    plugins.set(listOf())
+dependencies {
+    intellijPlatform {
+        create(platformType, platformVersion)
+    }
 }
 
-tasks {
-    signPlugin {
-        certificateChain.set(providers.environmentVariable("CERTIFICATE_CHAIN"))
-        privateKey.set(providers.environmentVariable("PRIVATE_KEY"))
-        password.set(providers.environmentVariable("PRIVATE_KEY_PASSWORD"))
+intellijPlatform {
+    buildSearchableOptions = false
+    instrumentCode = true
+
+    pluginConfiguration {
+        ideaVersion {
+            sinceBuild = "233"
+            untilBuild = "263.*"
+        }
     }
 
-    publishPlugin {
-        token.set(providers.environmentVariable("PUBLISH_TOKEN"))
+    signing {
+        certificateChain = providers.environmentVariable("CERTIFICATE_CHAIN")
+        privateKey = providers.environmentVariable("PRIVATE_KEY")
+        password = providers.environmentVariable("PRIVATE_KEY_PASSWORD")
     }
 
-    patchPluginXml {
-        sinceBuild.set("233")
-        untilBuild.set("263.*")
+    publishing {
+        token = providers.environmentVariable("PUBLISH_TOKEN")
     }
 
-    buildSearchableOptions {
-        enabled = false
+    pluginVerification {
+        ides {
+            current()
+        }
     }
+}
+
+tasks.named("build") {
+    dependsOn(tasks.named("buildPlugin"))
 }
 
 java {
