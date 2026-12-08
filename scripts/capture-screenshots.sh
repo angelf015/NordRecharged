@@ -1,6 +1,14 @@
 #!/bin/zsh
-# Capture the six theme screenshots on macOS.
+# Capture theme screenshots on macOS.
 # Requires: macOS, Xcode command line tools, a logged-in GUI session, and JDK 17.
+#
+# Usage:
+#   ./scripts/capture-screenshots.sh          # all themes
+#   ./scripts/capture-screenshots.sh oled     # OLED only
+#
+# Optional environment:
+#   OUT_DIR=/tmp/oled-qa
+#   PLATFORM_VERSION=2026.3
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -25,14 +33,16 @@ export JAVA_HOME
 PROJECT="$ROOT/build/screenshot-project"
 SANDBOX="$ROOT/build/idea-sandbox"
 OPTIONS="$SANDBOX/config/options"
-OUT_DIR="$ROOT/docs"
+OUT_DIR="${OUT_DIR:-$ROOT/docs}"
+PLATFORM_VERSION="${PLATFORM_VERSION:-2023.3}"
+TARGET="${1:-all}"
 WINDOW_WIDTH=1400
 WINDOW_HEIGHT=1000
 TARGET_WIDTH=1170
 TARGET_HEIGHT=669
 
-echo "Preparing project and sandbox..."
-./gradlew build --console=plain >/dev/null
+echo "Preparing project and sandbox (IntelliJ $PLATFORM_VERSION)..."
+./gradlew build -PplatformVersion="$PLATFORM_VERSION" --console=plain >/dev/null
 rm -rf "$PROJECT"
 mkdir -p "$PROJECT/src/demo" "$PROJECT/.idea" "$OUT_DIR"
 cp docs/demo/src/demo/Demo.java docs/demo/src/demo/Demo.kt "$PROJECT/src/demo/"
@@ -90,6 +100,10 @@ cat > "$OPTIONS/editor.xml" <<'XML'
   </component>
 </application>
 XML
+MODULE_ROOTS=""
+while IFS= read -r module; do
+  MODULE_ROOTS+="            <root url=\"jrt://${JAVA_HOME}!/${module}\" type=\"simple\" />"$'\n'
+done < <("$JAVA_HOME/bin/java" --list-modules | cut -d@ -f1)
 cat > "$OPTIONS/jdk.table.xml" <<XML
 <application>
   <component name="ProjectJdkTable">
@@ -98,6 +112,21 @@ cat > "$OPTIONS/jdk.table.xml" <<XML
       <type value="JavaSDK" />
       <version value="17" />
       <homePath value="$JAVA_HOME" />
+      <roots>
+        <annotationsPath>
+          <root type="composite">
+            <root url="jar://\$APPLICATION_HOME_DIR\$/plugins/java/lib/resources/jdkAnnotations.jar!/" type="simple" />
+          </root>
+        </annotationsPath>
+        <classPath>
+          <root type="composite">
+${MODULE_ROOTS}          </root>
+        </classPath>
+        <sourcePath>
+          <root type="composite">
+${MODULE_ROOTS}          </root>
+        </sourcePath>
+      </roots>
     </jdk>
   </component>
 </application>
@@ -172,7 +201,7 @@ XML
 </application>
 XML
 
-  (./gradlew runIde --args="$PROJECT" --console=plain > /tmp/nord-runide.log 2>&1 & echo $! > /tmp/nord-runide.pid)
+  (./gradlew runIde -PplatformVersion="$PLATFORM_VERSION" --args="$PROJECT" --console=plain > /tmp/nord-runide.log 2>&1 & echo $! > /tmp/nord-runide.pid)
   wait_for_window || { echo "IDE window did not appear for $scheme" >&2; exit 1; }
   sleep 5
   open_demo
@@ -183,15 +212,20 @@ XML
   sleep 2
   screencapture -x -R "0,28,$WINDOW_WIDTH,800" /tmp/theme-shot.png
   sips -z "$TARGET_HEIGHT" "$TARGET_WIDTH" /tmp/theme-shot.png --out "$OUT_DIR/$slug.png" >/dev/null
-  echo "  -> docs/$slug.png"
+  echo "  -> $OUT_DIR/$slug.png"
 }
 
-capture_theme "com.nordrecharged.dark" "Nord Recharged Dark" "nord-recharged-dark"
-capture_theme "com.nordrecharged.light" "Nord Recharged Light" "nord-recharged-light"
-capture_theme "com.nordrecharged.nordic.dark" "Nordic Recharged Dark" "nordic-recharged-dark"
-capture_theme "com.nordrecharged.nordic.light" "Nordic Recharged Light" "nordic-recharged-light"
-capture_theme "com.nordrecharged.onenord.dark" "OneNord Dark Recharged" "onenord-dark-recharged"
-capture_theme "com.nordrecharged.onenord.light" "OneNord Light Recharged" "onenord-light-recharged"
+if [[ "$TARGET" == "all" || "$TARGET" == "oled" ]]; then
+  capture_theme "com.nordrecharged.oled" "Nord Recharged OLED" "nord-recharged-oled"
+fi
+if [[ "$TARGET" == "all" ]]; then
+  capture_theme "com.nordrecharged.dark" "Nord Recharged Dark" "nord-recharged-dark"
+  capture_theme "com.nordrecharged.light" "Nord Recharged Light" "nord-recharged-light"
+  capture_theme "com.nordrecharged.nordic.dark" "Nordic Recharged Dark" "nordic-recharged-dark"
+  capture_theme "com.nordrecharged.nordic.light" "Nordic Recharged Light" "nordic-recharged-light"
+  capture_theme "com.nordrecharged.onenord.dark" "OneNord Dark Recharged" "onenord-dark-recharged"
+  capture_theme "com.nordrecharged.onenord.light" "OneNord Light Recharged" "onenord-light-recharged"
+fi
 
 stop_ide
-echo "All screenshots captured in docs/."
+echo "Screenshots captured in $OUT_DIR."

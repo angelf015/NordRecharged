@@ -1,11 +1,12 @@
 # Nord Recharged OLED — spike
 
-**Status:** prototype on branch `spike/nord-oled`. Not merged, not released.
+**Status:** prototype on branch `spike/nord-oled`, targeted for **2.0.0**.
+Not merged, not released.
 
 ![Nord Recharged OLED preview](oled/oled-preview.svg)
 
 The preview is a mockup of the palette and editor chrome, not a screenshot from
-the IDE.
+the IDE. The real IDE QA evidence is in [`oled/QA.md`](oled/QA.md).
 
 ## What this spike proves
 
@@ -40,7 +41,10 @@ outputs were preserved at readable values.
 - `resources/theme/nord-recharged-oled.theme.json`
 - `resources/META-INF/plugin.xml` and `META-INF/plugin.xml` — seventh provider
 - `scripts/validate_themes.py` — solo-theme support and expected count 7
-- `docs/oled/oled-preview.svg` and this document
+- `scripts/capture-screenshots.sh` — OLED-only capture, platform selection, and
+  a valid sandbox `jdk.table.xml`
+- `docs/oled/oled-preview.svg`, `docs/oled/QA.md`, and the QA screenshots
+- This document
 
 The six existing themes are unchanged.
 
@@ -77,13 +81,23 @@ SHA-256: 2c6f9b24913ef498046bfd082d12378ec7c8e88baa484be8093b1d78ddcd9caf
 
 The artifact keeps the 1.9.0 version because this is a spike, not a release.
 
-## Before committing this to 2.0
+## Real IDE QA
 
-- Capture real screenshots in IntelliJ on macOS, Windows, and Linux.
-- QA terminal, console, diff, debugger, VCS log, and recent-project gradients.
-- Review file colors and disabled states on pure black.
-- Decide whether OLED belongs in the main plugin or a separate plugin.
-- Choose the version boundary: **1.10.0** (minor feature) or **2.0.0**
-  (product milestone paired with the Gradle 2.x migration).
+The visual pass on IntelliJ IDEA 2023.3 covers the editor, terminal ANSI colors,
+diff viewer, Git log, Settings, and the welcome screen. See
+[`oled/QA.md`](oled/QA.md) for the evidence and findings.
+
+IntelliJ 2026.3 passes `verifyPlugin`, but `runIde` with IntelliJ Platform
+Gradle Plugin 1.17.3 fails with `Index: 1, Size: 1`; the 2026.3 visual pass is
+therefore part of the 2.0.0 migration work.
+
+## Path to 2.0.0
+
+- Migrate to IntelliJ Platform Gradle Plugin 2.x and re-run the visual QA on
+  2026.3.
+- Complete debugger, file-color, and notification QA.
+- Capture Windows and Linux screenshots.
+- Review disabled states and file colors on pure black.
+- Decide whether OLED ships in the main plugin or a separate plugin.
 - Update README, README.es, CHANGELOG, plugin description, and Marketplace
-  screenshots only when the theme is approved for release.
+  assets when the 2.0.0 release is prepared.
