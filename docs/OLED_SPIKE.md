@@ -87,14 +87,16 @@ The visual pass on IntelliJ IDEA 2023.3 covers the editor, terminal ANSI colors,
 diff viewer, Git log, Settings, and the welcome screen. See
 [`oled/QA.md`](oled/QA.md) for the evidence and findings.
 
-IntelliJ 2026.3 passes `verifyPlugin`, but `runIde` with IntelliJ Platform
-Gradle Plugin 1.17.3 fails with `Index: 1, Size: 1`; the 2026.3 visual pass is
-therefore part of the 2.0.0 migration work.
+The 2.x migration resolved the previous `runIde` blocker. IntelliJ IDEA
+Ultimate 2026.3 now launches with the plugin, and Settings confirms both the
+OLED theme and editor scheme. AI/help, new notification surfaces, and
+recent-project gradients still need a focused 2026.3 pass.
 
 ## Path to 2.0.0
 
 - Gradle 9.9.3 + IntelliJ Platform Gradle Plugin 2.20.1 migration: done.
-- Run the visual QA on IntelliJ IDEA Ultimate 2026.3 with the migrated build.
+- 2026.3 editor and Settings visual QA: done.
+- Complete 2026.3 AI/help, notifications, and recent-project gradients.
 - Complete debugger, file-color, and notification QA.
 - Capture Windows and Linux screenshots.
 - Review disabled states and file colors on pure black.

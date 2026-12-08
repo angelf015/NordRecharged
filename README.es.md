@@ -49,7 +49,7 @@
 
 - **Nord Recharged OLED**: variante dark-only con editor negro puro, paneles near-black y acentos Nord.
 - **Gradle 9 + IntelliJ Platform Gradle Plugin 2.x**: build, verifier y `runIde` migrados al tooling actual.
-- **QA**: editor, terminal, diff, Git log, Settings y welcome screen documentados en [`docs/oled/QA.md`](docs/oled/QA.md).
+- **QA**: editor, terminal, diff, Git log, Settings y welcome screen documentados en [`docs/oled/QA.md`](docs/oled/QA.md); el editor y Settings de 2026.3 también están verificados. Quedan AI/help, notificaciones, gradientes de recent projects, debugger y file colors.
 
 ## Instalación
 
