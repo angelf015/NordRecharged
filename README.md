@@ -8,7 +8,7 @@
 
 ![Nord Recharged](docs/marketplace/banner.png)
 
-[![Version](https://img.shields.io/badge/version-1.9.0-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
+[![Version](https://img.shields.io/badge/version-2.0.0-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
 [![Marketplace Downloads](https://img.shields.io/jetbrains/plugin/d/33028-88C0D0.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![Rating](https://img.shields.io/jetbrains/plugin/r/rating/33028-81A1C1.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![IntelliJ](https://img.shields.io/badge/IntelliJ-2023.3+-81A1C1.svg?style=flat-square)](https://www.jetbrains.com/idea/)
@@ -38,23 +38,13 @@ Nord Recharged brings you seven complete themes covering both sides of the spect
 
 ---
 
-## What's new in 1.9.0
+## What's new in 2.0.0
 
-- **UI coverage 2.0**: 214 new UI color keys across recent-project cards, notifications, Got It tooltips, tooltips, badges, AI/help surfaces, VCS, editor chrome, tabs, status bar, debugger, parameter info, validation tooltips, and speed search.
-- **Full editor coverage**: the six themes available in 1.9.0 expose 649 attributes, including the 18 attributes introduced by the 2026.3 base schemes.
-- **True global parity**: all six 1.9.0 schemes share the same attribute order and `baseAttributes`; all six 1.9.0 themes share the same 638 flattened UI keys and 27 icon keys.
-- **OneNord fixes**: 63 missing `baseAttributes`, 19 missing `ColorPalette` icon keys, and canonical attribute order.
-- **UI accessibility**: contrast validation now covers UI foreground/background pairs, including hover, selected, and tooltip states.
-- **Release hardening**: dry-run publishing, concurrency control, GitHub Releases, Dependabot, and the contrast-report fix.
-- **Compatibility matrix**: CI builds and verifies against IntelliJ 2023.3, 2024.3, 2025.3, and 2026.3.
-
----
-
-## Development preview: 2.0.0
-
-- **Nord Recharged OLED**: dark-only, pure black editor, near-black chrome, and the Nord accent palette.
-- **Gradle 9 + IntelliJ Platform Gradle Plugin 2.x**: the build, verifier, and `runIde` workflow are migrated to the current platform tooling.
-- **QA**: editor, terminal, diff, Git log, Settings, and welcome screen are covered in [`docs/oled/QA.md`](docs/oled/QA.md); the 2026.3 editor, Settings, AI onboarding, Notifications, Home, and Debug console are also verified. AI chat after sign-in, recent-project gradients, breakpoint variables, dedicated file-color scopes, and Windows/Linux remain in the 2.0.0 QA backlog.
+- **Nord Recharged OLED**: a seventh, dark-only theme with a pure black editor, near-black chrome, and the Nord accent palette.
+- **Seven complete themes**: all themes share 649 editor attributes, 638 flattened UI keys, and 27 icon keys.
+- **2026.3 New UI QA**: editor, Settings, AI onboarding, Notifications, Home, and Debug console verified on IntelliJ IDEA Ultimate 2026.3.
+- **Build modernization**: Gradle 9.9.3 and IntelliJ Platform Gradle Plugin 2.20.1, with Community targets for 2023.3/2024.3 and Ultimate targets for 2025.3/2026.3.
+- **Compatibility**: builds and verifies against IntelliJ 2023.3, 2024.3, 2025.3, and 2026.3.
 
 ---
 
@@ -294,7 +284,7 @@ cd NordRecharged
 ./gradlew buildPlugin
 
 # The plugin will be in:
-# build/distributions/NordRecharged-1.9.0.zip
+# build/distributions/NordRecharged-2.0.0.zip
 ```
 
 Then follow steps 2-6 from Method 1.
