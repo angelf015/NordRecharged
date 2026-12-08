@@ -5,6 +5,38 @@ All notable changes to the Nord Recharged theme plugin will be documented in thi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-12-08
+
+### Added
+- **Nord Recharged OLED**: a seventh, dark-only theme with a pure black editor,
+  near-black chrome, and the Nord accent palette.
+- **2026.3 New UI QA**: editor, Settings, AI onboarding, Notifications, Home,
+  and Debug console verified on IntelliJ IDEA Ultimate 2026.3.
+- **Seven-theme contract**: all themes share 649 editor attributes, 638 flattened
+  UI keys, and 27 icon keys.
+
+### Changed
+- **Build tooling**: migrated to Gradle 9.9.3 and IntelliJ Platform Gradle Plugin
+  2.20.1.
+- **Target products**: 2023.3/2024.3 use IntelliJ IDEA Community; 2025.3/2026.3
+  use IntelliJ IDEA Ultimate because Community is no longer published from 2025.3.
+- **Documentation**: README, README.es, architecture, QA checklist, and OLED QA
+  report updated for seven themes and the migrated build.
+
+### Fixed
+- **QA capture tooling**: the macOS screenshot script uses the 2.x
+  `config_runIde` sandbox, generates a valid JDK table, and configures the demo
+  module output path for Java debugging.
+
+### Technical
+- 649 editor attributes per scheme; 638 flattened UI keys and 27 icon keys,
+  identical across all seven themes.
+- 434 UI contrast pairs checked by `scripts/validate_themes.py`.
+- CI matrix: Community 2023.3/2024.3 and Ultimate 2025.3/2026.3.
+- QA evidence: `docs/oled/QA.md` and `docs/oled/qa/`.
+
+---
+
 ## [1.9.0] - 2026-12-07
 
 ### Added
@@ -322,6 +354,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - OneNord color palette: Ryan Mehri (@rmehri01)
 - Inspired by Nord JetBrains and OneNord JetBrains themes
 
+[2.0.0]: https://github.com/angelf015/NordRecharged/releases/tag/v2.0.0
 [1.9.0]: https://github.com/angelf015/NordRecharged/releases/tag/v1.9.0
 [1.8.1]: https://github.com/angelf015/NordRecharged/releases/tag/v1.8.1
 [1.8.0]: https://github.com/angelf015/NordRecharged/releases/tag/v1.8.0
