@@ -77,20 +77,21 @@
     <!-- Short summary of new features and bugfixes in the latest plugin version.
          Displayed on the Plugin Page and IDE Plugin Manager. Simple HTML elements can be included between <![CDATA[  ]]> tags. -->
     <change-notes><![CDATA[
-        <h3>Version 2.0.1 (2026-12-10)</h3>
+        <h3>Version 2.1.0 (2026-12-10)</h3>
 
         <h4>Fixed</h4>
         <ul>
-            <li><strong>Nord OLED scrollbars</strong>: visible thumb (#4A4A4A) and hover (#606060) instead of near-black #141414.</li>
-            <li><strong>Git log hover</strong>: Nord OLED now uses its own hover surface instead of the leftover dark-theme #3B4252.</li>
-            <li><strong>File color contrast</strong>: Nord/OLED green and the dark Nordic/OneNord yellow now meet 4.5:1 with theme text.</li>
-            <li><strong>Duplicate UI keys</strong>: removed six duplicate nested/dotted paths (seven flattened entries); the validator now rejects duplicates.</li>
+            <li><strong>Nord Light borders</strong>: restored border colors; 58 dependent UI keys no longer blend into the background.</li>
+            <li><strong>Contrast pass</strong>: links meet 4.5:1; Nord Light debugger/live-template/merge text and OneNord Dark ComboBox/debugger text are readable.</li>
+            <li><strong>Selection contrast</strong>: Nord Dark tree and Nord Light ComboBox/tree now meet 4.5:1.</li>
         </ul>
 
         <h4>Changed</h4>
         <ul>
-            <li><strong>Coverage markers</strong>: all three now meet 3:1 on the OLED editor.</li>
-            <li><strong>Theme contract</strong>: 649 editor attributes, 631 flattened UI paths, 27 icon keys, and 476 UI contrast pairs.</li>
+            <li><strong>Scrollbars</strong>: all seven themes now have visible thumbs and hover states.</li>
+            <li><strong>Coverage and code fences</strong>: line coverage markers and Markdown code fences meet 3:1 in every theme.</li>
+            <li><strong>Inactive selection</strong>: visible in Nord, Nordic, and OLED.</li>
+            <li><strong>Validation</strong>: 672 UI contrast pairs, plus selection, border, scrollbar, coverage, and code-fence checks.</li>
         </ul>
 
         <p><a href="https://github.com/angelf015/NordRecharged/blob/main/CHANGELOG.md">Full Changelog on GitHub</a></p>

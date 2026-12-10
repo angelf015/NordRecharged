@@ -3,7 +3,7 @@
 - **Date:** 2026-12-08
 - **Branches:** `spike/nord-oled` (2023.3), `qa/oled-2026.3` (2026.3)
 - **Theme:** Nord Recharged OLED
-- **Target:** 2.0.0 QA pass; 2.0.1 follow-up
+- **Target:** 2.0.0 QA pass; 2.0.1 and 2.1.0 follow-ups
 - **IDEs:** IntelliJ IDEA Community 2023.3 (IC-233.11799.241) and IntelliJ IDEA Ultimate 2026.3 (IU-263.7307.200, New UI)
 - **OS:** macOS, Apple Silicon, 4K display
 - **Plugin:** seven-theme build, Gradle 9.9.3 + IntelliJ Platform Gradle Plugin 2.20.1
@@ -90,8 +90,8 @@
 649 editor attributes per scheme
 631 flattened UI paths
 27 icon keys
-476 UI contrast pairs
-Release version: 2.0.1
+672 UI contrast pairs
+Release version: 2.1.0
 All theme checks passed.
 ```
 
@@ -130,6 +130,16 @@ Build and verifier:
   file colors are now checked at 4.5:1 in every theme.
 - The UI contrast suite now covers 476 pairs.
 
+## 2.1.0 follow-up
+
+- Cross-theme contrast pass: restored Nord Light borders, raised link and
+  selection contrast, and fixed OneNord Dark ComboBox and debugger text.
+- Scrollbars, line coverage markers, and Markdown code fences now meet their
+  targets in all seven themes.
+- Inactive editor selection is visible in Nord, Nordic, and OLED.
+- The validator now checks 672 UI pairs, plus selection, border, scrollbar,
+  coverage, and code-fence roles.
+
 ## Findings and limitations
 
 1. **2026.3 surfaces are largely verified.** The migrated 2.x `runIde` task
@@ -157,7 +167,8 @@ Build and verifier:
 
 ## Decision
 
-OLED shipped in **2.0.0**, not 1.10.0; **2.0.1** adds the polish above.
+OLED shipped in **2.0.0**, not 1.10.0; **2.0.1** adds the OLED polish and
+**2.1.0** extends the contrast pass to all themes.
 Non-blocking QA still open:
 
 - Decide whether to implement `ProjectGradients` for recent-project gradients.
