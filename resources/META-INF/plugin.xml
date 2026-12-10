@@ -2,7 +2,7 @@
 <idea-plugin>
     <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
     <id>com.nordrecharged.themes</id>
-    <version>2.0.0</version>
+    <version>2.0.1</version>
 
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
@@ -77,25 +77,20 @@
     <!-- Short summary of new features and bugfixes in the latest plugin version.
          Displayed on the Plugin Page and IDE Plugin Manager. Simple HTML elements can be included between <![CDATA[  ]]> tags. -->
     <change-notes><![CDATA[
-        <h3>Version 2.0.0 (2026-12-08)</h3>
+        <h3>Version 2.0.1 (2026-12-10)</h3>
 
-        <h4>Added</h4>
+        <h4>Fixed</h4>
         <ul>
-            <li><strong>Nord Recharged OLED</strong>: a seventh, dark-only theme with a pure black editor, near-black chrome, and Nord accents.</li>
-            <li><strong>Seven-theme set</strong>: all themes now share 649 editor attributes, 638 UI keys, and 27 icon keys.</li>
-            <li><strong>2026.3 New UI QA</strong>: editor, Settings, AI onboarding, Notifications, Home, and Debug console verified.</li>
+            <li><strong>Nord OLED scrollbars</strong>: visible thumb (#4A4A4A) and hover (#606060) instead of near-black #141414.</li>
+            <li><strong>Git log hover</strong>: Nord OLED now uses its own hover surface instead of the leftover dark-theme #3B4252.</li>
+            <li><strong>File color contrast</strong>: Nord/OLED green and the dark Nordic/OneNord yellow now meet 4.5:1 with theme text.</li>
+            <li><strong>Duplicate UI keys</strong>: removed seven nested/dotted aliases; the validator now rejects duplicates.</li>
         </ul>
 
         <h4>Changed</h4>
         <ul>
-            <li><strong>Build modernization</strong>: Gradle 9.9.3 and IntelliJ Platform Gradle Plugin 2.20.1.</li>
-            <li><strong>Target products</strong>: Community 2023.3/2024.3 and Ultimate 2025.3/2026.3.</li>
-            <li><strong>Documentation</strong>: README, README.es, architecture, and QA guides updated for seven themes.</li>
-        </ul>
-
-        <h4>Fixed</h4>
-        <ul>
-            <li><strong>QA tooling</strong>: the macOS capture script uses the 2.x sandbox, a valid JDK table, and a demo module output path.</li>
+            <li><strong>Coverage markers</strong>: all three now meet 3:1 on the OLED editor.</li>
+            <li><strong>Theme contract</strong>: 649 editor attributes, 631 unique flattened UI keys, 27 icon keys, and 476 UI contrast pairs.</li>
         </ul>
 
         <p><a href="https://github.com/angelf015/NordRecharged/blob/main/CHANGELOG.md">Full Changelog on GitHub</a></p>
