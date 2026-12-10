@@ -32,7 +32,7 @@ Omit `--commit`/`--tag` to only update files. `--tag` requires `--commit`.
 ./gradlew clean buildPlugin verifyPlugin
 ```
 
-The plugin distribution is generated at `build/distributions/NordRecharged-2.0.1.zip`.
+The plugin distribution is generated at `build/distributions/NordRecharged-2.1.0.zip`.
 
 ## 2. Sign the plugin
 
