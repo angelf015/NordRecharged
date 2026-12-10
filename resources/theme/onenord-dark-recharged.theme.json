@@ -303,7 +303,7 @@
         "borderColor": "borderPrimary"
       },
       "SectionHeader": {
-        "background": "#3b4252"
+        "background": "bgSecondary"
       },
       "Tab": {
         "selectedBackground": "bgSelected",
@@ -406,7 +406,7 @@
         "selectionBackground": "bgSelected",
         "selectionInactiveBackground": "bgTertiary",
         "actions": {
-          "background": "#3b4252"
+          "background": "bgPrimary"
         }
       },
       "background": "bgPrimary"
@@ -534,7 +534,7 @@
       "inactiveBackground": "backgroundColor"
     },
     "Panel": {
-      "background": "backgroundColor"
+      "background": "panelColor"
     },
     "Badge.blueBackground": "accentPrimary",
     "Badge.blueForeground": "#000000",
