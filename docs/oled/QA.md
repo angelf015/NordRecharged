@@ -3,7 +3,7 @@
 - **Date:** 2026-12-08
 - **Branches:** `spike/nord-oled` (2023.3), `qa/oled-2026.3` (2026.3)
 - **Theme:** Nord Recharged OLED
-- **Target:** 2.0.0
+- **Target:** 2.0.0 QA pass; 2.0.1 follow-up
 - **IDEs:** IntelliJ IDEA Community 2023.3 (IC-233.11799.241) and IntelliJ IDEA Ultimate 2026.3 (IU-263.7307.200, New UI)
 - **OS:** macOS, Apple Silicon, 4K display
 - **Plugin:** seven-theme build, Gradle 9.9.3 + IntelliJ Platform Gradle Plugin 2.20.1
@@ -88,10 +88,10 @@
 ```text
 7 themes
 649 editor attributes per scheme
-638 flattened UI keys
+631 flattened UI paths
 27 icon keys
-434 UI contrast pairs
-Release version: 1.9.0 (spike; not bumped)
+476 UI contrast pairs
+Release version: 2.0.1
 All theme checks passed.
 ```
 
@@ -100,12 +100,12 @@ OLED editor contrast:
 ```text
 Text attributes: 459
 Pass >= 4.5:1: 451
-Review 3.0-4.5:1: 5
-Low < 3.0:1: 3
+Review 3.0-4.5:1: 8
+Low < 3.0:1: 0
 ```
 
-The three low entries are line coverage markers, and the five review entries are
-decorative Markdown markers. They are intentional decorative exceptions.
+The three coverage markers now sit at 3.00–3.02:1, and the five remaining review
+entries are decorative Markdown markers. No OLED text attribute falls below 3:1.
 
 Build and verifier:
 
@@ -116,6 +116,19 @@ Build and verifier:
 ./gradlew verifyPlugin 2025.3          OK
 ./gradlew verifyPlugin 2026.3          OK
 ```
+
+## 2.0.1 follow-up
+
+- Removed six duplicate nested/dotted UI paths (seven flattened entries) and
+  added validation that rejects duplicates.
+- Raised the OLED scrollbar thumb to `#4A4A4A` (2.37:1) and hover to `#606060`
+  (3.34:1).
+- Unified the OLED Git log hover with `bgHover` instead of the leftover
+  `#3B4252`.
+- Raised the three OLED coverage markers to at least 3:1.
+- Fixed file-color contrast in Nord/OLED, Nordic dark, and OneNord dark; all six
+  file colors are now checked at 4.5:1 in every theme.
+- The UI contrast suite now covers 476 pairs.
 
 ## Findings and limitations
 
@@ -144,11 +157,11 @@ Build and verifier:
 
 ## Decision
 
-OLED will ship in **2.0.0**, not 1.10.0. Remaining 2.0.0 work:
+OLED shipped in **2.0.0**, not 1.10.0; **2.0.1** adds the polish above.
+Non-blocking QA still open:
 
 - Decide whether to implement `ProjectGradients` for recent-project gradients.
 - Complete breakpoint/variable and dedicated file-color scope QA.
 - Capture AI chat after Junie sign-in and notification hover/selection states.
 - Capture Windows/Linux screenshots.
-- Update CHANGELOG and Marketplace assets when the 2.0.0 release is prepared.
-  README, README.es, and architecture are already updated for seven themes.
+- Review Marketplace screenshots and assets for the patch release.

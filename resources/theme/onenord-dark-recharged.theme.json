@@ -79,7 +79,6 @@
       "hoverBackground": "bgHover",
       "selectedBackground": "bgSelected"
     },
-    "MainWindow.background": "backgroundColor",
     "MainWindow.Tab": {
       "background": "panelColor",
       "selectedBackground": "#3b4252",
@@ -185,7 +184,7 @@
       "Orange": "#5C4A3A",
       "Rose": "#533A44",
       "Violet": "#4F4457",
-      "Yellow": "#725A54"
+      "Yellow": "#6B544F"
     },
     "NavBar": {
       "borderColor": "borderTransparent"
@@ -296,11 +295,9 @@
     },
     "NotificationsToolwindow.Notification.hoverBackground": "hoverBackground",
     "NotificationsToolwindow.newNotification.background": "backgroundColor",
-    "Panel.background": "backgroundColor",
     "Plugins": {
       "background": "backgroundColor",
       "hoverBackground": "#3b4252",
-      "SectionHeader.background": "#3b4252",
       "SearchField": {
         "background": "selectionBackground",
         "borderColor": "borderPrimary"
@@ -370,10 +367,6 @@
       "hoverInactiveBackground": "bgHover"
     },
     "VersionControl": {
-      "Log.Commit": {
-        "currentBranchBackground": "panelColor",
-        "hoveredBackground": "#353b49"
-      },
       "FileHistory": {
         "Commit": {
           "selectedBranchBackground": "#81A1C1"
@@ -409,7 +402,6 @@
       "SidePanel.background": "panelColor",
       "Details.background": "backgroundColor",
       "Projects": {
-        "actions.background": "#3b4252",
         "background": "bgPrimary",
         "selectionBackground": "bgSelected",
         "selectionInactiveBackground": "bgTertiary",

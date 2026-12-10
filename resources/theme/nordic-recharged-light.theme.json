@@ -448,18 +448,14 @@
       },
       "Log": {
         "Commit": {
-          "currentBranchBackground": "borderPrimary",
-          "hoveredBackground": "bgHover",
+          "currentBranchBackground": "bgPrimary",
+          "hoveredBackground": "#E1E9F3",
           "unmatchedForeground": "fgDisabled"
         }
       },
       "RefLabel": {
         "backgroundBase": "borderPrimary",
         "foreground": "fgBright"
-      },
-      "Log.Commit": {
-        "currentBranchBackground": "bgPrimary",
-        "hoveredBackground": "#E1E9F3"
       }
     },
     "DiffView": {
@@ -487,15 +483,14 @@
         "borderColor": "borderPrimary"
       },
       "SectionHeader": {
-        "background": "bgSecondary"
+        "background": "bgTertiary"
       },
       "Tab": {
         "selectedBackground": "bgSelected",
         "selectedForeground": "fgBright",
         "hoverBackground": "bgHover"
       },
-      "hoverBackground": "bgTertiary",
-      "SectionHeader.background": "bgTertiary"
+      "hoverBackground": "bgTertiary"
     },
     "WelcomeScreen": {
       "background": "bgPrimary",
@@ -505,9 +500,8 @@
         "selectionBackground": "bgSelected",
         "selectionInactiveBackground": "bgTertiary",
         "actions": {
-          "background": "bgPrimary"
-        },
-        "actions.background": "bgTertiary"
+          "background": "bgTertiary"
+        }
       },
       "separatorColor": "#E1E9F3",
       "SidePanel.background": "bgPrimary",
@@ -551,7 +545,6 @@
       "hoverBackground": "bgHover",
       "separatorColor": "borderSecondary"
     },
-    "MainWindow.background": "bgPrimary",
     "NavBar": {
       "borderColor": "#00000000"
     },
@@ -562,7 +555,6 @@
     },
     "NotificationsToolwindow.Notification.hoverBackground": "bgHover",
     "NotificationsToolwindow.newNotification.background": "bgPrimary",
-    "Panel.background": "bgPrimary",
     "Popup": {
       "background": "bgPopup",
       "Header.activeBackground": "bgPopup",

@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "com.nordrecharged"
-version = "2.0.0"
+version = "2.0.1"
 
 val platformVersion = providers.gradleProperty("platformVersion").orElse("2023.3")
 val platformType = providers.gradleProperty("platformType").orElse(

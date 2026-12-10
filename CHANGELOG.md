@@ -5,6 +5,43 @@ All notable changes to the Nord Recharged theme plugin will be documented in thi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.1] - 2026-12-10
+
+### Fixed
+- **Nord OLED scrollbars**: the thumb moved from `#141414` (1.14:1 on black)
+  to `#4A4A4A` (2.37:1), with `#606060` on hover (3.34:1), so long files are
+  easier to navigate.
+- **Nord OLED Git log hover**: replaced the leftover dark-theme `#3B4252`
+  hover with the theme's `bgHover` (`#1A1A1A`).
+- **File color contrast**: adjusted Nord and OLED green, Nordic dark yellow,
+  and OneNord dark yellow file-color backgrounds to reach at least 4.5:1 with
+  their theme foreground. The validator now checks all six file colors in every
+  theme.
+- **Duplicate UI keys**: removed six duplicate nested/dotted paths (seven
+  flattened entries, because `VersionControl.Log.Commit` also contributed a
+  parent path) for `MainWindow.background`, `Panel.background`,
+  `Plugins.SectionHeader.background`,
+  `WelcomeScreen.Projects.actions.background`, and
+  `VersionControl.Log.Commit.*`. The effective values are unchanged; the
+  validator now rejects duplicate UI keys.
+
+### Changed
+- **Nord OLED coverage markers**: `LINE_NONE_COVERAGE`,
+  `LINE_FULL_COVERAGE`, and `LINE_PARTIAL_COVERAGE` now meet 3:1 on the pure
+  black editor instead of 2.10–2.59:1.
+- **Theme contract**: 649 editor attributes, 631 flattened UI paths, and
+  27 icon keys per theme. The previous 638 count included seven duplicate
+  flattened entries.
+- **Contrast coverage**: `scripts/validate_themes.py` now checks 476 UI
+  foreground/background pairs (previously 434).
+
+### Technical
+- UI key parity remains identical across all seven themes; no visual key was
+  removed.
+- The build stack and IntelliJ compatibility range are unchanged.
+
+---
+
 ## [2.0.0] - 2026-12-08
 
 ### Added
@@ -354,6 +391,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - OneNord color palette: Ryan Mehri (@rmehri01)
 - Inspired by Nord JetBrains and OneNord JetBrains themes
 
+[2.0.1]: https://github.com/angelf015/NordRecharged/releases/tag/v2.0.1
 [2.0.0]: https://github.com/angelf015/NordRecharged/releases/tag/v2.0.0
 [1.9.0]: https://github.com/angelf015/NordRecharged/releases/tag/v1.9.0
 [1.8.1]: https://github.com/angelf015/NordRecharged/releases/tag/v1.8.1

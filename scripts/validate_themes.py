@@ -112,6 +112,12 @@ UI_CONTRAST_PAIRS = [
     ("Debugger.Variables.collectingDataForeground", "*.background", "debugger collecting", 3.0),
     ("Debugger.Variables.evaluatingExpressionForeground", "*.background", "debugger evaluating", 3.0),
     ("SpeedSearch.foreground", "SpeedSearch.background", "speed search", 4.5),
+    ("*.foreground", "FileColor.Blue", "file color blue", 4.5),
+    ("*.foreground", "FileColor.Green", "file color green", 4.5),
+    ("*.foreground", "FileColor.Orange", "file color orange", 4.5),
+    ("*.foreground", "FileColor.Rose", "file color rose", 4.5),
+    ("*.foreground", "FileColor.Violet", "file color violet", 4.5),
+    ("*.foreground", "FileColor.Yellow", "file color yellow", 4.5),
 ]
 
 
@@ -237,6 +243,27 @@ def flatten_keys(obj, prefix="") -> set[str]:
     return keys
 
 
+def check_duplicate_ui_keys(path: Path, data: dict) -> None:
+    seen: dict[str, object] = {}
+
+    def walk(obj, prefix: str = "") -> None:
+        if not isinstance(obj, dict):
+            return
+        for key, value in obj.items():
+            key_path = f"{prefix}.{key}" if prefix else key
+            if isinstance(value, dict):
+                walk(value, key_path)
+            elif key_path in seen:
+                fail(
+                    f"{path.name}: duplicate UI key {key_path!r}: "
+                    f"{seen[key_path]!r} vs {value!r}"
+                )
+            else:
+                seen[key_path] = value
+
+    walk(data.get("ui", {}))
+
+
 def check_json(path: Path, color_files: set[str]) -> dict | None:
     theme = path.name
     try:
@@ -277,6 +304,7 @@ def check_json(path: Path, color_files: set[str]) -> dict | None:
     for ref in sorted(refs):
         if ref not in colors:
             fail(f"{theme}: unresolved color reference {ref!r}")
+    check_duplicate_ui_keys(path, data)
     return data
 
 

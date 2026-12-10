@@ -68,7 +68,7 @@
       "hoverBackground": "bgHover"
     },
     "MainWindow": {
-      "background": "bgSecondary",
+      "background": "bgPrimary",
       "inactiveBackground": "bgSecondary"
     },
     "Island": {
@@ -114,7 +114,7 @@
     },
     "FileColor": {
       "Blue": "#516276",
-      "Green": "#5F6E60",
+      "Green": "#586559",
       "Orange": "#725754",
       "Rose": "#6B4752",
       "Violet": "#665A6E",
@@ -409,18 +409,14 @@
       },
       "Log": {
         "Commit": {
-          "currentBranchBackground": "nord3",
-          "hoveredBackground": "bgHover",
+          "currentBranchBackground": "bgPrimary",
+          "hoveredBackground": "#3b4252",
           "unmatchedForeground": "fgDisabled"
         }
       },
       "RefLabel": {
         "backgroundBase": "nord3",
         "foreground": "fgBright"
-      },
-      "Log.Commit": {
-        "currentBranchBackground": "bgPrimary",
-        "hoveredBackground": "#3b4252"
       }
     },
     "DiffView": {
@@ -455,8 +451,7 @@
         "selectedForeground": "fgBright",
         "hoverBackground": "bgHover"
       },
-      "hoverBackground": "bgSecondary",
-      "SectionHeader.background": "bgSecondary"
+      "hoverBackground": "bgSecondary"
     },
     "WelcomeScreen": {
       "background": "bgPrimary",
@@ -466,9 +461,8 @@
         "selectionBackground": "bgSelected",
         "selectionInactiveBackground": "bgTertiary",
         "actions": {
-          "background": "bgPrimary"
-        },
-        "actions.background": "bgSecondary"
+          "background": "bgSecondary"
+        }
       },
       "separatorColor": "#3b4252",
       "SidePanel.background": "bgPrimary",
@@ -512,7 +506,6 @@
       "hoverBackground": "bgHover",
       "separatorColor": "borderSecondary"
     },
-    "MainWindow.background": "bgPrimary",
     "NavBar": {
       "borderColor": "#00000000"
     },
@@ -523,7 +516,6 @@
     },
     "NotificationsToolwindow.Notification.hoverBackground": "bgHover",
     "NotificationsToolwindow.newNotification.background": "bgPrimary",
-    "Panel.background": "bgPrimary",
     "Popup": {
       "background": "bgPopup",
       "Header.activeBackground": "bgPopup",
