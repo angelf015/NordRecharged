@@ -88,7 +88,7 @@
 ```text
 7 themes
 649 editor attributes per scheme
-631 unique flattened UI keys
+631 flattened UI paths
 27 icon keys
 476 UI contrast pairs
 Release version: 2.0.1
@@ -119,8 +119,8 @@ Build and verifier:
 
 ## 2.0.1 follow-up
 
-- Removed seven duplicate nested/dotted UI aliases and added validation that
-  rejects them.
+- Removed six duplicate nested/dotted UI paths (seven flattened entries) and
+  added validation that rejects duplicates.
 - Raised the OLED scrollbar thumb to `#4A4A4A` (2.37:1) and hover to `#606060`
   (3.34:1).
 - Unified the OLED Git log hover with `bgHover` instead of the leftover

@@ -84,13 +84,13 @@
             <li><strong>Nord OLED scrollbars</strong>: visible thumb (#4A4A4A) and hover (#606060) instead of near-black #141414.</li>
             <li><strong>Git log hover</strong>: Nord OLED now uses its own hover surface instead of the leftover dark-theme #3B4252.</li>
             <li><strong>File color contrast</strong>: Nord/OLED green and the dark Nordic/OneNord yellow now meet 4.5:1 with theme text.</li>
-            <li><strong>Duplicate UI keys</strong>: removed seven nested/dotted aliases; the validator now rejects duplicates.</li>
+            <li><strong>Duplicate UI keys</strong>: removed six duplicate nested/dotted paths (seven flattened entries); the validator now rejects duplicates.</li>
         </ul>
 
         <h4>Changed</h4>
         <ul>
             <li><strong>Coverage markers</strong>: all three now meet 3:1 on the OLED editor.</li>
-            <li><strong>Theme contract</strong>: 649 editor attributes, 631 unique flattened UI keys, 27 icon keys, and 476 UI contrast pairs.</li>
+            <li><strong>Theme contract</strong>: 649 editor attributes, 631 flattened UI paths, 27 icon keys, and 476 UI contrast pairs.</li>
         </ul>
 
         <p><a href="https://github.com/angelf015/NordRecharged/blob/main/CHANGELOG.md">Full Changelog on GitHub</a></p>

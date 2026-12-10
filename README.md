@@ -32,7 +32,7 @@ Nord Recharged brings you seven complete themes covering both sides of the spect
 - **Java optimized** - Dedicated Java syntax attributes configured out of the box.
 - **Beyond Java** - Kotlin, Python, JavaScript, TypeScript, XML/HTML, Markdown, SQL, JSON, YAML, and more.
 - **Extended language coverage** - 649 editor attributes per theme, including documentation code blocks, inlay buttons, Go constants, Groovy, Qute, JSX client components, and semantic fields.
-- **Modern UI coverage** - 631 unique flattened UI keys covering recent projects, notifications, tooltips, badges, AI/help, VCS, editor chrome, tabs, and status bar.
+- **Modern UI coverage** - 631 flattened UI paths covering recent projects, notifications, tooltips, badges, AI/help, VCS, editor chrome, tabs, and status bar.
 - **Eye-friendly** - Designed for long coding sessions with comfortable contrast.
 - **Actively maintained** - Regular updates so themes keep working across IDE releases.
 
@@ -42,7 +42,7 @@ Nord Recharged brings you seven complete themes covering both sides of the spect
 
 - **Nord OLED polish**: visible scrollbars, a consistent Git log hover, and coverage markers at ≥3:1 on pure black.
 - **Contrast fixes**: file-color backgrounds now meet 4.5:1 with their theme text (Nord/OLED green, Nordic dark yellow, and OneNord dark yellow).
-- **Cleaner UI contract**: seven duplicate UI aliases removed; 631 unique flattened UI keys and 27 icon keys across all seven themes.
+- **Cleaner UI contract**: six duplicate UI paths removed (seven flattened entries); 631 flattened UI paths and 27 icon keys across all seven themes.
 - **Stronger validation**: duplicate UI keys are rejected and all six file colors are contrast-checked; 476 UI pairs total.
 - **No breaking changes**: the seven themes, the 2023.3–2026.3 compatibility range, and the Gradle 9.9.3 + IntelliJ Platform Gradle Plugin 2.20.1 stack are unchanged.
 

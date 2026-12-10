@@ -61,7 +61,7 @@ keys should prefer the semantic aliases.
 
 ## UI key contract
 
-All seven UI theme files share the same **631 unique flattened UI keys** and
+All seven UI theme files share the same **631 flattened UI paths** and
 **27 icon keys**. This keeps New UI, recent projects, tool windows, popups,
 notifications, tooltips, badges, AI/help, search, debugger, buttons, tabs, and
 status bar states consistent. New component paths are stored as dotted keys, so

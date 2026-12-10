@@ -17,8 +17,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   and OneNord dark yellow file-color backgrounds to reach at least 4.5:1 with
   their theme foreground. The validator now checks all six file colors in every
   theme.
-- **Duplicate UI keys**: removed seven nested/dotted aliases for
-  `MainWindow.background`, `Panel.background`,
+- **Duplicate UI keys**: removed six duplicate nested/dotted paths (seven
+  flattened entries, because `VersionControl.Log.Commit` also contributed a
+  parent path) for `MainWindow.background`, `Panel.background`,
   `Plugins.SectionHeader.background`,
   `WelcomeScreen.Projects.actions.background`, and
   `VersionControl.Log.Commit.*`. The effective values are unchanged; the
@@ -28,9 +29,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Nord OLED coverage markers**: `LINE_NONE_COVERAGE`,
   `LINE_FULL_COVERAGE`, and `LINE_PARTIAL_COVERAGE` now meet 3:1 on the pure
   black editor instead of 2.10–2.59:1.
-- **Theme contract**: 649 editor attributes, 631 unique flattened UI keys, and
+- **Theme contract**: 649 editor attributes, 631 flattened UI paths, and
   27 icon keys per theme. The previous 638 count included seven duplicate
-  aliases.
+  flattened entries.
 - **Contrast coverage**: `scripts/validate_themes.py` now checks 476 UI
   foreground/background pairs (previously 434).
 

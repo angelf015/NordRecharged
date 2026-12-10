@@ -11,8 +11,8 @@ the IDE. The real IDE QA evidence is in [`oled/QA.md`](oled/QA.md).
 
 - A seventh theme can live alongside the six existing themes.
 - The validator can handle a dark-only theme without dark/light pairing.
-- The full contract still holds: **649 attributes**, **631 unique UI keys**, and
-  **27 icon keys** per theme.
+- The full contract still holds: **649 attributes**, **631 flattened UI paths**,
+  and **27 icon keys** per theme.
 - UI contrast checks now cover **476 pairs** across seven themes.
 - The plugin builds and verifies against IntelliJ 2023.3, 2024.3, 2025.3, and
   2026.3.
