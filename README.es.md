@@ -29,20 +29,20 @@
 - Paletas Nord, Nordic y OneNord con variantes dark/light, más la variante OLED dark-only.
 - **649 atributos de editor por tema**, con cobertura completa de Markdown, SQL, JSON y YAML.
 - Atributos específicos para Java, Kotlin, Python, JavaScript/TypeScript, Go, Rust, PHP, Ruby, C/C++, XML/HTML y más.
-- **638 claves UI aplanadas** en los siete temas: recent projects, notificaciones, tooltips, badges, AI/help, VCS, editor, tabs y status bar.
+- **631 claves UI únicas aplanadas** en los siete temas: recent projects, notificaciones, tooltips, badges, AI/help, VCS, editor, tabs y status bar.
 - **27 claves de iconos** idénticas en los siete temas.
 - Accesibilidad: el texto no decorativo mantiene al menos 3:1 de contraste y la UI también se valida.
 - Contraste validado automáticamente y reporte en `build/reports/theme-contrast.md`.
 - Compatibilidad verificada con IntelliJ IDEA 2023.3, 2024.3, 2025.3 y 2026.3.
 - Capturas de los siete temas y galería de Markdown, JSON, YAML, terminal, búsqueda y diff.
 
-## Novedades en 2.0.0
+## Novedades en 2.0.1
 
-- **Nord Recharged OLED**: séptimo tema, dark-only, con editor negro puro, paneles near-black y acentos Nord.
-- **Siete temas completos**: todos comparten 649 atributos de editor, 638 claves UI aplanadas y 27 iconos.
-- **QA 2026.3**: editor, Settings, onboarding de AI, Notifications, Home y consola de Debug verificados en IntelliJ IDEA Ultimate 2026.3.
-- **Build modernizado**: Gradle 9.9.3 e IntelliJ Platform Gradle Plugin 2.20.1, con Community para 2023.3/2024.3 y Ultimate para 2025.3/2026.3.
-- **Compatibilidad**: build y verificación en IntelliJ 2023.3, 2024.3, 2025.3 y 2026.3.
+- **Pulido de Nord OLED**: scrollbars visibles, hover coherente en Git log y marcadores de cobertura a ≥3:1 sobre negro puro.
+- **Contraste**: los fondos de file colors llegan a 4.5:1 con el texto del tema (verde de Nord/OLED, amarillo de Nordic dark y OneNord dark).
+- **Contrato UI más limpio**: siete alias duplicados eliminados; 631 claves UI únicas aplanadas y 27 iconos en los siete temas.
+- **Validación reforzada**: el validador rechaza claves UI duplicadas y comprueba los seis file colors; 476 pares UI.
+- **Sin cambios incompatibles**: se mantienen los siete temas, la compatibilidad 2023.3–2026.3 y el stack Gradle 9.9.3 + IntelliJ Platform Gradle Plugin 2.20.1.
 
 ## Instalación
 
