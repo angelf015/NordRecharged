@@ -239,7 +239,7 @@
       "borderColor": "borderPrimary",
       "disabledBackground": "panelColor",
       "disabledForeground": "fgDisabled",
-      "selectionForeground": "panelColor"
+      "selectionForeground": "fgBright"
     },
     "Popup": {
       "background": "backgroundColor",
@@ -453,13 +453,13 @@
     },
     "ScrollBar": {
       "background": "backgroundColor",
-      "thumbColor": "borderColor",
-      "thumbBorderColor": "borderColor",
+      "thumbColor": "#58647C",
+      "thumbBorderColor": "#58647C",
       "hoverThumbColor": "infoForeground",
       "hoverThumbBorderColor": "infoForeground",
       "Transparent": {
-        "thumbColor": "borderColor",
-        "thumbBorderColor": "borderColor",
+        "thumbColor": "#58647C",
+        "thumbBorderColor": "#58647C",
         "hoverThumbColor": "infoForeground",
         "hoverThumbBorderColor": "infoForeground"
       }
@@ -512,8 +512,8 @@
         "valueForeground": "#81A1C1",
         "modifyingValueForeground": "#D08F70",
         "changedValueForeground": "#D08F70",
-        "errorMessageForeground": "#B84F59",
-        "exceptionForeground": "#B84F59"
+        "errorMessageForeground": "#CB7E85",
+        "exceptionForeground": "#CB7E85"
       }
     },
     "EditorGutter": {
@@ -525,8 +525,8 @@
     },
     "Link": {
       "activeForeground": "#81A1C1",
-      "hoverForeground": "#5e81ac",
-      "pressedForeground": "#5E81AC",
+      "hoverForeground": "#7896BA",
+      "pressedForeground": "#7896BA",
       "visitedForeground": "#C09AB8"
     },
     "MainWindow": {

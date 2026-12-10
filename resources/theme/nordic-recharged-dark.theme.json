@@ -91,7 +91,7 @@
       "infoForeground": "fgDisabled",
       "selectionBackground": "bgSelected",
       "selectionForeground": "fgBright",
-      "selectionInactiveBackground": "bgPrimary",
+      "selectionInactiveBackground": "bgTertiary",
       "disabledText": "fgDisabled",
       "disabledBackground": "bgPrimary",
       "inactiveBackground": "bgPrimary",
@@ -322,15 +322,15 @@
     "ScrollBar": {
       "background": "bgPrimary",
       "Transparent": {
-        "thumbColor": "bgTertiary",
-        "thumbBorderColor": "bgTertiary",
-        "hoverThumbColor": "borderPrimary",
-        "hoverThumbBorderColor": "borderPrimary"
+        "thumbColor": "#566278",
+        "thumbBorderColor": "#566278",
+        "hoverThumbColor": "#6B7995",
+        "hoverThumbBorderColor": "#6B7995"
       },
-      "thumbColor": "bgTertiary",
-      "thumbBorderColor": "bgTertiary",
-      "hoverThumbColor": "borderPrimary",
-      "hoverThumbBorderColor": "borderPrimary"
+      "thumbColor": "#566278",
+      "thumbBorderColor": "#566278",
+      "hoverThumbColor": "#6B7995",
+      "hoverThumbBorderColor": "#6B7995"
     },
     "TabbedPane": {
       "background": "bgPrimary",
@@ -343,7 +343,7 @@
     "Link": {
       "activeForeground": "blue2",
       "hoverForeground": "cyan",
-      "pressedForeground": "blue0",
+      "pressedForeground": "#7593B8",
       "visitedForeground": "magenta"
     },
     "ProgressBar": {

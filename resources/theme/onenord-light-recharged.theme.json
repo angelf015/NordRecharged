@@ -453,13 +453,13 @@
     },
     "ScrollBar": {
       "background": "backgroundColor",
-      "thumbColor": "borderColor",
-      "thumbBorderColor": "borderColor",
+      "thumbColor": "#849AB9",
+      "thumbBorderColor": "#849AB9",
       "hoverThumbColor": "infoForeground",
       "hoverThumbBorderColor": "infoForeground",
       "Transparent": {
-        "thumbColor": "borderColor",
-        "thumbBorderColor": "borderColor",
+        "thumbColor": "#849AB9",
+        "thumbBorderColor": "#849AB9",
         "hoverThumbColor": "infoForeground",
         "hoverThumbBorderColor": "infoForeground"
       }
@@ -524,10 +524,10 @@
       "background": "panelColor"
     },
     "Link": {
-      "activeForeground": "#446EA2",
-      "hoverForeground": "#29748D",
-      "pressedForeground": "#3f6fa8",
-      "visitedForeground": "#8559A6"
+      "activeForeground": "#426A9D",
+      "hoverForeground": "#287089",
+      "pressedForeground": "#3C6AA1",
+      "visitedForeground": "#8156A1"
     },
     "MainWindow": {
       "background": "backgroundColor",

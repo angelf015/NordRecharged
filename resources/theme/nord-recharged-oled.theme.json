@@ -52,7 +52,7 @@
       "infoForeground": "fgDisabled",
       "selectionBackground": "bgSelected",
       "selectionForeground": "fgPrimary",
-      "selectionInactiveBackground": "bgPrimary",
+      "selectionInactiveBackground": "bgTertiary",
       "disabledText": "fgDisabled",
       "disabledBackground": "bgPrimary",
       "inactiveBackground": "bgPrimary",

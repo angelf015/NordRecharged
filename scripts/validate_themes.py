@@ -112,6 +112,22 @@ UI_CONTRAST_PAIRS = [
     ("Debugger.Variables.collectingDataForeground", "*.background", "debugger collecting", 3.0),
     ("Debugger.Variables.evaluatingExpressionForeground", "*.background", "debugger evaluating", 3.0),
     ("SpeedSearch.foreground", "SpeedSearch.background", "speed search", 4.5),
+    ("Link.activeForeground", "*.background", "link active", 4.5),
+    ("Link.hoverForeground", "*.background", "link hover", 4.5),
+    ("Link.pressedForeground", "*.background", "link pressed", 4.5),
+    ("Link.visitedForeground", "*.background", "link visited", 4.5),
+    ("Debugger.Variables.valueForeground", "*.background", "debugger value", 3.0),
+    ("Debugger.Variables.modifyingValueForeground", "*.background", "debugger modifying", 3.0),
+    ("Debugger.Variables.changedValueForeground", "*.background", "debugger changed", 3.0),
+    ("Debugger.Variables.errorMessageForeground", "*.background", "debugger error message", 3.0),
+    ("Debugger.Variables.exceptionForeground", "*.background", "debugger exception", 3.0),
+    ("LiveTemplate.shortcutForeground", "*.background", "live template shortcut", 3.0),
+    ("VersionControl.Merge.Status.NoConflicts.foreground", "*.background", "merge no conflicts", 3.0),
+    ("Separator.foreground", "Separator.background", "separator", 1.1),
+    ("ScrollBar.thumbColor", "ScrollBar.background", "scrollbar thumb", 2.0),
+    ("ScrollBar.hoverThumbColor", "ScrollBar.background", "scrollbar hover thumb", 3.0),
+    ("ScrollBar.Transparent.thumbColor", "ScrollBar.background", "scrollbar transparent thumb", 2.0),
+    ("ScrollBar.Transparent.hoverThumbColor", "ScrollBar.background", "scrollbar transparent hover", 3.0),
     ("*.foreground", "FileColor.Blue", "file color blue", 4.5),
     ("*.foreground", "FileColor.Green", "file color green", 4.5),
     ("*.foreground", "FileColor.Orange", "file color orange", 4.5),
@@ -264,6 +280,26 @@ def check_duplicate_ui_keys(path: Path, data: dict) -> None:
     walk(data.get("ui", {}))
 
 
+def check_border_visibility(path: Path, data: dict) -> None:
+    colors = data.get("colors", {})
+    bg_raw = colors.get("bgPrimary")
+    if not isinstance(bg_raw, str):
+        return
+    bg = resolve_ui_color(colors, bg_raw)
+    if not bg:
+        return
+    for key in ("borderPrimary", "borderSecondary"):
+        raw = colors.get(key)
+        if not isinstance(raw, str):
+            continue
+        fg = resolve_ui_color(colors, raw)
+        if not fg:
+            continue
+        ratio = contrast(fg, bg)
+        if ratio is not None and ratio < 1.10:
+            fail(f"{path.name}: {key} contrast {ratio:.2f}:1 < 1.10:1 ({fg} on {bg})")
+
+
 def check_json(path: Path, color_files: set[str]) -> dict | None:
     theme = path.name
     try:
@@ -305,6 +341,7 @@ def check_json(path: Path, color_files: set[str]) -> dict | None:
         if ref not in colors:
             fail(f"{theme}: unresolved color reference {ref!r}")
     check_duplicate_ui_keys(path, data)
+    check_border_visibility(path, data)
     return data
 
 
@@ -479,8 +516,44 @@ def ui_contrast_rows(path: Path) -> list[tuple[float, str, str, str, float]]:
     return rows
 
 
+def selection_contrast_rows(path: Path) -> list[tuple[float, str, str, str, float]]:
+    try:
+        data = json.loads(path.read_text())
+    except json.JSONDecodeError:
+        return []
+    ui = flatten_values(data.get("ui", {}))
+    colors = data.get("colors", {})
+    rows: list[tuple[float, str, str, str, float]] = []
+    for key, bg_raw in ui.items():
+        if not key.endswith(".selectionBackground"):
+            continue
+        prefix = key[: -len("selectionBackground")]
+        fg_raw = (
+            ui.get(f"{prefix}selectionForeground")
+            or ui.get("*.selectionForeground")
+            or ui.get("*.foreground")
+        )
+        if not isinstance(fg_raw, str) or not isinstance(bg_raw, str):
+            continue
+        fg = resolve_ui_color(colors, fg_raw)
+        bg = resolve_ui_color(colors, bg_raw)
+        if not fg or not bg:
+            continue
+        fg_hex = fg.lstrip("#").lower()
+        bg_hex = bg.lstrip("#").lower()
+        if len(fg_hex) == 8 and fg_hex[6:] != "ff":
+            continue
+        if len(bg_hex) == 8 and bg_hex[6:] != "ff":
+            continue
+        ratio = contrast(fg, bg)
+        if ratio is None:
+            continue
+        rows.append((ratio, f"selection {prefix.rstrip('.')}", fg, bg, 4.5))
+    return rows
+
+
 def check_ui_contrast(path: Path) -> int:
-    rows = ui_contrast_rows(path)
+    rows = ui_contrast_rows(path) + selection_contrast_rows(path)
     for ratio, label, fg, bg, minimum in rows:
         if ratio < minimum:
             fail(f"{path.stem}: UI {label} contrast {ratio:.2f}:1 < {minimum:.2f}:1 ({fg} on {bg})")
@@ -524,6 +597,18 @@ def check_contrast_for_theme(path: Path) -> None:
         attr_bg = values.get("BACKGROUND", fg and bg)
         if fg and attr_bg:
             check_contrast(label, f"text:{name}", fg, attr_bg, 3.0)
+    # Decorative exclusions above are broad; these specific roles are meaningful.
+    for name in ("LINE_NONE_COVERAGE", "LINE_FULL_COVERAGE", "LINE_PARTIAL_COVERAGE"):
+        option = attr_by_name(root, name)
+        fg = attr_options(option).get("FOREGROUND") if option is not None else None
+        if fg:
+            check_contrast(label, name, fg, bg, 3.0)
+    fence = attr_by_name(root, "MARKDOWN_CODE_FENCE")
+    fence_values = attr_options(fence) if fence is not None else {}
+    fence_fg = fence_values.get("FOREGROUND")
+    fence_bg = fence_values.get("BACKGROUND", bg)
+    if fence_fg and fence_bg:
+        check_contrast(label, "MARKDOWN_CODE_FENCE", fence_fg, fence_bg, 3.0)
     colors = color_options(root)
     if colors.get("SELECTION_FOREGROUND") and colors.get("SELECTION_BACKGROUND"):
         check_contrast(label, "selection", colors["SELECTION_FOREGROUND"], colors["SELECTION_BACKGROUND"], 4.5)
