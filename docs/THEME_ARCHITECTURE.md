@@ -67,7 +67,9 @@ notifications, tooltips, badges, AI/help, search, debugger, buttons, tabs, and
 status bar states consistent. New component paths are stored as dotted keys, so
 the raw top-level JSON entry count (271) is an implementation detail; the
 flattened contract is what the validator enforces. The validator also rejects
-duplicate nested/dotted aliases so a key has exactly one definition.
+duplicate nested/dotted aliases so a key has exactly one definition, and its
+contrast suite covers matching selection pairs, scrollbar thumb/hover states,
+semantic border visibility, and the meaningful coverage and code-fence roles.
 
 Some palette entries are intentionally unreferenced. Semantic aliases are part
 of the public theme contract, and raw palette hues document the source palette

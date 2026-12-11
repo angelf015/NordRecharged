@@ -8,7 +8,7 @@
 
 ![Nord Recharged](docs/marketplace/banner.png)
 
-[![Version](https://img.shields.io/badge/version-2.0.1-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
+[![Version](https://img.shields.io/badge/version-2.1.0-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
 [![Marketplace Downloads](https://img.shields.io/jetbrains/plugin/d/33028-88C0D0.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![Rating](https://img.shields.io/jetbrains/plugin/r/rating/33028-81A1C1.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![IntelliJ](https://img.shields.io/badge/IntelliJ-2023.3+-81A1C1.svg?style=flat-square)](https://www.jetbrains.com/idea/)
@@ -38,13 +38,14 @@ Nord Recharged brings you seven complete themes covering both sides of the spect
 
 ---
 
-## What's new in 2.0.1
+## What's new in 2.1.0
 
-- **Nord OLED polish**: visible scrollbars, a consistent Git log hover, and coverage markers at ≥3:1 on pure black.
-- **Contrast fixes**: file-color backgrounds now meet 4.5:1 with their theme text (Nord/OLED green, Nordic dark yellow, and OneNord dark yellow).
-- **Cleaner UI contract**: six duplicate UI paths removed (seven flattened entries); 631 flattened UI paths and 27 icon keys across all seven themes.
-- **Stronger validation**: duplicate UI keys are rejected and all six file colors are contrast-checked; 476 UI pairs total.
-- **No breaking changes**: the seven themes, the 2023.3–2026.3 compatibility range, and the Gradle 9.9.3 + IntelliJ Platform Gradle Plugin 2.20.1 stack are unchanged.
+- **Cross-theme contrast pass**: Nord Light borders and 58 dependent UI keys are visible again; links meet 4.5:1; Nord Light debugger/live-template/merge text and OneNord Dark ComboBox/debugger text are readable.
+- **Scrollbars everywhere**: all seven themes now use visible thumbs (≥2.35:1) and hover states (≥3.31:1).
+- **Coverage and code fences**: line coverage markers and Markdown code fences meet 3:1 across all themes.
+- **Visible inactive selection**: Nord, Nordic, and OLED keep inactive editor selections distinguishable.
+- **Stronger validation**: 672 UI pairs, plus selection, border, scrollbar, coverage, and code-fence checks.
+- **No breaking changes**: 649 editor attributes, 631 flattened UI paths, 27 icon keys, and the 2023.3–2026.3 range are unchanged.
 
 ---
 
@@ -284,7 +285,7 @@ cd NordRecharged
 ./gradlew buildPlugin
 
 # The plugin will be in:
-# build/distributions/NordRecharged-2.0.1.zip
+# build/distributions/NordRecharged-2.1.0.zip
 ```
 
 Then follow steps 2-6 from Method 1.
@@ -542,7 +543,7 @@ If Nord Recharged is useful to you, there are a few ways to help:
 
 ## Project Stats
 
-![Themes](https://img.shields.io/badge/themes-6-81A1C1.svg?style=flat-square)
+![Themes](https://img.shields.io/badge/themes-7-81A1C1.svg?style=flat-square)
 ![Java Support](https://img.shields.io/badge/Java-syntax%20optimized-A3BE8C.svg?style=flat-square)
 ![IntelliJ](https://img.shields.io/badge/IntelliJ-2023.3%2B-B48EAD.svg?style=flat-square)
 ![Last Commit](https://img.shields.io/github/last-commit/angelf015/NordRecharged.svg?style=flat-square&color=88C0D0)

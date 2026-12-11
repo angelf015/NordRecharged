@@ -906,17 +906,17 @@
         </option>
         <option name="LINE_FULL_COVERAGE">
             <value>
-                <option name="FOREGROUND" value="375239" />
+                <option name="FOREGROUND" value="5b885f" />
             </value>
         </option>
         <option name="LINE_NONE_COVERAGE">
             <value>
-                <option name="FOREGROUND" value="3e2f35" />
+                <option name="FOREGROUND" value="967582" />
             </value>
         </option>
         <option name="LINE_PARTIAL_COVERAGE">
             <value>
-                <option name="FOREGROUND" value="385570" />
+                <option name="FOREGROUND" value="5682aa" />
             </value>
         </option>
         <option name="LIVE_TEMPLATE_ATTRIBUTES">
@@ -1754,7 +1754,7 @@
         </option>
         <option name="MARKDOWN_CODE_FENCE">
             <value>
-                <option name="FOREGROUND" value="7e8ca4" />
+                <option name="FOREGROUND" value="818fa6" />
                 <option name="BACKGROUND" value="3b4252" />
             </value>
         </option>

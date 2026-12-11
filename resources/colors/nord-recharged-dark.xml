@@ -877,19 +877,19 @@
         <option name="LESS_VARIABLE" baseAttributes="DEFAULT_INSTANCE_FIELD" />
         <option name="LINE_FULL_COVERAGE">
             <value>
-                <option name="FOREGROUND" value="375239" />
+                <option name="FOREGROUND" value="5b885f" />
                 <option name="FONT_TYPE" value="1" />
             </value>
         </option>
         <option name="LINE_NONE_COVERAGE">
             <value>
-                <option name="FOREGROUND" value="5e3838" />
+                <option name="FOREGROUND" value="a96e6e" />
                 <option name="FONT_TYPE" value="1" />
             </value>
         </option>
         <option name="LINE_PARTIAL_COVERAGE">
             <value>
-                <option name="FOREGROUND" value="5e4d33" />
+                <option name="FOREGROUND" value="947a51" />
                 <option name="FONT_TYPE" value="1" />
             </value>
         </option>
@@ -1568,7 +1568,7 @@
         </option>
         <option name="MARKDOWN_CODE_FENCE">
             <value>
-                <option name="FOREGROUND" value="7a8799" />
+                <option name="FOREGROUND" value="838fa0" />
                 <option name="BACKGROUND" value="3b4252" />
             </value>
         </option>

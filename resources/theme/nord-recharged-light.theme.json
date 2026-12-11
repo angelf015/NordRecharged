@@ -34,8 +34,8 @@
     "fgDisabled": "#9AA1B0",
     "accentPrimary": "nord8",
     "accentSecondary": "nord9",
-    "borderPrimary": "bgPrimary",
-    "borderSecondary": "bgPrimary",
+    "borderPrimary": "#C2C8D1",
+    "borderSecondary": "#D0D5DE",
     "bgDark": "bgSecondary",
     "transparent": "#00000000",
     "inputBackground": "bgTertiary",
@@ -52,7 +52,7 @@
       "infoForeground": "fgDisabled",
       "selectionBackground": "bgSelected",
       "selectionForeground": "fgPrimary",
-      "selectionInactiveBackground": "bgPrimary",
+      "selectionInactiveBackground": "bgTertiary",
       "disabledText": "fgDisabled",
       "disabledBackground": "bgPrimary",
       "inactiveBackground": "bgPrimary",
@@ -190,7 +190,7 @@
     "Tree": {
       "background": "bgPrimary",
       "foreground": "fgPrimary",
-      "selectionBackground": "nord8",
+      "selectionBackground": "#44A9CA",
       "selectionForeground": "nord0",
       "selectionInactiveBackground": "bgTertiary",
       "hoverBackground": "bgHover",
@@ -245,7 +245,7 @@
       "borderColor": "borderPrimary",
       "disabledBackground": "nord6",
       "disabledForeground": "fgDisabled",
-      "selectionBackground": "nord8",
+      "selectionBackground": "#44A9CA",
       "selectionForeground": "nord0",
       "nonEditableBackground": "bgTertiary"
     },
@@ -283,15 +283,15 @@
     "ScrollBar": {
       "background": "bgPrimary",
       "Transparent": {
-        "thumbColor": "#C8CDD6",
-        "thumbBorderColor": "#C8CDD6",
-        "hoverThumbColor": "#D0D5DE",
-        "hoverThumbBorderColor": "#D0D5DE"
+        "thumbColor": "#939DAF",
+        "thumbBorderColor": "#939DAF",
+        "hoverThumbColor": "#77839A",
+        "hoverThumbBorderColor": "#77839A"
       },
-      "thumbColor": "#C8CDD6",
-      "thumbBorderColor": "#C8CDD6",
-      "hoverThumbColor": "#D0D5DE",
-      "hoverThumbBorderColor": "#D0D5DE"
+      "thumbColor": "#939DAF",
+      "thumbBorderColor": "#939DAF",
+      "hoverThumbColor": "#77839A",
+      "hoverThumbBorderColor": "#77839A"
     },
     "TabbedPane": {
       "background": "bgPrimary",
@@ -302,10 +302,10 @@
       "contentAreaColor": "borderSecondary"
     },
     "Link": {
-      "activeForeground": "nord8",
-      "hoverForeground": "nord7",
+      "activeForeground": "#28748D",
+      "hoverForeground": "#2F7675",
       "pressedForeground": "nord10",
-      "visitedForeground": "nord15"
+      "visitedForeground": "#905890"
     },
     "ProgressBar": {
       "trackColor": "nord5",
@@ -388,8 +388,8 @@
     },
     "Debugger": {
       "Variables": {
-        "valueForeground": "nord8",
-        "modifyingValueForeground": "nord13",
+        "valueForeground": "#28748D",
+        "modifyingValueForeground": "#85681D",
         "changedValueForeground": "nord12",
         "errorMessageForeground": "nord11",
         "exceptionForeground": "nord11"
@@ -469,7 +469,7 @@
       "Details.background": "bgPrimary"
     },
     "LiveTemplate": {
-      "shortcutForeground": "nord13"
+      "shortcutForeground": "#85681D"
     },
     "CodeLens": {
       "borderColor": "borderSecondary"
@@ -749,7 +749,7 @@
     "VersionControl.Log.Commit.Reference.foreground": "fgSecondary",
     "VersionControl.MarkerPopup.Toolbar.background": "bgPopup",
     "VersionControl.MarkerPopup.borderColor": "borderPrimary",
-    "VersionControl.Merge.Status.NoConflicts.foreground": "success",
+    "VersionControl.Merge.Status.NoConflicts.foreground": "#4C7737",
     "WelcomeScreen.Frame.DisclosureButton.defaultBackground": "bgTertiary",
     "WelcomeScreen.Frame.DisclosureButton.hoverOverlay": "#0000000D",
     "WelcomeScreen.Frame.DisclosureButton.pressedOverlay": "#00000017",

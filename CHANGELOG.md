@@ -5,6 +5,52 @@ All notable changes to the Nord Recharged theme plugin will be documented in thi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.0] - 2026-12-10
+
+### Fixed
+- **Nord Light borders and separators**: restored `borderPrimary`
+  (`#C2C8D1`) and `borderSecondary` (`#D0D5DE`). The 58 UI keys that depended
+  on them had resolved to the background (`#ECEFF4`, 1.00:1), leaving menus,
+  text fields, buttons, tabs, notifications, popups, and separators without a
+  visible edge.
+- **Nord Light text roles**: links now meet 4.5:1; debugger values,
+  live-template shortcuts, and merge status meet 3:1 or better.
+- **OneNord Dark selection**: ComboBox selected text now uses `fgBright` on
+  `#516394` (4.84:1, previously 2.12:1). Debugger error and exception text
+  moved to `#CB7E85` (4.58:1, previously 2.87:1).
+- **Selection contrast**: Nord Dark tree selection (`#4D6D95`, 4.63:1) and
+  Nord Light ComboBox/tree selection (`#44A9CA`, 4.62:1) now meet 4.5:1.
+- **Link contrast**: link variants across all seven themes now meet 4.5:1,
+  including Nord Light, Nord Dark pressed/visited, Nordic Dark pressed, and
+  OneNord Dark/Light.
+
+### Changed
+- **Scrollbars**: the six non-OLED themes now match OLED visibility. Thumbs
+  are at least 2.35:1 and hover states at least 3.31:1 (previously 1.17–1.98
+  and 1.28–1.98 in the weakest themes). Nord Light no longer has a lighter
+  hover than thumb.
+- **Line coverage markers**: `LINE_NONE_COVERAGE`, `LINE_FULL_COVERAGE`, and
+  `LINE_PARTIAL_COVERAGE` now meet 3:1 in every theme. Nord Dark, Nordic Dark,
+  and OneNord Dark previously measured 1.01–2.13:1.
+- **Markdown code fences**: `MARKDOWN_CODE_FENCE` now meets 3:1 in every
+  theme; five themes previously measured 2.32–2.96:1.
+- **Inactive editor selection**: `*.selectionInactiveBackground` now uses
+  `bgTertiary` in Nord, Nordic, and OLED instead of the editor background, so
+  inactive selections remain visible.
+- **Nordic Dark punctuation**: comma, dot, semicolon, and bracket attributes
+  moved from 2.97:1 to 3.05:1.
+- **Validation**: `scripts/validate_themes.py` now checks 672 UI
+  foreground/background pairs (previously 476), plus selection pairs,
+  scrollbar thumb/hover states, semantic border visibility, link and debugger
+  roles, coverage markers, and Markdown code fences.
+
+### Technical
+- The seven-theme contract is unchanged: 649 editor attributes, 631 flattened
+  UI paths, and 27 icon keys per theme.
+- Build stack and IntelliJ compatibility range are unchanged.
+
+---
+
 ## [2.0.1] - 2026-12-10
 
 ### Fixed
@@ -391,6 +437,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - OneNord color palette: Ryan Mehri (@rmehri01)
 - Inspired by Nord JetBrains and OneNord JetBrains themes
 
+[2.1.0]: https://github.com/angelf015/NordRecharged/releases/tag/v2.1.0
 [2.0.1]: https://github.com/angelf015/NordRecharged/releases/tag/v2.0.1
 [2.0.0]: https://github.com/angelf015/NordRecharged/releases/tag/v2.0.0
 [1.9.0]: https://github.com/angelf015/NordRecharged/releases/tag/v1.9.0

@@ -36,13 +36,14 @@
 - Compatibilidad verificada con IntelliJ IDEA 2023.3, 2024.3, 2025.3 y 2026.3.
 - Capturas de los siete temas y galería de Markdown, JSON, YAML, terminal, búsqueda y diff.
 
-## Novedades en 2.0.1
+## Novedades en 2.1.0
 
-- **Pulido de Nord OLED**: scrollbars visibles, hover coherente en Git log y marcadores de cobertura a ≥3:1 sobre negro puro.
-- **Contraste**: los fondos de file colors llegan a 4.5:1 con el texto del tema (verde de Nord/OLED, amarillo de Nordic dark y OneNord dark).
-- **Contrato UI más limpio**: seis rutas UI duplicadas eliminadas (siete entradas aplanadas); 631 rutas UI aplanadas y 27 iconos en los siete temas.
-- **Validación reforzada**: el validador rechaza claves UI duplicadas y comprueba los seis file colors; 476 pares UI.
-- **Sin cambios incompatibles**: se mantienen los siete temas, la compatibilidad 2023.3–2026.3 y el stack Gradle 9.9.3 + IntelliJ Platform Gradle Plugin 2.20.1.
+- **Pase de contraste en los seis temas**: los bordes de Nord Light y 58 claves dependientes vuelven a ser visibles; los enlaces llegan a 4.5:1; los textos de debugger/live template/merge de Nord Light y del ComboBox/debugger de OneNord Dark quedan legibles.
+- **Scrollbars en todos los temas**: thumbs ≥2.35:1 y hover ≥3.31:1 en los siete.
+- **Cobertura y code fences**: marcadores de cobertura y Markdown code fences a ≥3:1 en todos los temas.
+- **Selección inactiva visible**: Nord, Nordic y OLED mantienen la selección inactiva distinguible.
+- **Validación reforzada**: 672 pares UI, más comprobaciones de selección, bordes, scrollbars, cobertura y code fences.
+- **Sin cambios incompatibles**: 649 atributos de editor, 631 rutas UI aplanadas, 27 iconos y compatibilidad 2023.3–2026.3.
 
 ## Instalación
 

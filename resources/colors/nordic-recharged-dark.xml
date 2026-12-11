@@ -380,7 +380,7 @@
         </option>
         <option name="DEFAULT_COMMA">
             <value>
-                <option name="FOREGROUND" value="60728a" />
+                <option name="FOREGROUND" value="62748c" />
                 <option name="FONT_TYPE" value="2" />
             </value>
         </option>
@@ -412,7 +412,7 @@
         </option>
         <option name="DEFAULT_DOT">
             <value>
-                <option name="FOREGROUND" value="60728a" />
+                <option name="FOREGROUND" value="62748c" />
                 <option name="FONT_TYPE" value="2" />
             </value>
         </option>
@@ -528,7 +528,7 @@
         </option>
         <option name="DEFAULT_SEMICOLON">
             <value>
-                <option name="FOREGROUND" value="60728a" />
+                <option name="FOREGROUND" value="62748c" />
                 <option name="FONT_TYPE" value="2" />
             </value>
         </option>
@@ -857,17 +857,17 @@
         <option name="LESS_VARIABLE" baseAttributes="DEFAULT_INSTANCE_FIELD" />
         <option name="LINE_FULL_COVERAGE">
             <value>
-                <option name="FOREGROUND" value="4a564e" />
+                <option name="FOREGROUND" value="66776c" />
             </value>
         </option>
         <option name="LINE_NONE_COVERAGE">
             <value>
-                <option name="FOREGROUND" value="533a44" />
+                <option name="FOREGROUND" value="926678" />
             </value>
         </option>
         <option name="LINE_PARTIAL_COVERAGE">
             <value>
-                <option name="FOREGROUND" value="605a4d" />
+                <option name="FOREGROUND" value="797261" />
             </value>
         </option>
         <option name="LIVE_TEMPLATE_ATTRIBUTES">
@@ -1538,7 +1538,7 @@
         </option>
         <option name="MARKDOWN_CODE_FENCE">
             <value>
-                <option name="FOREGROUND" value="6e7a8f" />
+                <option name="FOREGROUND" value="848fa1" />
                 <option name="BACKGROUND" value="3b4252" />
             </value>
         </option>
@@ -1712,17 +1712,17 @@
         </option>
         <option name="SQL_SEMICOLON">
             <value>
-                <option name="FOREGROUND" value="60728a" />
+                <option name="FOREGROUND" value="62748c" />
             </value>
         </option>
         <option name="SQL_COMMA">
             <value>
-                <option name="FOREGROUND" value="60728a" />
+                <option name="FOREGROUND" value="62748c" />
             </value>
         </option>
         <option name="SQL_DOT">
             <value>
-                <option name="FOREGROUND" value="60728a" />
+                <option name="FOREGROUND" value="62748c" />
             </value>
         </option>
         <option name="SQL_PARENS">
@@ -1732,12 +1732,12 @@
         </option>
         <option name="SQL_BRACKETS">
             <value>
-                <option name="FOREGROUND" value="60728a" />
+                <option name="FOREGROUND" value="62748c" />
             </value>
         </option>
         <option name="SQL_BRACES">
             <value>
-                <option name="FOREGROUND" value="60728a" />
+                <option name="FOREGROUND" value="62748c" />
             </value>
         </option>
         <option name="SQL_STRING">
@@ -1842,17 +1842,17 @@
         </option>
         <option name="JSON.BRACES">
             <value>
-                <option name="FOREGROUND" value="60728a" />
+                <option name="FOREGROUND" value="62748c" />
             </value>
         </option>
         <option name="JSON.BRACKETS">
             <value>
-                <option name="FOREGROUND" value="60728a" />
+                <option name="FOREGROUND" value="62748c" />
             </value>
         </option>
         <option name="JSON.COMMA">
             <value>
-                <option name="FOREGROUND" value="60728a" />
+                <option name="FOREGROUND" value="62748c" />
             </value>
         </option>
         <option name="JSON.COLON">

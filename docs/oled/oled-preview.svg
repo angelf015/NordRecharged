@@ -147,6 +147,6 @@
   </g>
 
   <!-- footer metrics -->
-  <text x="60" y="744" class="ui muted" font-size="11">649 attributes  ·  631 UI paths  ·  27 icons  ·  476 contrast pairs  ·  mockup, not an IDE screenshot</text>
+  <text x="60" y="744" class="ui muted" font-size="11">649 attributes  ·  631 UI paths  ·  27 icons  ·  672 contrast pairs  ·  mockup, not an IDE screenshot</text>
   <text x="1140" y="744" text-anchor="end" class="ui" fill="#88C0D0" font-size="11">spike/nord-oled</text>
 </svg>
