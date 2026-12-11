@@ -3,7 +3,7 @@
 - **Date:** 2026-12-08
 - **Branches:** `spike/nord-oled` (2023.3), `qa/oled-2026.3` (2026.3)
 - **Theme:** Nord Recharged OLED
-- **Target:** 2.0.0 QA pass; 2.0.1 and 2.1.0 follow-ups
+- **Target:** 2.0.0 QA pass; 2.0.1, 2.1.0, and 2.2.0 follow-ups
 - **IDEs:** IntelliJ IDEA Community 2023.3 (IC-233.11799.241) and IntelliJ IDEA Ultimate 2026.3 (IU-263.7307.200, New UI)
 - **OS:** macOS, Apple Silicon, 4K display
 - **Plugin:** seven-theme build, Gradle 9.9.3 + IntelliJ Platform Gradle Plugin 2.20.1
@@ -88,10 +88,10 @@
 ```text
 7 themes
 649 editor attributes per scheme
-631 flattened UI paths
+803 flattened UI paths
 27 icon keys
-672 UI contrast pairs
-Release version: 2.1.0
+987 UI contrast pairs
+Release version: 2.2.0
 All theme checks passed.
 ```
 
@@ -139,6 +139,16 @@ Build and verifier:
 - Inactive editor selection is visible in Nord, Nordic, and OLED.
 - The validator now checks 672 UI pairs, plus selection, border, scrollbar,
   coverage, and code-fence roles.
+
+## 2.2.0 prototype
+
+- Added `ProjectGradients` to all seven themes: 9 groups, 126 leaves, 172
+  nested UI paths, and 49 gradient colors per theme.
+- The validator checks the exact gradient shape, fractions, colors, references,
+  and dominant gradient surfaces. The UI suite now covers 987 pairs.
+- The project-window top bar shows a subtle gradient in 2026.3; the Home
+  recent-project row is still a flat row in that IDE build. Colorful-toolbar and
+  multi-project QA remain open.
 
 ## Findings and limitations
 

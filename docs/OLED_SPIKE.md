@@ -1,6 +1,7 @@
 # Nord Recharged OLED — spike
 
-**Status:** shipped in **2.0.0**; polished in **2.0.1** and **2.1.0**.
+**Status:** shipped in **2.0.0**; polished in **2.0.1** and **2.1.0**; gradient
+prototype in **2.2.0**.
 
 ![Nord Recharged OLED preview](oled/oled-preview.svg)
 
@@ -11,9 +12,9 @@ the IDE. The real IDE QA evidence is in [`oled/QA.md`](oled/QA.md).
 
 - A seventh theme can live alongside the six existing themes.
 - The validator can handle a dark-only theme without dark/light pairing.
-- The full contract still holds: **649 attributes**, **631 flattened UI paths**,
+- The full contract still holds: **649 attributes**, **803 flattened UI paths**,
   and **27 icon keys** per theme.
-- UI contrast checks now cover **672 pairs** across seven themes.
+- UI contrast checks now cover **987 pairs** across seven themes.
 - The plugin builds and verifies against IntelliJ 2023.3, 2024.3, 2025.3, and
   2026.3.
 
@@ -46,7 +47,8 @@ outputs were preserved at readable values.
 - This document
 
 The six existing themes keep their structure; 2.0.1 adjusted four file-color
-values and 2.1.0 added the cross-theme contrast and visibility pass.
+values, 2.1.0 added the cross-theme contrast pass, and 2.2.0 adds the shared
+ProjectGradients subsystem.
 
 ## Validation
 
@@ -55,9 +57,9 @@ Nord OLED XML: 649 attributes, solo theme OK
 Nord OLED JSON: 658 UI/icon keys, solo theme OK
 Global XML: 649 attributes, order and baseAttributes identical
 Global icons: 27 keys, identical across 7 themes
-UI top-level keys: 271 keys, identical across 7 themes
-UI nested keys: 631 keys, identical across 7 themes
-UI contrast: 672 foreground/background pairs checked
+UI top-level keys: 272 keys, identical across 7 themes
+UI nested keys: 803 keys, identical across 7 themes
+UI contrast: 987 foreground/background pairs checked
 Theme providers: 7
 All theme checks passed.
 ```

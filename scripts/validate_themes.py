@@ -608,8 +608,43 @@ def selection_contrast_rows(path: Path) -> list[tuple[float, str, str, str, floa
     return rows
 
 
+def gradient_contrast_rows(path: Path) -> list[tuple[float, str, str, str, float]]:
+    try:
+        data = json.loads(path.read_text())
+    except json.JSONDecodeError:
+        return []
+    ui = flatten_values(data.get("ui", {}))
+    colors = data.get("colors", {})
+    fg_raw = ui.get("*.foreground") or colors.get("fgPrimary")
+    if not isinstance(fg_raw, str):
+        return []
+    fg = resolve_ui_color(colors, fg_raw)
+    if not fg:
+        return []
+    rows: list[tuple[float, str, str, str, float]] = []
+    for group in range(1, 10):
+        for key in (
+            "DiagonalGradient.Color4",
+            "HorizontalGradient.Color1",
+            "HorizontalGradient.Color2",
+            "VerticalGradient.Color1",
+            "VerticalGradient.Color2",
+        ):
+            raw = ui.get(f"ProjectGradients.Group{group}.{key}")
+            if not isinstance(raw, str):
+                continue
+            bg = resolve_ui_color(colors, raw)
+            if not bg:
+                continue
+            ratio = contrast(fg, bg)
+            if ratio is None:
+                continue
+            rows.append((ratio, f"gradient group {group} {key}", fg, bg, 4.5))
+    return rows
+
+
 def check_ui_contrast(path: Path) -> int:
-    rows = ui_contrast_rows(path) + selection_contrast_rows(path)
+    rows = ui_contrast_rows(path) + selection_contrast_rows(path) + gradient_contrast_rows(path)
     for ratio, label, fg, bg, minimum in rows:
         if ratio < minimum:
             fail(f"{path.stem}: UI {label} contrast {ratio:.2f}:1 < {minimum:.2f}:1 ({fg} on {bg})")

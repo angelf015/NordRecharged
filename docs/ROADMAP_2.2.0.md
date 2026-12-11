@@ -1,6 +1,7 @@
 # Nord Recharged 2.2.0 roadmap
 
-**Status:** planned, not started.
+**Status:** prototype implemented on `feat/2.2.0-project-gradients`; draft PR
+pending.
 
 **Baseline:** `main` at the 2.1.0 release. The seven themes share 649 editor
 attributes, 631 flattened UI paths, 271 top-level UI keys, 27 icon keys, and
@@ -137,7 +138,8 @@ readable.
 
 - The full structure is present in all seven themes: 9 groups, 126 leaves,
   172 nested paths, and 49 gradient colors. The validator passes with **803
-  nested UI paths** and **272 top-level keys**.
+  nested UI paths**, **272 top-level keys**, and **987 contrast-checked UI
+  pairs**.
 - `ProjectGradients` loads without errors. With one project open, the project
   window top bar shows a subtle horizontal gradient.
 - The Home recent-project row in 2026.3 remains a flat row, not a large
