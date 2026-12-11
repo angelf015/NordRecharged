@@ -19,7 +19,10 @@ and UI text.
 - Secondary UI text (advertisers, info labels, step numbers, secondary actions,
   VCS references, debugger metadata): **3.0:1** minimum.
 - Selected foreground/background pairs and links: **4.5:1** minimum.
-- Focus and border indicators: **3.0:1** where statically resolvable.
+- Focus indicators: **3.0:1** where statically resolvable.
+- Structural island borders: **1.5:1** active against the island background,
+  with `Island.inactiveAlpha` at **0.56** so they remain visible when the
+  window loses focus without becoming dominant.
 - Disabled and decorative states are excluded from the hard threshold and are
   documented as intentional exceptions.
 

@@ -90,8 +90,8 @@
 649 editor attributes per scheme
 631 flattened UI paths
 27 icon keys
-672 UI contrast pairs
-Release version: 2.1.0
+679 UI contrast pairs
+Release version: 2.1.1
 All theme checks passed.
 ```
 
@@ -129,6 +129,17 @@ Build and verifier:
 - Fixed file-color contrast in Nord/OLED, Nordic dark, and OneNord dark; all six
   file colors are now checked at 4.5:1 in every theme.
 - The UI contrast suite now covers 476 pairs.
+
+## 2.1.1 follow-up
+
+- Added a dedicated `islandBorder` (~1.55:1) to all seven themes and pointed
+  `Island.borderColor` at it. OneNord previously used `panelColor`, which made
+  the border invisible.
+- Raised `Island.inactiveAlpha` from 0 to 0.56 so island borders stay visible
+  when the window is inactive.
+- The validator now checks the island border and inactive alpha; the UI
+  contrast suite covers 679 pairs.
+- Screenshots were refreshed from a clean 2023.3 instance for all seven themes.
 
 ## 2.1.0 follow-up
 

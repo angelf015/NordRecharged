@@ -1,6 +1,7 @@
 # Nord Recharged OLED — spike
 
-**Status:** shipped in **2.0.0**; polished in **2.0.1** and **2.1.0**.
+**Status:** shipped in **2.0.0**; polished in **2.0.1**, **2.1.0**, and
+**2.1.1**.
 
 ![Nord Recharged OLED preview](oled/oled-preview.svg)
 
@@ -13,7 +14,7 @@ the IDE. The real IDE QA evidence is in [`oled/QA.md`](oled/QA.md).
 - The validator can handle a dark-only theme without dark/light pairing.
 - The full contract still holds: **649 attributes**, **631 flattened UI paths**,
   and **27 icon keys** per theme.
-- UI contrast checks now cover **672 pairs** across seven themes.
+- UI contrast checks now cover **679 pairs** across seven themes.
 - The plugin builds and verifies against IntelliJ 2023.3, 2024.3, 2025.3, and
   2026.3.
 
@@ -57,7 +58,7 @@ Global XML: 649 attributes, order and baseAttributes identical
 Global icons: 27 keys, identical across 7 themes
 UI top-level keys: 271 keys, identical across 7 themes
 UI nested keys: 631 keys, identical across 7 themes
-UI contrast: 672 foreground/background pairs checked
+UI contrast: 679 foreground/background pairs checked
 Theme providers: 7
 All theme checks passed.
 ```
