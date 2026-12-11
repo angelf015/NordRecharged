@@ -29,21 +29,19 @@
 - Paletas Nord, Nordic y OneNord con variantes dark/light, más la variante OLED dark-only.
 - **649 atributos de editor por tema**, con cobertura completa de Markdown, SQL, JSON y YAML.
 - Atributos específicos para Java, Kotlin, Python, JavaScript/TypeScript, Go, Rust, PHP, Ruby, C/C++, XML/HTML y más.
-- **631 rutas UI aplanadas** en los siete temas: recent projects, notificaciones, tooltips, badges, AI/help, VCS, editor, tabs y status bar.
+- **803 rutas UI aplanadas** en los siete temas: recent projects, gradientes de proyecto, notificaciones, tooltips, badges, AI/help, VCS, editor, tabs y status bar.
 - **27 claves de iconos** idénticas en los siete temas.
 - Accesibilidad: el texto no decorativo mantiene al menos 3:1 de contraste y la UI también se valida.
 - Contraste validado automáticamente y reporte en `build/reports/theme-contrast.md`.
 - Compatibilidad verificada con IntelliJ IDEA 2023.3, 2024.3, 2025.3 y 2026.3.
 - Capturas de los siete temas y galería de Markdown, JSON, YAML, terminal, búsqueda y diff.
 
-## Novedades en 2.1.0
+## Novedades en 2.2.0
 
-- **Pase de contraste en los seis temas**: los bordes de Nord Light y 58 claves dependientes vuelven a ser visibles; los enlaces llegan a 4.5:1; los textos de debugger/live template/merge de Nord Light y del ComboBox/debugger de OneNord Dark quedan legibles.
-- **Scrollbars en todos los temas**: thumbs ≥2.35:1 y hover ≥3.31:1 en los siete.
-- **Cobertura y code fences**: marcadores de cobertura y Markdown code fences a ≥3:1 en todos los temas.
-- **Selección inactiva visible**: Nord, Nordic y OLED mantienen la selección inactiva distinguible.
-- **Validación reforzada**: 672 pares UI, más comprobaciones de selección, bordes, scrollbars, cobertura y code fences.
-- **Sin cambios incompatibles**: 649 atributos de editor, 631 rutas UI aplanadas, 27 iconos y compatibilidad 2023.3–2026.3.
+- **ProjectGradients en los siete temas**: 9 grupos de gradiente, 126 hojas, 172 rutas UI anidadas y 49 colores de paleta por tema.
+- **Tinte de proyectos recientes**: las ventanas y superficies de proyecto usan la paleta de gradientes del tema en lugar de un fondo plano.
+- **Validación de gradientes**: forma, fracciones, referencias de color y superficies dominantes comprobadas contra el texto del tema (987 pares UI).
+- **Sin cambios incompatibles**: 649 atributos de editor, 27 iconos y compatibilidad 2023.3–2026.3.
 
 ## Instalación
 
