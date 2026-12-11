@@ -5,6 +5,32 @@ All notable changes to the Nord Recharged theme plugin will be documented in thi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.1] - 2026-12-11
+
+### Fixed
+- **Island borders**: every theme now defines an `islandBorder` color tuned to
+  about 1.55:1 against `bgPrimary`. OneNord previously used `panelColor` for
+  `Island.borderColor`, the same color as the island background, so its borders
+  were invisible.
+- **Inactive island borders**: `Island.inactiveAlpha` moved from `0` to `0.56`,
+  so borders remain visible when the IDE window loses focus instead of
+  disappearing.
+- **Border balance**: Nordic Dark no longer uses the stronger
+  `borderPrimary` for islands, and Nord/Nordic Light use a slightly stronger
+  border, giving all seven themes a consistent visible-but-restrained frame.
+
+### Changed
+- **Validation**: `scripts/validate_themes.py` now checks the island border
+  against the island background at 1.5:1 and rejects an inactive alpha below
+  0.3. The UI contrast suite covers 679 pairs.
+
+### Technical
+- The seven-theme contract is unchanged: 649 editor attributes, 631 flattened
+  UI paths, and 27 icon keys per theme.
+- Screenshots were refreshed from a clean 2023.3 instance for all seven themes.
+
+---
+
 ## [2.1.0] - 2026-12-10
 
 ### Fixed
@@ -437,6 +463,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - OneNord color palette: Ryan Mehri (@rmehri01)
 - Inspired by Nord JetBrains and OneNord JetBrains themes
 
+[2.1.1]: https://github.com/angelf015/NordRecharged/releases/tag/v2.1.1
 [2.1.0]: https://github.com/angelf015/NordRecharged/releases/tag/v2.1.0
 [2.0.1]: https://github.com/angelf015/NordRecharged/releases/tag/v2.0.1
 [2.0.0]: https://github.com/angelf015/NordRecharged/releases/tag/v2.0.0
