@@ -54,7 +54,7 @@ Before creating bug reports, please check existing issues. When you create a bug
 
 **Environment:**
 - IntelliJ IDEA 2024.1
-- Nord Recharged 2.1.0
+- Nord Recharged 2.2.0
 - Windows 11
 ```
 
@@ -108,7 +108,7 @@ cd NordRecharged
 ./gradlew buildPlugin
 
 # 3. The plugin will be in:
-ls build/distributions/NordRecharged-2.1.0.zip
+ls build/distributions/NordRecharged-2.2.0.zip
 
 # 4. Install in IntelliJ for testing
 # Settings → Plugins → Install from Disk → Select ZIP

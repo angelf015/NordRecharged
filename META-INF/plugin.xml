@@ -2,7 +2,7 @@
 <idea-plugin>
     <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
     <id>com.nordrecharged.themes</id>
-    <version>2.1.0</version>
+    <version>2.2.0</version>
 
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
@@ -77,21 +77,18 @@
     <!-- Short summary of new features and bugfixes in the latest plugin version.
          Displayed on the Plugin Page and IDE Plugin Manager. Simple HTML elements can be included between <![CDATA[  ]]> tags. -->
     <change-notes><![CDATA[
-        <h3>Version 2.1.0 (2026-12-10)</h3>
+        <h3>Version 2.2.0 (2026-12-10)</h3>
 
-        <h4>Fixed</h4>
+        <h4>Added</h4>
         <ul>
-            <li><strong>Nord Light borders</strong>: restored border colors; 58 dependent UI keys no longer blend into the background.</li>
-            <li><strong>Contrast pass</strong>: links meet 4.5:1; Nord Light debugger/live-template/merge text and OneNord Dark ComboBox/debugger text are readable.</li>
-            <li><strong>Selection contrast</strong>: Nord Dark tree and Nord Light ComboBox/tree now meet 4.5:1.</li>
+            <li><strong>ProjectGradients</strong>: full New UI gradient support in all seven themes: 9 groups, 126 leaves, and 49 palette colors per theme.</li>
+            <li><strong>Recent-project tinting</strong>: project windows and recent-project surfaces use each theme's gradient palette.</li>
         </ul>
 
         <h4>Changed</h4>
         <ul>
-            <li><strong>Scrollbars</strong>: all seven themes now have visible thumbs and hover states.</li>
-            <li><strong>Coverage and code fences</strong>: line coverage markers and Markdown code fences meet 3:1 in every theme.</li>
-            <li><strong>Inactive selection</strong>: visible in Nord, Nordic, and OLED.</li>
-            <li><strong>Validation</strong>: 672 UI contrast pairs, plus selection, border, scrollbar, coverage, and code-fence checks.</li>
+            <li><strong>Theme contract</strong>: 649 editor attributes, 803 flattened UI paths, 272 top-level UI keys, 27 icon keys, and 987 UI contrast pairs.</li>
+            <li><strong>Gradient validation</strong>: structure, fractions, color references, and dominant gradient surfaces are checked automatically.</li>
         </ul>
 
         <p><a href="https://github.com/angelf015/NordRecharged/blob/main/CHANGELOG.md">Full Changelog on GitHub</a></p>

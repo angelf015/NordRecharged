@@ -8,7 +8,7 @@
 
 ![Nord Recharged](docs/marketplace/banner.png)
 
-[![Version](https://img.shields.io/badge/version-2.1.0-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
+[![Version](https://img.shields.io/badge/version-2.2.0-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
 [![Marketplace Downloads](https://img.shields.io/jetbrains/plugin/d/33028-88C0D0.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![Rating](https://img.shields.io/jetbrains/plugin/r/rating/33028-81A1C1.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![IntelliJ](https://img.shields.io/badge/IntelliJ-2023.3+-81A1C1.svg?style=flat-square)](https://www.jetbrains.com/idea/)
@@ -32,20 +32,18 @@ Nord Recharged brings you seven complete themes covering both sides of the spect
 - **Java optimized** - Dedicated Java syntax attributes configured out of the box.
 - **Beyond Java** - Kotlin, Python, JavaScript, TypeScript, XML/HTML, Markdown, SQL, JSON, YAML, and more.
 - **Extended language coverage** - 649 editor attributes per theme, including documentation code blocks, inlay buttons, Go constants, Groovy, Qute, JSX client components, and semantic fields.
-- **Modern UI coverage** - 631 flattened UI paths covering recent projects, notifications, tooltips, badges, AI/help, VCS, editor chrome, tabs, and status bar.
+- **Modern UI coverage** - 803 flattened UI paths covering recent projects, project gradients, notifications, tooltips, badges, AI/help, VCS, editor chrome, tabs, and status bar.
 - **Eye-friendly** - Designed for long coding sessions with comfortable contrast.
 - **Actively maintained** - Regular updates so themes keep working across IDE releases.
 
 ---
 
-## What's new in 2.1.0
+## What's new in 2.2.0
 
-- **Cross-theme contrast pass**: Nord Light borders and 58 dependent UI keys are visible again; links meet 4.5:1; Nord Light debugger/live-template/merge text and OneNord Dark ComboBox/debugger text are readable.
-- **Scrollbars everywhere**: all seven themes now use visible thumbs (≥2.35:1) and hover states (≥3.31:1).
-- **Coverage and code fences**: line coverage markers and Markdown code fences meet 3:1 across all themes.
-- **Visible inactive selection**: Nord, Nordic, and OLED keep inactive editor selections distinguishable.
-- **Stronger validation**: 672 UI pairs, plus selection, border, scrollbar, coverage, and code-fence checks.
-- **No breaking changes**: 649 editor attributes, 631 flattened UI paths, 27 icon keys, and the 2023.3–2026.3 range are unchanged.
+- **ProjectGradients for all seven themes**: 9 gradient groups, 126 leaves, 172 nested UI paths, and 49 palette colors per theme.
+- **Recent-project tinting**: project windows and recent-project surfaces use each theme's gradient palette instead of a flat background.
+- **Gradient validation**: exact shape, fractions, color references, and dominant gradient surfaces checked against theme text (987 UI pairs).
+- **No breaking changes**: 649 editor attributes, 27 icon keys, and the 2023.3–2026.3 range are unchanged.
 
 ---
 
@@ -285,7 +283,7 @@ cd NordRecharged
 ./gradlew buildPlugin
 
 # The plugin will be in:
-# build/distributions/NordRecharged-2.1.0.zip
+# build/distributions/NordRecharged-2.2.0.zip
 ```
 
 Then follow steps 2-6 from Method 1.

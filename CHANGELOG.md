@@ -5,6 +5,31 @@ All notable changes to the Nord Recharged theme plugin will be documented in thi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.2.0] - 2026-12-11
+
+### Added
+- **ProjectGradients**: the complete New UI project-gradient subsystem is now
+  present in all seven themes: 9 groups, 126 leaf keys, 172 nested UI paths, and
+  49 named gradient colors per theme.
+- **Recent-project tinting**: each `RecentProject.ColorN.MainToolbarGradientStart`
+  now uses its group's palette tint instead of the flat `bgSecondary` value.
+- **Gradient validation**: `scripts/validate_themes.py` checks the exact
+  gradient shape, the four diagonal fractions, the 49 colors, color references,
+  and the dominant gradient surfaces at 4.5:1 against theme text.
+
+### Changed
+- **Theme contract**: 649 editor attributes, 803 flattened UI paths, 272
+  top-level UI keys, 27 icon keys, and 987 contrast-checked UI pairs.
+- **Recent-project surfaces**: project windows now use the Nord, Nordic, and
+  OneNord gradient palettes instead of a flat background.
+
+### Technical
+- The gradient palette was prototyped on Nord Dark and OLED, then replicated
+  across all seven themes.
+- Build stack and IntelliJ compatibility range are unchanged.
+
+---
+
 ## [2.1.0] - 2026-12-10
 
 ### Fixed
@@ -437,6 +462,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - OneNord color palette: Ryan Mehri (@rmehri01)
 - Inspired by Nord JetBrains and OneNord JetBrains themes
 
+[2.2.0]: https://github.com/angelf015/NordRecharged/releases/tag/v2.2.0
 [2.1.0]: https://github.com/angelf015/NordRecharged/releases/tag/v2.1.0
 [2.0.1]: https://github.com/angelf015/NordRecharged/releases/tag/v2.0.1
 [2.0.0]: https://github.com/angelf015/NordRecharged/releases/tag/v2.0.0
