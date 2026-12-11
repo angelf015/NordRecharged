@@ -300,6 +300,61 @@ def check_border_visibility(path: Path, data: dict) -> None:
             fail(f"{path.name}: {key} contrast {ratio:.2f}:1 < 1.10:1 ({fg} on {bg})")
 
 
+def check_project_gradients(path: Path, data: dict) -> None:
+    ui = data.get("ui", {})
+    gradients = ui.get("ProjectGradients")
+    if not isinstance(gradients, dict):
+        fail(f"{path.name}: missing ProjectGradients")
+        return
+
+    groups = [f"Group{i}" for i in range(1, 10)]
+    if set(gradients) != set(groups):
+        fail(f"{path.name}: ProjectGradients groups differ: {sorted(gradients)}")
+        return
+
+    for group_name in groups:
+        group = gradients[group_name]
+        if not isinstance(group, dict) or set(group) != {
+            "DiagonalGradient", "RadialGradient", "HorizontalGradient", "VerticalGradient"
+        }:
+            fail(f"{path.name}: {group_name} has an unexpected gradient shape")
+            continue
+        diagonal = group["DiagonalGradient"]
+        expected_diagonal = {
+            "Color1", "Color2", "Color3", "Color4",
+            "Fraction1", "Fraction2", "Fraction3", "Fraction4",
+        }
+        if not isinstance(diagonal, dict) or set(diagonal) != expected_diagonal:
+            fail(f"{path.name}: {group_name}.DiagonalGradient has an unexpected shape")
+            continue
+        fractions = [diagonal.get(f"Fraction{i}") for i in range(1, 5)]
+        if fractions != [0.0, 0.13, 0.3, 1.0]:
+            fail(f"{path.name}: {group_name}.DiagonalGradient fractions are {fractions}")
+        for subtype in ("RadialGradient", "HorizontalGradient", "VerticalGradient"):
+            sub = group[subtype]
+            if not isinstance(sub, dict) or set(sub) != {"Color1", "Color2"}:
+                fail(f"{path.name}: {group_name}.{subtype} has an unexpected shape")
+
+    colors = data.get("colors", {})
+    expected_colors = {
+        f"grad-g{i}-{suffix}"
+        for i in range(1, 10)
+        for suffix in ("a1", "a1-secondary", "a1-transparent", "a2", "bg")
+    } | {"grad-hor-left", "grad-hor-right", "grad-ver-top", "grad-ver-bottom"}
+    actual_colors = {key for key in colors if key.startswith("grad-")}
+    if actual_colors != expected_colors:
+        fail(
+            f"{path.name}: gradient colors differ: "
+            f"missing={sorted(expected_colors - actual_colors)}, "
+            f"extra={sorted(actual_colors - expected_colors)}"
+        )
+    color_pattern = re.compile(r"^#(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$")
+    for key in sorted(expected_colors):
+        value = colors.get(key)
+        if not isinstance(value, str) or not color_pattern.fullmatch(value):
+            fail(f"{path.name}: gradient color {key!r} is not a valid hex value: {value!r}")
+
+
 def check_json(path: Path, color_files: set[str]) -> dict | None:
     theme = path.name
     try:
@@ -342,6 +397,7 @@ def check_json(path: Path, color_files: set[str]) -> dict | None:
             fail(f"{theme}: unresolved color reference {ref!r}")
     check_duplicate_ui_keys(path, data)
     check_border_visibility(path, data)
+    check_project_gradients(path, data)
     return data
 
 

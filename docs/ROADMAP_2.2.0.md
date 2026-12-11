@@ -133,6 +133,23 @@ readable.
 4. **Release prep:** documentation, Marketplace assets, full verification
    matrix, tag, and publish after approval.
 
+## Prototype findings (Nord Dark + OLED, 2026.3)
+
+- The full structure is present in all seven themes: 9 groups, 126 leaves,
+  172 nested paths, and 49 gradient colors. The validator passes with **803
+  nested UI paths** and **272 top-level keys**.
+- `ProjectGradients` loads without errors. With one project open, the project
+  window top bar shows a subtle horizontal gradient.
+- The Home recent-project row in 2026.3 remains a flat row, not a large
+  gradient card. The colorful toolbar is conditioned on
+  `ide.colorful.toolbar.force` or multiple open projects, so visual QA must
+  cover that mode before judging the cards.
+- `RecentProject.ColorN.MainToolbarGradientStart` now points at each group's
+  `grad-gN-bg`; whether that tint is strong enough is a visual-QA decision, not
+  a structural one.
+- Next: capture with the colorful toolbar forced (or with two projects open),
+  tune the tint, then freeze the palette and update the public contract counts.
+
 ## Decisions needed before implementation
 
 - Confirm `ProjectGradients` for all seven themes in 2.2.0 (recommended) versus
