@@ -82,6 +82,55 @@
     "diffDelete": "#F5E2E5",
     "diffChange": "#D8E4F0",
     "transparent": "#00000000",
+    "grad-g1-a1": "#D4A838",
+    "grad-g1-a1-secondary": "#E1CF9F",
+    "grad-g1-a1-transparent": "#D4A83833",
+    "grad-g1-a2": "#9F7E2A",
+    "grad-g1-bg": "#EAE8E1",
+    "grad-g2-a1": "#C75B3E",
+    "grad-g2-a1-secondary": "#DBACA2",
+    "grad-g2-a1-transparent": "#C75B3E33",
+    "grad-g2-a2": "#95442E",
+    "grad-g2-bg": "#E8E0E2",
+    "grad-g3-a1": "#6BA84D",
+    "grad-g3-a1-secondary": "#B2CFA9",
+    "grad-g3-a1-transparent": "#6BA84D33",
+    "grad-g3-a2": "#507E3A",
+    "grad-g3-bg": "#DFE8E3",
+    "grad-g4-a1": "#3AA4C7",
+    "grad-g4-a1-secondary": "#9CCDE0",
+    "grad-g4-a1-transparent": "#3AA4C733",
+    "grad-g4-a2": "#2C7B95",
+    "grad-g4-bg": "#DAE8F0",
+    "grad-g5-a1": "#2F5F93",
+    "grad-g5-a1-secondary": "#97AEC8",
+    "grad-g5-a1-transparent": "#2F5F9333",
+    "grad-g5-a2": "#23476E",
+    "grad-g5-bg": "#D9E1EA",
+    "grad-g6-a1": "#995E99",
+    "grad-g6-a1-secondary": "#C7AECB",
+    "grad-g6-a1-transparent": "#995E9933",
+    "grad-g6-a2": "#734673",
+    "grad-g6-bg": "#E4E0EB",
+    "grad-g7-a1": "#7C5FA8",
+    "grad-g7-a1-secondary": "#BAAED2",
+    "grad-g7-a1-transparent": "#7C5FA833",
+    "grad-g7-a2": "#5D477E",
+    "grad-g7-bg": "#E1E1EC",
+    "grad-g8-a1": "#5589C9",
+    "grad-g8-a1-secondary": "#A8C1E1",
+    "grad-g8-a1-transparent": "#5589C933",
+    "grad-g8-a2": "#406797",
+    "grad-g8-bg": "#DDE5F0",
+    "grad-g9-a1": "#3D9896",
+    "grad-g9-a1-secondary": "#9DC8CA",
+    "grad-g9-a1-transparent": "#3D989633",
+    "grad-g9-a2": "#2E7270",
+    "grad-g9-bg": "#DAE6EB",
+    "grad-hor-left": "#ECEFF4",
+    "grad-hor-right": "#E5E9F0",
+    "grad-ver-top": "#E5E9F0",
+    "grad-ver-bottom": "#ECEFF4",
     "inputBackground": "#FFFFFF"
   },
   "ui": {
@@ -345,6 +394,224 @@
       "hoverForeground": "#2F7675",
       "pressedForeground": "#244A75",
       "visitedForeground": "magenta"
+    },
+    "ProjectGradients": {
+      "Group1": {
+        "DiagonalGradient": {
+          "Color1": "grad-g1-a2",
+          "Color2": "grad-g1-a1-secondary",
+          "Color3": "grad-g1-a2",
+          "Color4": "grad-g1-bg",
+          "Fraction1": 0.0,
+          "Fraction2": 0.13,
+          "Fraction3": 0.3,
+          "Fraction4": 1.0
+        },
+        "RadialGradient": {
+          "Color1": "grad-g1-a1",
+          "Color2": "grad-g1-a1-transparent"
+        },
+        "HorizontalGradient": {
+          "Color1": "grad-hor-left",
+          "Color2": "grad-hor-right"
+        },
+        "VerticalGradient": {
+          "Color1": "grad-ver-top",
+          "Color2": "grad-ver-bottom"
+        }
+      },
+      "Group2": {
+        "DiagonalGradient": {
+          "Color1": "grad-g2-a2",
+          "Color2": "grad-g2-a1-secondary",
+          "Color3": "grad-g2-a2",
+          "Color4": "grad-g2-bg",
+          "Fraction1": 0.0,
+          "Fraction2": 0.13,
+          "Fraction3": 0.3,
+          "Fraction4": 1.0
+        },
+        "RadialGradient": {
+          "Color1": "grad-g2-a1",
+          "Color2": "grad-g2-a1-transparent"
+        },
+        "HorizontalGradient": {
+          "Color1": "grad-hor-left",
+          "Color2": "grad-hor-right"
+        },
+        "VerticalGradient": {
+          "Color1": "grad-ver-top",
+          "Color2": "grad-ver-bottom"
+        }
+      },
+      "Group3": {
+        "DiagonalGradient": {
+          "Color1": "grad-g3-a2",
+          "Color2": "grad-g3-a1-secondary",
+          "Color3": "grad-g3-a2",
+          "Color4": "grad-g3-bg",
+          "Fraction1": 0.0,
+          "Fraction2": 0.13,
+          "Fraction3": 0.3,
+          "Fraction4": 1.0
+        },
+        "RadialGradient": {
+          "Color1": "grad-g3-a1",
+          "Color2": "grad-g3-a1-transparent"
+        },
+        "HorizontalGradient": {
+          "Color1": "grad-hor-left",
+          "Color2": "grad-hor-right"
+        },
+        "VerticalGradient": {
+          "Color1": "grad-ver-top",
+          "Color2": "grad-ver-bottom"
+        }
+      },
+      "Group4": {
+        "DiagonalGradient": {
+          "Color1": "grad-g4-a2",
+          "Color2": "grad-g4-a1-secondary",
+          "Color3": "grad-g4-a2",
+          "Color4": "grad-g4-bg",
+          "Fraction1": 0.0,
+          "Fraction2": 0.13,
+          "Fraction3": 0.3,
+          "Fraction4": 1.0
+        },
+        "RadialGradient": {
+          "Color1": "grad-g4-a1",
+          "Color2": "grad-g4-a1-transparent"
+        },
+        "HorizontalGradient": {
+          "Color1": "grad-hor-left",
+          "Color2": "grad-hor-right"
+        },
+        "VerticalGradient": {
+          "Color1": "grad-ver-top",
+          "Color2": "grad-ver-bottom"
+        }
+      },
+      "Group5": {
+        "DiagonalGradient": {
+          "Color1": "grad-g5-a2",
+          "Color2": "grad-g5-a1-secondary",
+          "Color3": "grad-g5-a2",
+          "Color4": "grad-g5-bg",
+          "Fraction1": 0.0,
+          "Fraction2": 0.13,
+          "Fraction3": 0.3,
+          "Fraction4": 1.0
+        },
+        "RadialGradient": {
+          "Color1": "grad-g5-a1",
+          "Color2": "grad-g5-a1-transparent"
+        },
+        "HorizontalGradient": {
+          "Color1": "grad-hor-left",
+          "Color2": "grad-hor-right"
+        },
+        "VerticalGradient": {
+          "Color1": "grad-ver-top",
+          "Color2": "grad-ver-bottom"
+        }
+      },
+      "Group6": {
+        "DiagonalGradient": {
+          "Color1": "grad-g6-a2",
+          "Color2": "grad-g6-a1-secondary",
+          "Color3": "grad-g6-a2",
+          "Color4": "grad-g6-bg",
+          "Fraction1": 0.0,
+          "Fraction2": 0.13,
+          "Fraction3": 0.3,
+          "Fraction4": 1.0
+        },
+        "RadialGradient": {
+          "Color1": "grad-g6-a1",
+          "Color2": "grad-g6-a1-transparent"
+        },
+        "HorizontalGradient": {
+          "Color1": "grad-hor-left",
+          "Color2": "grad-hor-right"
+        },
+        "VerticalGradient": {
+          "Color1": "grad-ver-top",
+          "Color2": "grad-ver-bottom"
+        }
+      },
+      "Group7": {
+        "DiagonalGradient": {
+          "Color1": "grad-g7-a2",
+          "Color2": "grad-g7-a1-secondary",
+          "Color3": "grad-g7-a2",
+          "Color4": "grad-g7-bg",
+          "Fraction1": 0.0,
+          "Fraction2": 0.13,
+          "Fraction3": 0.3,
+          "Fraction4": 1.0
+        },
+        "RadialGradient": {
+          "Color1": "grad-g7-a1",
+          "Color2": "grad-g7-a1-transparent"
+        },
+        "HorizontalGradient": {
+          "Color1": "grad-hor-left",
+          "Color2": "grad-hor-right"
+        },
+        "VerticalGradient": {
+          "Color1": "grad-ver-top",
+          "Color2": "grad-ver-bottom"
+        }
+      },
+      "Group8": {
+        "DiagonalGradient": {
+          "Color1": "grad-g8-a2",
+          "Color2": "grad-g8-a1-secondary",
+          "Color3": "grad-g8-a2",
+          "Color4": "grad-g8-bg",
+          "Fraction1": 0.0,
+          "Fraction2": 0.13,
+          "Fraction3": 0.3,
+          "Fraction4": 1.0
+        },
+        "RadialGradient": {
+          "Color1": "grad-g8-a1",
+          "Color2": "grad-g8-a1-transparent"
+        },
+        "HorizontalGradient": {
+          "Color1": "grad-hor-left",
+          "Color2": "grad-hor-right"
+        },
+        "VerticalGradient": {
+          "Color1": "grad-ver-top",
+          "Color2": "grad-ver-bottom"
+        }
+      },
+      "Group9": {
+        "DiagonalGradient": {
+          "Color1": "grad-g9-a2",
+          "Color2": "grad-g9-a1-secondary",
+          "Color3": "grad-g9-a2",
+          "Color4": "grad-g9-bg",
+          "Fraction1": 0.0,
+          "Fraction2": 0.13,
+          "Fraction3": 0.3,
+          "Fraction4": 1.0
+        },
+        "RadialGradient": {
+          "Color1": "grad-g9-a1",
+          "Color2": "grad-g9-a1-transparent"
+        },
+        "HorizontalGradient": {
+          "Color1": "grad-hor-left",
+          "Color2": "grad-hor-right"
+        },
+        "VerticalGradient": {
+          "Color1": "grad-ver-top",
+          "Color2": "grad-ver-bottom"
+        }
+      }
     },
     "ProgressBar": {
       "trackColor": "bgSecondary",
@@ -708,31 +975,31 @@
     "Popup.inactiveBorderColor": "borderPrimary",
     "RecentProject.Color1.Avatar.End": "red",
     "RecentProject.Color1.Avatar.Start": "orange",
-    "RecentProject.Color1.MainToolbarGradientStart": "bgSecondary",
+    "RecentProject.Color1.MainToolbarGradientStart": "grad-g1-bg",
     "RecentProject.Color2.Avatar.End": "orange",
     "RecentProject.Color2.Avatar.Start": "yellow",
-    "RecentProject.Color2.MainToolbarGradientStart": "bgSecondary",
+    "RecentProject.Color2.MainToolbarGradientStart": "grad-g2-bg",
     "RecentProject.Color3.Avatar.End": "cyan",
     "RecentProject.Color3.Avatar.Start": "green",
-    "RecentProject.Color3.MainToolbarGradientStart": "bgSecondary",
+    "RecentProject.Color3.MainToolbarGradientStart": "grad-g3-bg",
     "RecentProject.Color4.Avatar.End": "blue2",
     "RecentProject.Color4.Avatar.Start": "cyan",
-    "RecentProject.Color4.MainToolbarGradientStart": "bgSecondary",
+    "RecentProject.Color4.MainToolbarGradientStart": "grad-g4-bg",
     "RecentProject.Color5.Avatar.End": "blue1",
     "RecentProject.Color5.Avatar.Start": "blue2",
-    "RecentProject.Color5.MainToolbarGradientStart": "bgSecondary",
+    "RecentProject.Color5.MainToolbarGradientStart": "grad-g5-bg",
     "RecentProject.Color6.Avatar.End": "red",
     "RecentProject.Color6.Avatar.Start": "magenta",
-    "RecentProject.Color6.MainToolbarGradientStart": "bgSecondary",
+    "RecentProject.Color6.MainToolbarGradientStart": "grad-g6-bg",
     "RecentProject.Color7.Avatar.End": "magenta",
     "RecentProject.Color7.Avatar.Start": "blue1",
-    "RecentProject.Color7.MainToolbarGradientStart": "bgSecondary",
+    "RecentProject.Color7.MainToolbarGradientStart": "grad-g7-bg",
     "RecentProject.Color8.Avatar.End": "cyan",
     "RecentProject.Color8.Avatar.Start": "blue0",
-    "RecentProject.Color8.MainToolbarGradientStart": "bgSecondary",
+    "RecentProject.Color8.MainToolbarGradientStart": "grad-g8-bg",
     "RecentProject.Color9.Avatar.End": "blue1",
     "RecentProject.Color9.Avatar.Start": "green",
-    "RecentProject.Color9.MainToolbarGradientStart": "bgSecondary",
+    "RecentProject.Color9.MainToolbarGradientStart": "grad-g9-bg",
     "SearchEverywhere.Advertiser.background": "bgTertiary",
     "SearchEverywhere.Advertiser.foreground": "fgSecondary",
     "SearchEverywhere.List.separatorColor": "borderSecondary",
