@@ -5,6 +5,17 @@
 - Theme screenshots: `docs/*.png`
 - Feature gallery: `docs/gallery/*.png`
 
+## 2.1.0 asset refresh
+
+- `docs/nord-recharged-{dark,light,oled}.png`,
+  `docs/nordic-recharged-{dark,light}.png`, and
+  `docs/onenord-{dark,light}-recharged.png` were refreshed from the 2.1.0
+  2023.3 QA pass.
+- The OLED screenshot is now available as `docs/nord-recharged-oled.png`.
+- The feature gallery under `docs/gallery/` is unchanged.
+- Windows/Linux screenshots and additional 2026.3 surfaces remain pending; see
+  [`docs/qa/2.2.0/README.md`](../qa/2.2.0/README.md).
+
 ## Publishing notes
 
 1. The plugin icon used by IntelliJ is `resources/META-INF/pluginIcon.svg`.
