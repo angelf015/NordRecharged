@@ -38,7 +38,6 @@
     "borderSecondary": "nord2",
     "bgDark": "nord0",
     "transparent": "#00000000",
-    "// Project gradients": "",
     "grad-g1-a1": "#EBCB8B",
     "grad-g1-a1-secondary": "#6A5B3F",
     "grad-g1-a1-transparent": "#EBCB8B33",
