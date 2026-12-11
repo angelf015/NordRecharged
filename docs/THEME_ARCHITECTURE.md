@@ -75,6 +75,14 @@ Some palette entries are intentionally unreferenced. Semantic aliases are part
 of the public theme contract, and raw palette hues document the source palette
 for future keys. The validator requires the semantic aliases, not every raw hue.
 
+## Island borders
+
+Each theme defines an `islandBorder` semantic color tuned to about **1.55:1**
+against `bgPrimary`. `Island.borderColor` points at it, and
+`Island.inactiveAlpha` is **0.56** so the border remains visible when the
+window loses focus without turning into a heavy frame. The validator checks
+both the active contrast and the inactive alpha.
+
 ## Adding a language key
 
 1. Add the key to all seven schemes; OLED mirrors Nord in attribute values.

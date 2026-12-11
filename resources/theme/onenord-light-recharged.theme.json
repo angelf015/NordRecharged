@@ -32,6 +32,7 @@
     "accentSecondary": "accentColor",
     "borderPrimary": "borderColor",
     "borderSecondary": "borderColor",
+    "islandBorder": "#B8C2D1",
     "error": "#B23A47",
     "warning": "#C75B3E",
     "info": "accentColor",
@@ -68,8 +69,8 @@
       "arc.compact": 16,
       "borderWidth": 5,
       "borderWidth.compact": 4,
-      "borderColor": "panelColor",
-      "inactiveAlpha": 0,
+      "borderColor": "islandBorder",
+      "inactiveAlpha": 0.56,
       "inactiveAlphaInStatusBar": {
         "os.mac": 0.2,
         "os.windows": 0,

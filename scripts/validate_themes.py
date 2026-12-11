@@ -31,8 +31,8 @@ COMMON_COLORS = [
     "bgPrimary", "bgSecondary", "bgTertiary", "bgPopup", "bgDark", "bgHover",
     "bgSelected", "headerBlue", "fgPrimary", "fgSecondary", "fgBright",
     "fgDisabled", "accentPrimary", "accentSecondary", "borderPrimary",
-    "borderSecondary", "error", "warning", "info", "success", "modified",
-    "transparent", "inputBackground",
+    "borderSecondary", "islandBorder", "error", "warning", "info", "success",
+    "modified", "transparent", "inputBackground",
 ]
 
 REQUIRED_ATTRIBUTES = (
@@ -124,6 +124,7 @@ UI_CONTRAST_PAIRS = [
     ("LiveTemplate.shortcutForeground", "*.background", "live template shortcut", 3.0),
     ("VersionControl.Merge.Status.NoConflicts.foreground", "*.background", "merge no conflicts", 3.0),
     ("Separator.foreground", "Separator.background", "separator", 1.1),
+    ("Island.borderColor", "Island.background", "island border", 1.5),
     ("ScrollBar.thumbColor", "ScrollBar.background", "scrollbar thumb", 2.0),
     ("ScrollBar.hoverThumbColor", "ScrollBar.background", "scrollbar hover thumb", 3.0),
     ("ScrollBar.Transparent.thumbColor", "ScrollBar.background", "scrollbar transparent thumb", 2.0),
@@ -300,6 +301,16 @@ def check_border_visibility(path: Path, data: dict) -> None:
             fail(f"{path.name}: {key} contrast {ratio:.2f}:1 < 1.10:1 ({fg} on {bg})")
 
 
+def check_island_settings(path: Path, data: dict) -> None:
+    island = data.get("ui", {}).get("Island")
+    if not isinstance(island, dict):
+        fail(f"{path.name}: missing Island settings")
+        return
+    alpha = island.get("inactiveAlpha")
+    if not isinstance(alpha, (int, float)) or alpha < 0.3:
+        fail(f"{path.name}: Island.inactiveAlpha is {alpha!r}; expected at least 0.3")
+
+
 def check_json(path: Path, color_files: set[str]) -> dict | None:
     theme = path.name
     try:
@@ -342,6 +353,7 @@ def check_json(path: Path, color_files: set[str]) -> dict | None:
             fail(f"{theme}: unresolved color reference {ref!r}")
     check_duplicate_ui_keys(path, data)
     check_border_visibility(path, data)
+    check_island_settings(path, data)
     return data
 
 

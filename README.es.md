@@ -36,13 +36,12 @@
 - Compatibilidad verificada con IntelliJ IDEA 2023.3, 2024.3, 2025.3 y 2026.3.
 - Capturas de los siete temas y galería de Markdown, JSON, YAML, terminal, búsqueda y diff.
 
-## Novedades en 2.1.0
+## Novedades en 2.1.1
 
-- **Pase de contraste en los seis temas**: los bordes de Nord Light y 58 claves dependientes vuelven a ser visibles; los enlaces llegan a 4.5:1; los textos de debugger/live template/merge de Nord Light y del ComboBox/debugger de OneNord Dark quedan legibles.
-- **Scrollbars en todos los temas**: thumbs ≥2.35:1 y hover ≥3.31:1 en los siete.
-- **Cobertura y code fences**: marcadores de cobertura y Markdown code fences a ≥3:1 en todos los temas.
-- **Selección inactiva visible**: Nord, Nordic y OLED mantienen la selección inactiva distinguible.
-- **Validación reforzada**: 672 pares UI, más comprobaciones de selección, bordes, scrollbars, cobertura y code fences.
+- **Bordes de isla corregidos**: los siete temas usan un `islandBorder` propio a ~1.55:1 contra el fondo de la isla. En OneNord el borde era invisible porque coincidía con el fondo.
+- **Visibles en inactivo**: `Island.inactiveAlpha` pasa de 0 a 0.56, así que el borde no desaparece al perder el foco.
+- **Equilibrio consistente**: Nordic Dark queda más suave y Nord/Nordic Light ganan algo de presencia, sin marcos excesivos.
+- **Validación**: 679 pares UI, incluida la comprobación del borde de isla y del alpha inactivo.
 - **Sin cambios incompatibles**: 649 atributos de editor, 631 rutas UI aplanadas, 27 iconos y compatibilidad 2023.3–2026.3.
 
 ## Instalación

@@ -8,7 +8,7 @@
 
 ![Nord Recharged](docs/marketplace/banner.png)
 
-[![Version](https://img.shields.io/badge/version-2.1.0-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
+[![Version](https://img.shields.io/badge/version-2.1.1-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
 [![Marketplace Downloads](https://img.shields.io/jetbrains/plugin/d/33028-88C0D0.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![Rating](https://img.shields.io/jetbrains/plugin/r/rating/33028-81A1C1.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![IntelliJ](https://img.shields.io/badge/IntelliJ-2023.3+-81A1C1.svg?style=flat-square)](https://www.jetbrains.com/idea/)
@@ -38,13 +38,12 @@ Nord Recharged brings you seven complete themes covering both sides of the spect
 
 ---
 
-## What's new in 2.1.0
+## What's new in 2.1.1
 
-- **Cross-theme contrast pass**: Nord Light borders and 58 dependent UI keys are visible again; links meet 4.5:1; Nord Light debugger/live-template/merge text and OneNord Dark ComboBox/debugger text are readable.
-- **Scrollbars everywhere**: all seven themes now use visible thumbs (≥2.35:1) and hover states (≥3.31:1).
-- **Coverage and code fences**: line coverage markers and Markdown code fences meet 3:1 across all themes.
-- **Visible inactive selection**: Nord, Nordic, and OLED keep inactive editor selections distinguishable.
-- **Stronger validation**: 672 UI pairs, plus selection, border, scrollbar, coverage, and code-fence checks.
+- **Island borders fixed**: all seven themes now use a dedicated `islandBorder` at about 1.55:1 against the island background. OneNord borders were previously invisible because they matched the background.
+- **Visible when inactive**: `Island.inactiveAlpha` is now 0.56 instead of 0, so borders do not disappear when the IDE window loses focus.
+- **Consistent balance**: Nordic Dark is softer and Nord/Nordic Light are slightly stronger, avoiding both invisible and overly heavy frames.
+- **Validation**: 679 UI contrast pairs, including the island border and inactive-alpha checks.
 - **No breaking changes**: 649 editor attributes, 631 flattened UI paths, 27 icon keys, and the 2023.3–2026.3 range are unchanged.
 
 ---
@@ -285,7 +284,7 @@ cd NordRecharged
 ./gradlew buildPlugin
 
 # The plugin will be in:
-# build/distributions/NordRecharged-2.1.0.zip
+# build/distributions/NordRecharged-2.1.1.zip
 ```
 
 Then follow steps 2-6 from Method 1.
