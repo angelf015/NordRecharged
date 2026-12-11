@@ -5,6 +5,16 @@
 - Theme screenshots: `docs/*.png`
 - Feature gallery: `docs/gallery/*.png`
 
+## 2.1.1 asset refresh
+
+- The seven theme screenshots in `docs/*.png` were refreshed from a clean
+  2023.3 instance after the island-border fix. The OLED screenshot is
+  `docs/nord-recharged-oled.png`.
+- The feature gallery under `docs/gallery/` is unchanged.
+- The 2.1.1 island borders are described in
+  [`docs/qa/2.1.1/README.md`](../qa/2.1.1/README.md).
+- Windows/Linux screenshots and additional 2026.3 surfaces remain pending.
+
 ## Publishing notes
 
 1. The plugin icon used by IntelliJ is `resources/META-INF/pluginIcon.svg`.
