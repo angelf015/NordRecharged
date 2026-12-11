@@ -27,7 +27,8 @@ Test each theme in both UI and editor form:
 - [ ] OneNord Light Recharged
 
 The OLED variant is dark-only and has additional QA evidence in
-[`docs/oled/QA.md`](oled/QA.md).
+[`docs/oled/QA.md`](oled/QA.md). The current cross-theme evidence and remaining
+gaps are tracked in [`docs/qa/2.1.1/README.md`](qa/2.1.1/README.md).
 
 ## Languages
 
