@@ -2,7 +2,7 @@
 <idea-plugin>
     <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
     <id>com.nordrecharged.themes</id>
-    <version>2.1.1</version>
+    <version>2.1.2</version>
 
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
@@ -77,18 +77,18 @@
     <!-- Short summary of new features and bugfixes in the latest plugin version.
          Displayed on the Plugin Page and IDE Plugin Manager. Simple HTML elements can be included between <![CDATA[  ]]> tags. -->
     <change-notes><![CDATA[
-        <h3>Version 2.1.1 (2026-12-11)</h3>
+        <h3>Version 2.1.2 (2026-12-12)</h3>
 
         <h4>Fixed</h4>
         <ul>
-            <li><strong>Island borders</strong>: all seven themes now use a dedicated islandBorder at about 1.55:1. OneNord borders were previously invisible because they matched the background.</li>
-            <li><strong>Inactive borders</strong>: Island.inactiveAlpha is now 0.56 instead of 0, so borders stay visible when the window loses focus.</li>
-            <li><strong>Border balance</strong>: Nordic Dark is softer; Nord/Nordic Light are slightly stronger, avoiding invisible or heavy frames.</li>
+            <li><strong>Button borders</strong>: all seven themes now use a dedicated buttonBorder at about 1.5:1. Nordic Light previously had an invisible border; the other light themes were nearly flat.</li>
+            <li><strong>Focus rings</strong>: regular button focus is now 4.31-9.21:1 and default button focus 3.10-10.50:1.</li>
+            <li><strong>Settings buttons</strong>: Cancel and Apply have a visible outline; OK keeps the theme accent and readable text.</li>
         </ul>
 
         <h4>Changed</h4>
         <ul>
-            <li><strong>Validation</strong>: 679 UI contrast pairs, including island border and inactive-alpha checks.</li>
+            <li><strong>Validation</strong>: 700 UI contrast pairs, including button border and both focus roles.</li>
         </ul>
 
         <p><a href="https://github.com/angelf015/NordRecharged/blob/main/CHANGELOG.md">Full Changelog on GitHub</a></p>

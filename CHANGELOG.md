@@ -5,6 +5,32 @@ All notable changes to the Nord Recharged theme plugin will be documented in thi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.2] - 2026-12-12
+
+### Fixed
+- **Button borders**: every theme now defines a `buttonBorder` color at about
+  1.5:1 against the regular button fill. Borders previously measured
+  1.00–1.28:1; Nordic Light used the same color for fill and border, so the
+  outline was invisible.
+- **Button focus rings**: regular-button focus moved to 4.31–9.21:1 and
+  default-button focus to 3.10–10.50:1. Five themes previously had a focus ring
+  below 1.5:1, which made the default button hard to identify.
+- **Settings buttons**: Cancel/Apply now have a visible outline; the default
+  button keeps the theme accent with a readable foreground.
+
+### Changed
+- **Validation**: `scripts/validate_themes.py` now checks regular-button
+  borders, regular-button focus, and default-button focus. The UI contrast
+  suite covers 700 pairs.
+
+### Technical
+- The seven-theme contract is unchanged: 649 editor attributes, 631 flattened
+  UI paths, and 27 icon keys per theme.
+- Added 2026.3 Settings evidence for Nord Dark, Nord Light, Nordic Light, and
+  OneNord Light.
+
+---
+
 ## [2.1.1] - 2026-12-11
 
 ### Fixed
@@ -463,6 +489,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - OneNord color palette: Ryan Mehri (@rmehri01)
 - Inspired by Nord JetBrains and OneNord JetBrains themes
 
+[2.1.2]: https://github.com/angelf015/NordRecharged/releases/tag/v2.1.2
 [2.1.1]: https://github.com/angelf015/NordRecharged/releases/tag/v2.1.1
 [2.1.0]: https://github.com/angelf015/NordRecharged/releases/tag/v2.1.0
 [2.0.1]: https://github.com/angelf015/NordRecharged/releases/tag/v2.0.1

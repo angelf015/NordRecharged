@@ -8,7 +8,7 @@
 
 ![Nord Recharged](docs/marketplace/banner.png)
 
-[![Version](https://img.shields.io/badge/version-2.1.1-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
+[![Version](https://img.shields.io/badge/version-2.1.2-88C0D0.svg?style=flat-square)](https://github.com/angelf015/NordRecharged/releases)
 [![Marketplace Downloads](https://img.shields.io/jetbrains/plugin/d/33028-88C0D0.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![Rating](https://img.shields.io/jetbrains/plugin/r/rating/33028-81A1C1.svg?style=flat-square)](https://plugins.jetbrains.com/plugin/33028-nord-recharged)
 [![IntelliJ](https://img.shields.io/badge/IntelliJ-2023.3+-81A1C1.svg?style=flat-square)](https://www.jetbrains.com/idea/)
@@ -38,12 +38,12 @@ Nord Recharged brings you seven complete themes covering both sides of the spect
 
 ---
 
-## What's new in 2.1.1
+## What's new in 2.1.2
 
-- **Island borders fixed**: all seven themes now use a dedicated `islandBorder` at about 1.55:1 against the island background. OneNord borders were previously invisible because they matched the background.
-- **Visible when inactive**: `Island.inactiveAlpha` is now 0.56 instead of 0, so borders do not disappear when the IDE window loses focus.
-- **Consistent balance**: Nordic Dark is softer and Nord/Nordic Light are slightly stronger, avoiding both invisible and overly heavy frames.
-- **Validation**: 679 UI contrast pairs, including the island border and inactive-alpha checks.
+- **Button borders fixed**: all seven themes now use a dedicated `buttonBorder` at about 1.5:1 against the button fill. Nordic Light previously had an invisible border and the other light themes were nearly flat.
+- **Visible focus**: regular-button focus rings now measure 4.31–9.21:1 and default-button focus 3.10–10.50:1, so the focused/default action is easy to identify.
+- **Settings buttons**: Cancel and Apply have a visible outline; OK keeps the theme accent and readable text.
+- **Validation**: 700 UI contrast pairs, including button border and both focus roles.
 - **No breaking changes**: 649 editor attributes, 631 flattened UI paths, 27 icon keys, and the 2023.3–2026.3 range are unchanged.
 
 ---
@@ -284,7 +284,7 @@ cd NordRecharged
 ./gradlew buildPlugin
 
 # The plugin will be in:
-# build/distributions/NordRecharged-2.1.1.zip
+# build/distributions/NordRecharged-2.1.2.zip
 ```
 
 Then follow steps 2-6 from Method 1.
