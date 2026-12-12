@@ -23,6 +23,9 @@ and UI text.
 - Structural island borders: **1.5:1** active against the island background,
   with `Island.inactiveAlpha` at **0.56** so they remain visible when the
   window loses focus without becoming dominant.
+- Regular button borders: **1.5:1** against the button fill via `buttonBorder`.
+- Button focus rings: **3.0:1** against the button fill, including the default
+  button.
 - Disabled and decorative states are excluded from the hard threshold and are
   documented as intentional exceptions.
 
