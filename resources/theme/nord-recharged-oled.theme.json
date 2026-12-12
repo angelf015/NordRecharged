@@ -37,6 +37,7 @@
     "borderPrimary": "nord3",
     "borderSecondary": "nord2",
     "islandBorder": "#2F2F2F",
+    "buttonBorder": "#353535",
     "bgDark": "nord0",
     "transparent": "#00000000",
     "inputBackground": "nord2",
@@ -161,7 +162,7 @@
         "background": "nord8",
         "foreground": "nord0",
         "borderColor": "nord8",
-        "focusedBorderColor": "fgPrimary",
+        "focusedBorderColor": "bgPrimary",
         "shadowColor": "#00000000",
         "startBackground": "accentPrimary",
         "endBackground": "accentPrimary",
@@ -171,15 +172,15 @@
       },
       "background": "nord2",
       "foreground": "fgPrimary",
-      "borderColor": "borderPrimary",
+      "borderColor": "buttonBorder",
       "focusedBorderColor": "accentPrimary",
       "disabledBackground": "nord1",
       "disabledBorderColor": "nord2",
       "disabledText": "fgDisabled",
       "startBackground": "nord2",
       "endBackground": "nord2",
-      "startBorderColor": "borderPrimary",
-      "endBorderColor": "borderPrimary"
+      "startBorderColor": "buttonBorder",
+      "endBorderColor": "buttonBorder"
     },
     "Panel": {
       "background": "bgPrimary"
