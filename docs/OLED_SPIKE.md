@@ -14,7 +14,7 @@ the IDE. The real IDE QA evidence is in [`oled/QA.md`](oled/QA.md).
 - The validator can handle a dark-only theme without dark/light pairing.
 - The full contract still holds: **649 attributes**, **631 flattened UI paths**,
   and **27 icon keys** per theme.
-- UI contrast checks now cover **679 pairs** across seven themes.
+- UI contrast checks now cover **700 pairs** across seven themes.
 - The plugin builds and verifies against IntelliJ 2023.3, 2024.3, 2025.3, and
   2026.3.
 
@@ -58,7 +58,7 @@ Global XML: 649 attributes, order and baseAttributes identical
 Global icons: 27 keys, identical across 7 themes
 UI top-level keys: 271 keys, identical across 7 themes
 UI nested keys: 631 keys, identical across 7 themes
-UI contrast: 679 foreground/background pairs checked
+UI contrast: 700 foreground/background pairs checked
 Theme providers: 7
 All theme checks passed.
 ```

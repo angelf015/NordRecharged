@@ -36,12 +36,12 @@
 - Compatibilidad verificada con IntelliJ IDEA 2023.3, 2024.3, 2025.3 y 2026.3.
 - Capturas de los siete temas y galería de Markdown, JSON, YAML, terminal, búsqueda y diff.
 
-## Novedades en 2.1.1
+## Novedades en 2.1.2
 
-- **Bordes de isla corregidos**: los siete temas usan un `islandBorder` propio a ~1.55:1 contra el fondo de la isla. En OneNord el borde era invisible porque coincidía con el fondo.
-- **Visibles en inactivo**: `Island.inactiveAlpha` pasa de 0 a 0.56, así que el borde no desaparece al perder el foco.
-- **Equilibrio consistente**: Nordic Dark queda más suave y Nord/Nordic Light ganan algo de presencia, sin marcos excesivos.
-- **Validación**: 679 pares UI, incluida la comprobación del borde de isla y del alpha inactivo.
+- **Bordes de botón corregidos**: los siete temas usan un `buttonBorder` propio a ~1.5:1 contra el relleno del botón. Nordic Light tenía el borde invisible y los temas claros quedaban casi planos.
+- **Foco visible**: los anillos de foco de botones regulares quedan en 4.31–9.21:1 y los del botón por defecto en 3.10–10.50:1, así que la acción enfocada se identifica.
+- **Settings**: Cancel y Apply recuperan un contorno visible; OK mantiene el acento del tema con texto legible.
+- **Validación**: 700 pares UI, incluidos borde y ambos roles de foco.
 - **Sin cambios incompatibles**: 649 atributos de editor, 631 rutas UI aplanadas, 27 iconos y compatibilidad 2023.3–2026.3.
 
 ## Instalación

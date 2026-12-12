@@ -83,6 +83,15 @@ against `bgPrimary`. `Island.borderColor` points at it, and
 window loses focus without turning into a heavy frame. The validator checks
 both the active contrast and the inactive alpha.
 
+## Buttons
+
+Each theme defines a `buttonBorder` color at about **1.5:1** against the
+regular button fill. `Button.borderColor`, `startBorderColor`, and
+`endBorderColor` point at it. Focus rings are tuned separately: regular buttons
+use `fgPrimary` or `accentPrimary` and the default button uses `fgPrimary` or
+`bgPrimary`, whichever is visible against the accent fill. The validator checks
+the border, regular focus, and default focus.
+
 ## Adding a language key
 
 1. Add the key to all seven schemes; OLED mirrors Nord in attribute values.
