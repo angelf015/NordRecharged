@@ -73,6 +73,7 @@
     "borderPrimary": "#C8D0E0",
     "borderSecondary": "#D8DEE9",
     "islandBorder": "#BBC2D1",
+    "buttonBorder": "#A4AAB8",
     "error": "red_d",
     "warning": "yellow_d",
     "info": "blue0",
@@ -210,15 +211,15 @@
       },
       "background": "bgSelected",
       "foreground": "fgPrimary",
-      "borderColor": "borderPrimary",
-      "focusedBorderColor": "accentPrimary",
+      "borderColor": "buttonBorder",
+      "focusedBorderColor": "fgPrimary",
       "disabledBackground": "bgSecondary",
       "disabledBorderColor": "bgTertiary",
       "disabledText": "fgDisabled",
       "startBackground": "bgSelected",
       "endBackground": "bgSelected",
-      "startBorderColor": "borderPrimary",
-      "endBorderColor": "borderPrimary"
+      "startBorderColor": "buttonBorder",
+      "endBorderColor": "buttonBorder"
     },
     "Panel": {
       "background": "bgPrimary"

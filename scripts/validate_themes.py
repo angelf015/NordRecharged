@@ -31,8 +31,8 @@ COMMON_COLORS = [
     "bgPrimary", "bgSecondary", "bgTertiary", "bgPopup", "bgDark", "bgHover",
     "bgSelected", "headerBlue", "fgPrimary", "fgSecondary", "fgBright",
     "fgDisabled", "accentPrimary", "accentSecondary", "borderPrimary",
-    "borderSecondary", "islandBorder", "error", "warning", "info", "success",
-    "modified", "transparent", "inputBackground",
+    "borderSecondary", "islandBorder", "buttonBorder", "error", "warning",
+    "info", "success", "modified", "transparent", "inputBackground",
 ]
 
 REQUIRED_ATTRIBUTES = (
@@ -52,6 +52,9 @@ UI_CONTRAST_PAIRS = [
     ("*.foreground", "*.background", "base text", 4.5),
     ("Button.foreground", "Button.background", "button", 4.5),
     ("Button.default.foreground", "Button.default.background", "default button", 4.5),
+    ("Button.borderColor", "Button.background", "button border", 1.4),
+    ("Button.focusedBorderColor", "Button.background", "button focus", 3.0),
+    ("Button.default.focusedBorderColor", "Button.default.background", "default button focus", 3.0),
     ("Menu.foreground", "Menu.background", "menu", 4.5),
     ("MenuItem.foreground", "MenuItem.background", "menu item", 4.5),
     ("Popup.foreground", "Popup.background", "popup", 4.5),

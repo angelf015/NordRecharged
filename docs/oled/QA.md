@@ -3,7 +3,7 @@
 - **Date:** 2026-12-08
 - **Branches:** `spike/nord-oled` (2023.3), `qa/oled-2026.3` (2026.3)
 - **Theme:** Nord Recharged OLED
-- **Target:** 2.0.0 QA pass; 2.0.1 and 2.1.0 follow-ups
+- **Target:** 2.0.0 QA pass; 2.0.1 and 2.1.x follow-ups
 - **IDEs:** IntelliJ IDEA Community 2023.3 (IC-233.11799.241) and IntelliJ IDEA Ultimate 2026.3 (IU-263.7307.200, New UI)
 - **OS:** macOS, Apple Silicon, 4K display
 - **Plugin:** seven-theme build, Gradle 9.9.3 + IntelliJ Platform Gradle Plugin 2.20.1
@@ -90,8 +90,8 @@
 649 editor attributes per scheme
 631 flattened UI paths
 27 icon keys
-679 UI contrast pairs
-Release version: 2.1.1
+700 UI contrast pairs
+Release version: 2.1.2
 All theme checks passed.
 ```
 
@@ -129,6 +129,17 @@ Build and verifier:
 - Fixed file-color contrast in Nord/OLED, Nordic dark, and OneNord dark; all six
   file colors are now checked at 4.5:1 in every theme.
 - The UI contrast suite now covers 476 pairs.
+
+## 2.1.2 follow-up
+
+- Added a dedicated `buttonBorder` (~1.5:1) to all seven themes and pointed
+  `Button.borderColor`, `startBorderColor`, and `endBorderColor` at it.
+- Raised regular-button focus rings to 4.31–9.21:1 and default-button focus
+  rings to 3.10–10.50:1.
+- The validator now checks button borders and both focus roles; the UI
+  contrast suite covers 700 pairs.
+- 2026.3 Settings screenshots for Nord Dark, Nord Light, Nordic Light, and
+  OneNord Light are in `docs/qa/2.1.2/`.
 
 ## 2.1.1 follow-up
 
